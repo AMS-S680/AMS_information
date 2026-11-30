@@ -1,0 +1,557 @@
+薄膜生长模式与成核理论
+日期: 2026年10月12日 18:38
+语言: 英语 → 中文
+时长: 1小时0分7秒
+
+# AI 纪要
+
+本讲围绕薄膜外延生长的三种模式（层状、岛状、混合）展开，重点讲解表面能/界面能判据、毛细模型、四种键合类型（共价键、离子键、机械键、分子间弱作用）以及铬/钛作为金膜与玻璃之间粘附层的实际应用。随后推导成核热力学：化学势差、过饱和度、Gibbs自由能变化、临界半径R*与临界核原子数n*，并讨论动力学与热力学对最终产物的控制，以及表面能各向异性与Wulff构造。
+## 对我重要的
+
+- 考点: 掌握三种生长模式（FM层状、VW岛状、S3混合）的名称、特征及表面能/界面能判据。
+- 考点: 掌握化学势差Δμ = kT·ln(P/Pb)及过饱和度P/Pb的定义，并知道溶液中用C/Cb替代。
+- 考点: 掌握Gibbs自由能变化ΔG的两项贡献（体积项∝R³、表面能项∝R²）及临界半径R*的求法（dΔG/dR=0）。
+- 考点: 掌握Wulff构造：γk/rk = 常数，理解表面能各向异性对晶体形貌的影响。
+- 重点: 理解铬/钛作为金膜与玻璃之间粘附层的原理：铬与氧、硅形成键合，金与铬形成机械键。
+- 步骤: 铬和金必须在同一真空腔体内连续沉积，不能分两次，否则铬氧化后失去粘附作用。
+- 重点: 判断产物由动力学还是热力学控制：正逆反应都快→动力学控制；生长速率慢→热力学控制。
+- 重点: 为获得光滑薄膜，需要大量小尺寸的核，使它们合并后形成光滑表面。
+## 三种薄膜生长模式与表面能判据
+
+- 薄膜在真空或气态下存在三种生长模式：层状生长（FM）、岛状生长（VW）、以及介于两者之间的混合模式（S3）。
+> First one is— level, levels, level is first level, second level, and then third level. Second, second mode is island flows. It's, uh, VW flows, first one is FM flows. Third one is intermediate, it's, uh, S3 flows.
+- 层状生长时表面能被完全覆盖（消失），体系出现界面能，且界面能应小于原表面能。
+> So the, the, this, uh, in the beginning there's a surface of the subject. So after flows, the subject is, is, uh, subject surface is completely valued. It's, uh, uh, displaced. So in this case, surface energy is function mass. Now we have an interface. This sum should be smaller than low.
+- 岛状生长时，由于存在表面能S和界面能I但没有被覆盖，界面能关系不满足层状条件，因此不会形成层状。
+> As you can see, for the second one, second one, we have this one because now we have S, we have pm, but we don't have interface. This right here, relationship, the, the, this gross common S, common F, that should be smaller than common I because it's interface. It's not going to form.
+- 混合模式是前两种模式的组合，因此没有单一的界面能关系判据。
+> These are third situation, third gross mode. It's, uh, it's a, it's a combination of these two. So it's, uh, so we know no relationship.
+- 用毛细模型（capillarity model）类比高中物理中玻璃管内水柱的受力，来理解表面能/界面能对生长模式的影响。
+> If we put, uh, put, uh, some water in a, in a, in a, in a tube, in a glass tube, this water column should be, uh, very large. So this is to capture the force. And we use this, uh, model to consider this, uh, flows. This is called a capillarity model.
+- 实际应用中希望避免三维（岛状）生长，因为只有层状生长才能给出光滑的薄膜；理解三维生长是为了避免它，并应用于二维生长的研究。
+> Because, uh, in this case, okay, we have in this, uh, this gross mode, it's difficult to give us smooth streams. Only this one will give us, uh, very smooth streams. But we will first consider three degradation. If we understand it, then we can try to avoid it and apply this, uh, degradation to the 2D test.
+三种生长模式对比
+- 层状生长 — 别名：FM；特征：逐层生长，表面被完全覆盖；表面能/界面能条件：界面能 < 原表面能
+- 岛状生长 — 别名：VW；特征：形成三维岛状核；表面能/界面能条件：不满足层状条件，界面能关系不成立
+- 混合模式 — 别名：S3；特征：前两种模式的组合；表面能/界面能条件：无单一判据
+## 四种键合类型与粘附层应用
+
+- 材料间存在四种典型键合：共价键、离子键（如NaCl中Na⁺与Cl⁻）、机械键（如纯金与铜）、以及分子间的弱相互作用。
+> Typically, the four types of bonds is a covalent bond, then also ionic bonds, ionic bond versus typically sodium chloride, sodium atoms that are positively charged. Chlorine atoms are electrically charged, so it will be ionic bonds. Then covalent, covalent bonds. There are also mechanical bonding, for example, pure gold to, uh, to copper. There's, uh, there's a mechanical bond. For molecules, there, there will be weak interactions among molecules because the antibody bonds.
+- 金沉积在玻璃（非晶SiO₂）上时，由于金非常稳定、不能被氧化，金膜无法与玻璃表面牢固粘附。
+> We call it the refractory gold because gold is very stable, cannot be oxidized. So gold film will not adhere to the glass surface tightly.
+- 解决办法：先沉积一层铬（或钛）作为中间粘附层，铬能与氧、硅形成键合，从而牢固粘附在玻璃表面。
+> Then in this case we use the first to deposit a layer of titanium. For chromium, in this case it's, uh, chromium. This is chromium. The chromium is a very unstable to react with both oxygen and acid. From chromium, oxygen bonds. Chromium, silicon bonds. So then if there are bonds formed, formed, then it's chromium can adhere to the glass surface very tightly.
+- 铬层上方再沉积金时，金与铬之间形成机械键（两者都是金属），因此金也能牢固粘附，铬起到“胶水”作用。
+> If we then, if we deposit the, deposit the gold up towards the top surface of gold, then this gold and the chromium will be mechanical bonds because both of them are metals. Then this gold is also adhere to chromium tightly in this case. This is a chromium can act as a glue.
+- 铬层通常厚度约5–10纳米。
+> Usually, for this purpose, chromium layer is, uh, several nanometers thick, about 5 to 10 nanometers, 10 nanometers thick.
+- 铬和金的沉积必须在同一个真空腔体内连续完成，不能分两次，因为铬一旦暴露空气被氧化就不再是金属，无法起到粘附层作用。
+> So usually if we want to deposit the gold, uh, chromium and, uh, gold, we need to do it, uh, in one lump, not, uh, twice because, uh, after the deposition of chromium it will, uh, vacuum is venting because the substrate is exposed to air and chromium can easily oxidize. If it's oxidized, then it will not act, uh, it will not act as a glue because, uh, if it's oxidized, oxidized, it's not a metal anymore.
+四种键合类型
+- 共价键 — 典型例子：Si-O键；特征：原子间共享电子
+- 离子键 — 典型例子：NaCl（Na⁺与Cl⁻）；特征：正负离子间静电吸引
+- 机械键 — 典型例子：纯金与铜；特征：金属间物理咬合
+- 分子间弱作用 — 典型例子：分子间抗体键；特征：弱相互作用
+## 成核热力学：化学势、过饱和度与临界半径
+
+- 分子到达表面后，优先在活性位点（表面晶体缺陷或原子台阶，具有不饱和键）形成核；若温度足够高，分子可在表面扩散到活性位点。
+> At the active surface size. This active surface size, they are typically it's, uh, crystal defects on the surface or steps because, uh, steps atomic step, they are unsaturated bonds. Or if you do this. At this size, this, uh, this, uh, nuclei will form. On the other hand, this is for, for temperature is high enough, this, uh, this, this, uh, molecules fall on the surface can diffuse.
+- 即使没有活性位点，三维核仍可形成。
+> If, if, even if there are no active degradation size, this, uh, 3D nuclei can still form.
+- 化学势差 Δμ = kT·ln(P/Pb)，其中P为气相压力，Pb为给定温度下的蒸气压；P/Pb称为过饱和度。
+> Mu P plus minus mu C will be Rp by P over Pb. Pb is a vapor pressure given temperature. Then we have this, uh, P over Pb. This is called a silver saturation ratio.
+- 在溶液中同样适用，只需将压力P替换为浓度C，过饱和度变为C/Cb。
+> In a symptom of this, uh, symphony we also apply to our apply to our situations in solutions. In solutions we simply change this to our situation C. This is a similar problem. We are going from 200 on the low impacting is P to C. C is a situation.
+- 成核后Gibbs自由能变化 ΔG 由两项贡献：化学势变化（体积项，与R³成正比）和表面能项（与R²成正比）。
+> So consider Gibbs Gibbs free energy change after the formation of this, uh, nucleus. Delta T will be two contributors. It's, uh, chemical potential change. From, uh, after the formation of a nucleus is mu C minus mu B into a multiply the volume of this nucleus. Assume it's a sphere. The volume length plus chemical potential is a Gibbs free energy from over.
+- ΔG随半径R变化存在极大值，对应临界半径R*；R<R*时核会溶解，R>R*时核才能继续长大。
+> Only after this, uh, maximum, then on the right side, this, uh, nucleus can grow larger and larger because before it, uh, grow, it can grow larger and larger energy. This, uh, becoming small and small and small. Only after this point, this nucleus can grow bigger and, uh, bigger.
+- 对ΔG求导并令其为零，可求得临界半径R*及对应的临界核原子数n*。
+> so you can find out R is a star is a critical radius. R, R we found out found out the derivative that the derivative goes to zero. Then found out R star.
+- 临界核浓度n*由n1和ΔG*共同决定，因此成核速率同时依赖于压力和温度。
+> This, uh, concentration of critical liquid n star is determined by both n1 and delta T star. You can read this as, uh, this worksheet into a topic by both, uh, pressure and temperature.
+- 为获得光滑薄膜，需要大量小尺寸的核，这样它们合并时最终形成光滑薄膜。
+> We want to have a uniform slip, smooth slip. We want a large thing, large thing stuff, and a small to large thing stuff. Thing stuff means it's a concentration of liquid, nucleus, so they will have a lot, a lot of this nucleus. But they are very small, then in this case we'll obtain smooth beam.
+## 动力学与热力学控制、表面能各向异性
+
+- 判断产物由动力学还是热力学控制的一个简单规则：若正向和逆向反应速率都很快，则最终产物由动力学控制；若生长速率很慢，则更可能由热力学控制。
+> Simple reduction rate is possible both for reduction and carbon reduction in this case means most properly this final product, final product is obtained by the dynamics. Because both forward and backward reduction same long very fast. In this case the final product is controlled by some dynamics. Same for the reduction rate or growth rate is very slow. Then most probably it's controlled by the very slow, they stop at the some 100 meters stage in the reduction where they stop.
+- 表面能具有各向异性：不同晶面k的表面能γk与到核中心的距离rk满足γk/rk = 常数，即Wulff构造。
+> they have this surface all the time with steering or the wall steering this oxygen space space is gamma k over r k should be constant. Here gamma k is a substance of the surface energy of the k surface and r k is a distance from the center of this nucleus to this facet k
+- 表面能较小的晶面更稳定，其到中心的距离也较小；表面能较大的晶面距离较大。
+> if we're passing as a large area, it means a more stable stiff end with small. This one is smaller, so the distance will be smaller. It's a larger; the distance also is larger.
+- 以Pd在溶液中的生长为例：Pd沉积速率与扩散速率之比决定产物形貌——比值远大于1时原子来不及扩散，比值小于1时原子可充分扩散到边缘。
+> The ratio is 2 gross pieces. PW will be used for this PW much larger than 1 means PW much larger than PW. This incoming species they don't have enough time to twist they will stay there. ... if we're taking the smaller than 1 means this can this atoms PD atoms diffuse so they come out to their circular sides
+- 真空沉积有许多工具（如原位表征）帮助研究生长过程，而溶液生长可用的工具较少，通常只能从产物反推生长机制。
+> in vacuum in vacuum case in case of vacuum depletion you have many technologies many tools to help us in this in solutions they are not so many tools to help us in many cases only can help by from products up to the gross
+- 液滴在固体表面的接触角θ：θ<90°为亲水（如水在玻璃上），θ>90°为疏水，超疏水表面接触角极大。
+> And for smaller than 90, it's a. If we think about water, water droplet, it's smaller than 90 degrees, it's not liquid, it's larger than 90 degrees, it's hydrophobic
+---
+*本文由 AI 根据录音自动生成*
+# Sync AI
+
+边听边标出重点和待办提醒
+## 不同状态下的生长模式与界面能分析
+
+- 讨论了在真空/气态与溶液流中的生长模式差异
+- 定义了三种生长模式：层状生长、岛状生长（FM/VW流）及中间态（S3流)
+- 分析了界面能与表面能的关系，指出界面能需小于特定阈值
+- 阐述了不同生长模式下界面、基底与表面能之间的物理逻辑关系
+## 界面能模型与材料成键类型分析
+
+- 引入毛细作用模型来考虑流体中的表面能与界面能关系
+- 通过分析三种界面降解情况来研究如何获得平滑的生长流
+- 总结了共价键、离子键、机械键及分子间弱相互作用四种成键类型
+- 指出金在玻璃基底上因化学性质稳定导致附着力差，通常需先沉积钛层
+- 铬能与氧及硅形成化学键，从而在玻璃表面实现紧密附着
+- 金与铬之间主要通过机械键结合，铬可作为粘合层辅助金的沉积
+- 铬层厚度通常控制在 5 到 10 纳米之间，钛也可作为替代粘合层
+- 为防止铬氧化导致粘合失效，铬与金的沉积需在同一真空环境下连续完成
+## 成核过程中的扩散与化学势分析
+
+- 高温度下分子在表面扩散，并可能形成三维晶核
+- 引入核半径R及表面积4πR²来描述核的物理特征
+- 考虑界面能各向异性以及接触面积对能量的影响
+- 通过气相化学势与凝聚相化学势之差来描述物质从气相向晶核转移的过程
+- 引入饱和度比 S = P/Pb 来描述气相与饱和蒸气压之间的关系
+- 成核过程中的吉布斯自由能变化由化学势差与表面能两部分组成
+- 化学势项通过凝聚相摩尔体积与气相与凝聚相化学势差的乘积计算
+- 表面能项由界面能与核的表面积 4πR² 共同决定
+## 临界核半径与能量稳定性分析
+
+- 通过吉布斯自由能对半径R求导并令导数为零，可以确定临界半径 R*
+- 当核半径小于临界半径时，核会趋向于溶解并逐渐变小
+- 当核半径超过临界半径后，核将克服能量障碍并持续生长
+- 临界半径 R* 对应着能量曲线上的局部极大值点
+## 成核数量与生长模式分析
+
+- 临界核原子数 n* 取决于过冷度 delta T 和浓度 n1
+- 大量微小核的合并与生长可以实现平滑的薄膜沉积模式
+- 通过观察生长过程中的动力学特征可以辅助判断其控制机制
+## 成核动力学与几何形状稳定性分析
+
+- 最终产物的形成取决于还原速率与生长速率的动力学控制
+- 极小的临界核原子数会导致核无法形成平滑的几何表面
+- 通过表面能与核到各晶面距离的比值来评估晶核形状稳定性
+- 通过生长速率与扩散速率的比值来评估晶体形状稳定性
+- 当生长速率远大于扩散速率时，原子倾向于停留在原位，导致特定几何形状
+- 当扩散速率大于生长速率时，原子会沿边缘扩散，影响最终晶体形态
+- 溶液生长环境下的形貌控制比真空环境下更依赖于产物分析
+## 液滴润湿性与表面能平衡分析
+
+- 通过力平衡条件分析液滴、晶核、液体与基底之间的表面能关系
+- 引入接触角概念，通过接触角大小区分亲水与疏水状态
+- 超疏水表面表现为液滴具有较大的接触角
+
+---
+
+Any passes? Any passes?
+有传球吗？有通过的吗？
+
+Sir, last time we were here, so they were in same room. The traces were 3, 3 boats, 3 capturing boats, 3 close boats. So this boat, although we discussed— we discussed them in same room, mostly in the vacuum or in gaseous state. These boats, they also— they also exist, they also exist in solution flows, in solutions.
+先生，上次我们在这里时，他们还在同一个房间。这些痕迹是3、3艘船，3艘捕捉船，3艘近距离船。所以这艘船，尽管我们讨论过——我们讨论它们时是在同一个房间，但它们大多处于真空或气态。这些船，它们也——它们也存在，它们也存在于溶液流中、溶液中。
+
+So here we're only talking about in vacuum or gaseous— gaseous state. First one is— level, levels, level is first level, second level, and then third level.
+所以这里我们只讨论真空或气态——气态。第一个是——层级，层级，层级是第一级、第二级，然后是第三级。
+
+Second, second mode is island flows. It's, uh, VW flows, first one is FM flows. Third one is intermediate, it's, uh, S3 flows. So the first, uh, one or few layers, then the gross mode, the change from layer by layer to island.
+第二，第二种模式是岛流。这是，呃，VW 流，第一个是 FM 流。第三种是中间型，也就是，呃，S3 流。所以，先是第一层，呃，一层或几层，然后是粗略模式，逐层变化到岛屿。
+
+Then for this one, you can imagine there's a relationship between the surface energy. Interface energy equal in this case means it's, uh, it's, uh, surface energy of the field is, uh, is quite small. So it's, uh, quite small. This after thing that this is the field, this change this.
+然后对于这个，你可以想象表面能之间存在某种关系。在这种情况下，界面能相等意味着，呃，这个场的表面能，呃，相当小。所以它，呃，相当小。这个之后的东西，这是这个场，这个变化，这个。
+
+So the, the, this, uh, in the beginning there's a surface of the subject. So after flows, the subject is, is, uh, subject surface is completely valued. It's, uh, uh, displaced. So in this case, surface energy is function mass.
+所以，这个，呃，一开始有一个物体的表面。所以，在流动之后，主体，呃，主体表面被完全赋值了。它，呃，呃，发生了位移。所以在这种情况下，表面能是函数质量。
+
+Now we have an interface. This sum should be smaller than low.
+现在我们有一个界面。这个总和应该小于低。
+
+Sometimes it's the capacity.
+有时是容量。
+
+So now we, after gross, we have, uh, pm. We have an interface. The pm subject and the, and the pm in this. S is the count, so this, uh, this relationship.
+所以现在我们，经过粗略计算，得到了，呃，pm。我们有一个接口。这个中的 pm 主题和，和 pm。S 是计数，所以这个，呃，这种关系。
+
+As you can see, for the second one, second one, we have this one because now we have S, we have pm, but we don't have interface. This right here, relationship, the, the, this gross common S, common F, that should be smaller than common I because it's interface. It's not going to form.
+如你所见，对于第二个，第二个，我们有这个，因为现在我们有 S，我们有 pm，但我们没有界面。这里，这个关系，这个共同的 S、共同的 F，应该小于共同的 I，因为这是界面。它不会形成。
+
+These are third situation, third gross mode. It's, uh, it's a, it's a combination of these two. So it's, uh, so we know no relationship.
+这是第三种情况，第三种粗略模式。这是，呃，这是这两者的结合。所以，呃，所以我们知道没有关系。
+
+For surface, for interface conditions.
+对于表面，对于界面条件。
+
+So because, uh, we use this, uh, this, uh, surface energy. Interface energy. Typical example in high school physics, high school chemistry of physics.
+所以，呃，因为我们使用这个，呃，这个，呃，表面能。界面能。高中物理、高中化学中常见的例子。
+
+If we put, uh, put, uh, some water in a, in a, in a, in a tube, in a glass tube, this water column should be, uh, very large. So this is to capture the force. And we use this, uh, model to consider this, uh, flows.
+如果我们把，呃，把，呃，一些水放进一个，一个，一个，一个管子里，一个玻璃管里，这个水柱应该，呃，非常大。所以这是为了捕捉这个力。我们用这个模型来研究这种流动。
+
+This is called a capillarity model.
+这称为毛细作用模型。
+
+It's related to surface energy or interface energy.
+它与表面能或界面能有关。
+
+So we first consider three interfaces of the, in, in same frame, but this is most, most of the time we don't want to, we want to avoid three, three degradation.
+所以我们首先考虑同一个框架中的三个界面，但大多数时候我们并不想，我们想避免三种，三种退化。
+
+Because, uh, in this case, okay, we have in this, uh, this gross mode, it's difficult to give us smooth streams. Only this one will give us, uh, very smooth streams.
+因为，呃，在这种情况下，好吧，在这种，呃，这种粗略模式下，很难得到平滑的流。只有这个能给我们，呃，非常流畅的流。
+
+But we will first consider three degradation. If we understand it, then we can try to avoid it and apply this, uh, degradation to the 2D test. The 2D in, in the 2D test there's also degradation.
+但首先我们会考虑三种退化。如果我们理解了它，就可以尝试避免它，并将这种，呃，退化应用于二维测试。二维测试中也存在退化。
+
+Before that, there's a, there's a, some, uh, bonding consideration because all pm in the four materials or the bonds form. Typically, the four types of bonds is a covalent bond, then also ionic bonds, ionic bond versus typically sodium chloride, sodium atoms that are positively charged. Chlorine atoms are electrically charged, so it will be ionic bonds.
+在此之前，有一些，呃，粘接方面的考虑，因为所有 pm 都在四种材料中，或者形成键。通常，四种类型的键是共价键，然后还有离子键。离子键通常就是氯化钠，带正电的钠原子。氯原子带电荷，所以会形成离子键。
+
+Then covalent, covalent bonds.
+然后是共价键，共价键。
+
+There are also mechanical bonding, for example, pure gold to, uh, to copper. There's, uh, there's a mechanical bond. For molecules, there, there will be weak interactions among molecules because the antibody bonds.
+还有机械结合，例如纯金与，呃，与铜的结合。呃，存在机械键。对于分子来说，分子之间会形成弱相互作用，因为抗体会结合。
+
+There, there are some, uh, laws based on experience. So this one is, uh, you watch the lab demonstration. It's, uh, you, you, if we want to deposit a gold onto a glass, glass is, uh, amorphous, silicon dioxide. So the bond is, uh, silicon and oxide, covalent bond between silicon and oxide.
+有一些，呃，基于经验的规律。所以这个，呃，你们看实验演示。呃，你，你，如果我们想在玻璃上沉积一层金，玻璃是，呃，非晶态二氧化硅。所以这种键是，呃，硅和氧化物之间的共价键。
+
+We call it the refractory gold because gold is very stable, cannot be oxidized. So gold film will not adhere to the glass surface tightly. But the gold is often used as electrodes in, in many experiments if you want to make a devices. Electronic devices often electronic devices if you want to make electrodes. Then in this case we use the first to deposit a layer of titanium.
+我们称之为耐火金，因为金非常稳定，不会被氧化。所以金膜不会牢固地附着在玻璃表面。但在许多实验中，如果你想制作器件，通常会使用金作为电极。电子设备，通常电子设备，如果你想制作电极。那么在这种情况下，我们首先用它沉积一层钛。
+
+For chromium, in this case it's, uh, chromium. This is chromium. The chromium is a very unstable to react with both oxygen and acid.
+对于铬，在这种情况下，呃，是铬。这是铬。铬非常不稳定，会与氧气和酸发生反应。
+
+From chromium, oxygen bonds. Chromium, silicon bonds. So then if there are bonds formed, formed, then it's chromium can adhere to the glass surface very tightly.
+从铬，氧键。铬、硅键。所以，如果形成了这些键，那么铬就能非常牢固地附着在玻璃表面。
+
+And because, uh, this, uh, bonding situation, bonding formation, the formation of bonds only happen on the surface at the interface between chromium and the, and the glass surface.
+而且，呃，由于这种，呃，键合情况，键合的形成，键的形成只发生在表面，在铬与……之间的界面处，玻璃表面。
+
+The top surface of chromium, steel metal. If we then, if we deposit the, deposit the gold up towards the top surface of gold, then this gold and the chromium will be mechanical bonds because both of them are metals. Then this gold is also adhere to chromium tightly in this case. This is a chromium can act as a glue. Very good glue so that this, uh, gold can can be deposited tightly to the glass surface.
+铬的表面，钢材金属。如果我们然后，如果我们把金沉积到金的上表面附近，那么，这种金和铬之间会形成机械键，因为两者都是金属。那么在这种情况下，金也会牢固地附着在铬上。铬可以起到胶的作用。非常好的粘合剂，这样，呃，金就可以牢固地沉积在玻璃表面。
+
+Usually, for this purpose, chromium layer is, uh, several nanometers thick, about 5 to 10 nanometers, 10 nanometers thick.
+通常，为了达到这个目的，铬层的厚度为数纳米，大约5到10纳米，10纳米厚。
+
+It can also use a titanium. Titanium. Titanium.
+也可以使用钛。钛。钛。
+
+It becomes very similar to a chromium. It, uh, it acts as an intermediate glue layer. The reason typically because they can form bonds.
+它变得与铬非常相似。它，呃，它起到了一种中间胶层的作用。通常是因为它们可以形成键。
+
+But gold cannot form bonds with oxygen or acid.
+但金不能与氧或酸形成键。
+
+So usually if we want to deposit the gold, uh, chromium and, uh, gold, we need to do it, uh, in one lump, not, uh, twice because, uh, after the deposition of chromium it will, uh, vacuum is venting because the substrate is exposed to air and chromium can easily oxidize. If it's oxidized, then it will not act, uh, it will not act as a glue because, uh, if it's oxidized, oxidized, it's not a metal anymore. Then it will not bond tightly to gold. You have to, uh, to deposition in one vacuum container, one container, one after the other.
+所以，通常如果我们想沉积金、铬和金，就需要一次沉积，而不是……两次，因为，呃，沉积铬之后，真空系统会排气，因为衬底暴露在空气中，而铬很容易氧化。如果它被氧化，那么它就不会起到，呃，它就不会起到粘合剂的作用，因为，呃，如果它被氧化，被氧化，它就不再是金属了。那么它就不会与金牢固结合。你必须，呃，把它们依次沉积在一个真空容器里，一个容器一个容器地沉积。
+
+Select the weight of about 3D degradation 3D weight, weight, weight of molecules. That's the, that's the molecules that come to the surface. Usually they will, they will form new, new, new cracks.
+选择大约3D降解的重量，3D重量，重量，分子的重量。那就是，那就是到达表面的分子。通常它们会形成新的、新的、新的裂纹。
+
+At the active surface size. This active surface size, they are typically it's, uh, crystal defects on the surface or steps because, uh, steps atomic step, they are unsaturated bonds. Or if you do this. At this size, this, uh, this, uh, nuclei will form.
+在活性表面尺寸处。这种活性表面尺寸，通常是指表面的晶格缺陷或台阶，因为，呃，台阶，原子台阶，它们是不饱和键。或者如果你这样做。在这个尺寸下，这些，呃，这些，呃，晶核会形成。
+
+On the other hand, this is for, for temperature is high enough, this, uh, this, this, uh, molecules fall on the surface can diffuse. So it will start to diffuse, diffusion as time diffuse to the active size.
+另一方面，当温度足够高时，这些，呃，这些，这些，呃，分子落在表面上后可以扩散。所以它会开始扩散，随着时间扩散到活性尺寸。
+
+If, if, even if there are no active degradation size, this, uh, 3D nuclei can still form. So we'll talk about this because there's such many. So this approach is for larger approach.
+如果，即使没有活性降解尺寸，这种，呃，三维核仍然可以形成。所以我们会讨论这个，因为这种情况很多。所以，这种方法适用于较大的方法。
+
+So here we use the, we need to make some, some piece. You consider only, uh, direct, direct nucleus. Nuclei is a broader nucleus. It will form.
+所以这里我们使用这个，我们需要制作一些，一些部件。你只考虑，呃，直接的、直接的原子核。Nuclei 是一个更宽泛的 nucleus。它会形成。
+
+It's radius is R at the surface and surface 4πr2. Assume always very small. So assume it's gamma.
+它的半径在表面为 R，表面面积为 4πr²。假设它总是非常小。所以假设它是伽马。
+
+E is, E is, is, uh, is, uh, nucleus.
+E 是，E 是，是，呃，是，呃，原子核。
+
+Gamma is unisotropic and we assume the interface is very small. So it will reflect the interface energy.
+伽马是各向同性的，我们假设界面非常小。所以它会反映界面能。
+
+Contact area AI can be reflected.
+接触面积 AI 可以被反映。
+
+And, and, and such way of gamma radius is, uh, also reductive.
+而且，而且，而且这种伽马半径的方式，呃，也是还原性的。
+
+Therefore can arise to this, uh, nucleus directly or it will diffuse to the surface.
+因此，它可以直接形成这个，呃，核，或者扩散到表面。
+
+And this, uh, nucleus will also lose materials you are placing to the surface or the heating gas will absorb as much energy. Can also lose materials you are vaporizing or doing on the surface. Away from the surface from this, uh, nucleus.
+而且，这个，呃，核也会损失材料，这些材料会沉积到表面，或者加热气体会吸收尽可能多的能量。也会损失你在表面蒸发或进行的材料。从这个，呃，核远离表面。
+
+So if we consider condensation, consider pure material, then consider condensation, mu will be equal to mu zero. That means that mass Rp will function P into the pressure of the vapor into the P zero, the reference pressure. Then we consider this, uh, vapor phase.
+所以，如果我们考虑凝结，考虑纯物质，那么在凝结过程中，μ 将等于 μ₀。这意味着，质量 Rp 将函数 P 乘以蒸汽压，再除以 P0，即参考压力。然后我们考虑这个，呃，气相。
+
+This will be the vapor phase temperature measure in the vapor phase and this, uh, temperature measure n phase and mu P minus mu C, the Rp n phase. There's a difference.
+这将是汽相中的汽相温度测量值，以及这个，呃，相中的温度测量值，以及 μP 减 μC，相的 R_p。有差异。
+
+P will be vapor molecule along the, along the, in the chamber everywhere. Then it's mu P plus mu C will. So this vapor molecule from vapor phase to this nucleus will, will be a chemical energy change.
+P 将是气相分子，沿着……沿着……在腔室中无处不在。那么，它就是 μP 加 μC 会。所以，这个气相分子从气相到这个核上，将会发生化学能变化。
+
+Mu P plus minus mu C will be Rp by P over Pb. Pb is a vapor pressure given temperature.
+μP加上减去μC将等于Rp乘以P除以Pb。Pb 是给定温度下的蒸汽压。
+
+So to derive this, uh, this, uh, this, uh, derive this one, there's a, there's a, there's a jump here.
+所以，要推导这个，呃，这个，呃，这个，呃，推导这个的时候，这里有一个，这里有一个，这里有一个跳跃。
+
+So mu vapor phase vapor phase mu zero Rp.
+所以，汽相化学势，汽相化学势，μ₀，Rp。
+
+Simply pressure of the vapor vapor pressure.
+就是蒸汽的压强，蒸汽压。
+
+This one is, uh,
+这个是，呃，
+
+then we consider this, uh, C, the n phase, another n phase here means, uh, the nucleus.
+然后我们考虑这个，呃，C，n相，这里的另一个n相是指，呃，核。
+
+We imagine it will be in equilibrium. Who is, uh, who is, uh, vapor phase. During vapor phase, the P, this one is, uh, in equilibrium.
+我们假设它处于平衡状态。谁是，呃，谁是，呃，气相。在汽相中，P，这个，呃，处于平衡状态。
+
+Otherwise, it cannot have this, uh, this, uh, this, uh, this, uh, equality. Then this one will be mu zero. It doesn't have to consider the chemical potential of the vapor phase and here will be P here, P zero.
+否则，就不可能有这个，呃，这个，呃，这个，呃，这个，呃，这个等式。那么这个就会是 μ0。不必考虑汽相的化学势，这里将是 P，也就是 P0。
+
+This one will be Pb. Vapor pressure of the, of the, of the pressure of the chemical. Then we can have mu b.
+这个将是 Pb。化学物质的蒸汽压，的，的，的压力。然后我们可以有 μb。
+
+Mu. Minus mu C. This is the concept.
+μ。减去 μC。这就是这个概念。
+
+Rp.
+Rp。
+
+P over Pb.
+P 除以 Pb。
+
+So there's a, there's a jumping in the have some some thinking in your mind.
+所以这里有一个……这里有一个跳跃，你心里有些想法。
+
+Then we have this, uh, P over Pb. This is called a silver saturation ratio. Again, we talk about this.
+然后我们有这个，呃，P 除以 Pb。这称为银饱和比。我们再谈谈这个。
+
+In a symptom of this, uh, symphony we also apply to our apply to our situations in solutions. In solutions we simply change this to our situation C.
+在这种情况下的一个症状，呃，交响乐，我们也把它应用到我们的……应用到我们的解决方案情境中。在解决方案中，我们只需把这个改成我们的情况 C。
+
+This is a similar problem. We are going from 200 on the low impacting is P to C. C is a situation.
+这是一个类似的问题。我们从200开始，低影响是P到C。C是一种情境。
+
+It's called a silver saturation ratio. This one can be across only P is, uh, P is higher than Pb and this one is positive. So the jumping force.
+这叫银饱和比。这个只能横跨 P，呃，P 比 Pb 高，而这个是正的。所以，跃迁力。
+
+So consider Gibbs Gibbs free energy change after the formation of this, uh, nucleus. Delta T will be two contributors. It's, uh, chemical potential change.
+那么，考虑一下形成这个，呃，晶核后吉布斯自由能的变化。ΔT 将有两个贡献项。这是，呃，化学势的变化。
+
+From, uh, after the formation of a nucleus is mu C minus mu B into a multiply the volume of this nucleus. Assume it's a sphere. The volume length plus chemical potential is a Gibbs free energy from over.
+从，呃，核形成之后，是 μ_C 减 μ_B，再乘以这个核的体积。假设它是球形的。体积、长度加上化学势，就是吉布斯自由能，从……上面。
+
+To also normalize that over.
+还要对那个进行归一化。
+
+This, uh, molar volume of the n phase and B is, is mu mu volume of the nucleus. Because now the nucleus has a service energy. We need to multiply by its gamma F.
+这个，呃，n 相的摩尔体积和 B 是，是 μ μ 核的体积。因为现在核有服务能量。我们需要乘以它的 γF。
+
+F service area. Then this one from the, from the creating of the primary side will be Rp going to Pb times its volume of this nucleus for. 3 π R to the power.
+服务区域。那么，这个来自初级侧创建的，将是 Rp 乘以 Pb，再乘以这个核的体积，用于……3πR的幂。
+
+P and C. P and C is a constant.
+P 和 C。P 和 C 是常数。
+
+Gamma F 4 π R squared. P and C is the molar volume of the complex.
+伽马 F 4 π R 的平方。P 和 C 是络合物的摩尔体积。
+
+So delta T can say when we are jump from the R, there is we call delta T as a common R can say after at a certain point delta T can have a maximum from here to here we can say. Imagine this has a to. Of this nucleus into.
+所以，ΔT可以表示，当我们从R跳跃时，我们称之为ΔT为常数。R可以表示在某个点之后，ΔT可以达到最大值；从这里到这里，我们可以说。想象一下，这里有一个 a。这个原子核进入。
+
+Across this n value. Otherwise, on this side, on that side, left side to the to this, uh, maximum. This unstable going to a nucleus nucleus can fall. This unstable into a drop. Because when you can move towards the left side, the nuclear piece can finish becoming small and smaller to the least.
+跨过这个 n 值。否则，在这一侧，在那一侧，从左侧到这个，呃，最大值。这个不稳定的……会向一个核、一个核……可以衰变。这个不稳定，变成一个滴落。因为当它向左侧移动时，核物质最终会变得越来越小，直至最小。
+
+Towards this side, R becomes small and smaller. Means this nucleus is dissolving. Only after this, uh, maximum, then on the right side, this, uh, nucleus can grow larger and larger because before it, uh, grow, it can grow larger and larger energy.
+朝向这一侧，R 越来越小。这意味着这个原子核正在溶解。只有在达到这个，呃，最大值之后，右边的这个，呃，晶粒才能变得越来越大，因为在它，呃，生长之前，它可以不断增大，能量也不断增加。
+
+This, uh, becoming small and small and small. Only after this point, this nucleus can grow bigger and, uh, bigger. Left toward to this point, this nucleus becomes how to find out this, uh, this, uh, local this, uh, maximum.
+这个，呃，变得越来越小，越来越小。只有在这一点之后，这个原子核才能变得更大，呃，更大。向左到这一点，这个核会变成如何找出这个，呃，这个，呃，局部，呃，极大值。
+
+It's a lot, it's, uh, to, to finish this is, uh, quite easy. That's this kind of one, on the, uh, delta T that you can consider and it's, it's critical. It's, uh, E delta T over the R that you can consider and simply it's, uh, derivative. Again, R
+这很多，呃，要，要完成这个，呃，相当容易。这是这种，关于，呃，ΔT，你可以考虑，而且它是，它是关键的。这是，呃，EΔT除以R，你可以考虑，它就是，呃，导数。再次，R。
+
+so you can find out R is a star is a critical radius. R, R we found out found out the derivative that the derivative goes to zero. Then found out R star.
+所以你可以发现，R 是一个星，是一个临界半径。R，R，我们求出了导数，发现导数等于零。然后求出 R 星。
+
+And R star then you have V star.
+然后，R 星之后，你就得到 V 星。
+
+And this, uh, upwards higher steps.
+还有这些，呃，更高的台阶。
+
+You can see that there are two star as a as an energy value for a nucleus.
+你可以看到，对于一个原子核，有两个星号作为能量值。
+
+Probably in some other course, some, uh, professors or teachers will talk about this, uh, synthesis of nanofactors. Nanofactors also have this, this, uh, from when you leverage more the constant drop. Only say, uh, have a certain size that comes more. Otherwise, if you want to change the size, you need to change the inches.
+可能在其他课程中，有些教授或老师会讲到这个，呃，纳米因子的合成。纳米因素也有这个，这个，呃，从你更多地利用恒定下降时开始。只是说，呃，有一定的尺寸，这样会更……否则，如果你想改变尺寸，就需要改变英寸数。
+
+So for this, uh, quantum dots in the beginning 1990s, 1990s people synthesize quantum dots using by chemical means, by by chemistry.
+所以，对于这种量子点，呃，在20世纪90年代初期，人们通过化学方法合成量子点，也就是通过化学手段。
+
+So explains a lot of
+所以这解释了很多……
+
+you guys can also send the list. This R star critical radius as a as a as a vaccine and can have a four vaccine vaccine and ratio where the equilibrium constant and the inter relation state. Also think it as a vaccine and also n star as a it's a number of atoms in this nucleus is big and then it says nT over n1 out.
+你们也可以把清单发过来。这个 R 星临界半径可以作为……作为疫苗，并且可以有一个四疫苗疫苗和比率，其中平衡常数和相互关系状态。也可以把它看作一种疫苗，而 n 星表示这个核中的原子数很大，然后它表示 nT 除以 n1 out。
+
+This is a contribution.
+这是对……的贡献。
+
+So this, uh, school paragraphs explain this, uh, dependence on pressure and on temperature.
+所以，呃，这些学校段落解释了这种，呃，对压力和温度的依赖关系。
+
+This, uh, concentration of critical liquid n star is determined by both n1 and delta T star.
+这个，呃，临界液体浓度 n 星由 n1 和 ΔT 星共同决定。
+
+You can read this as, uh, this worksheet into a topic by both, uh, pressure and temperature.
+你可以理解为，呃，这张工作表通过压力和温度这两个变量来描述一个主题。
+
+We want to have a uniform slip, smooth slip. We want a large thing, large thing stuff, and a small to large thing stuff. Thing stuff means it's a concentration of liquid, nucleus, so they will have a lot, a lot of this nucleus.
+我们希望实现均匀滑移，即平滑滑移。我们想要一个大的东西，大的东西之类的东西，以及一个小到大的东西之类的东西。“thing stuff”意味着它是液体、核的聚集，所以它们会有大量的这种核。
+
+But they are very small, then in this case we'll obtain smooth beam. So even if they are this deposition mode, we add in the growth, add in the deposition, because they are there will be many many, many, a lot of work, a large number of work, small islands. So when they are when they merge together, all that with each other, with the final result, the speed is smooth beam.
+但它们非常小，所以在这种情况下，我们会得到平滑的光束。所以，即使它们采用这种沉积模式，我们也会将其加入生长、加入沉积，因为它们在那里会有很多很多，很多，大量的工作，大量的工作，小岛。所以，当它们彼此融合、彼此结合时，最终的结果就是平滑的束流。
+
+Okay, after the batching, before we server, server the nearest beam, this again, it's very similar to here.
+好的，在批处理之后，在我们进行服务器之前，服务器最近的梁，这又和这里非常相似。
+
+This small one, uh, unstable, large one, unstable, is this smaller one, smaller decline but low. And the large one, low, this is being ceramic in many materials for the possible license.
+这个小的，呃，不稳定，大的也不稳定，是这个小的，小的下降幅度更小，但更低。而大的，低的，这在许多材料中都是陶瓷，用于可能的许可。
+
+It's also for the porcelain.
+它也适用于瓷器。
+
+Decline where vibration coalesce without coming larger material components, larger like the small one right below. This is this process, uh, it's very similar to the possible license to market, right?
+衰减，振动在此处汇聚，而不会形成较大的材料部件，较大的，就像下面这个小部件。这就是这个过程，呃，它与可能的市场许可非常相似，对吧？
+
+They are smaller, crystalline to ring, growth occurs with the ring.
+它们更小，呈结晶环状，生长与环状结构相伴发生。
+
+So many is, is a kind of interesting symptom, symptom in synthesis of many different materials. Always we are confused, we are we want to know the growth process, the process, chemical process is controlled by mechanism or some dynamics. Many cases it's very difficult to tell. So a simple simple simple rule is is is is the reduction rate.
+所以，很多是一种很有趣的症状，是许多不同材料合成过程中的症状。我们总是感到困惑，我们想知道生长过程，也就是化学过程，是由某种机制还是某种动力学所控制的。在很多情况下，很难判断。所以一个简单、简单、简单的规则就是，就是，就是，就是还原速率。
+
+Simple reduction rate is possible both for reduction and carbon reduction in this case means most properly this final product, final product is obtained by the dynamics. Because both forward and backward reduction same long very fast. In this case the final product is controlled by some dynamics. Same for the reduction rate or growth rate is very slow. Then most probably it's controlled by the very slow, they stop at the some 100 meters stage in the reduction where they stop.
+简单的还原率既适用于还原，也适用于碳还原。在这种情况下，最准确地说，是指最终产物，最终产物是由动力学过程获得的。因为正向和逆向还原反应同样都很快。在这种情况下，最终产物受某种动力学过程控制。还原速率或生长速率也非常慢。那么，这很可能是由非常缓慢的……控制的，它们在还原过程中的某个100米阶段就停止了。
+
+So the final product is not determined by some dynamics, it's determined by genetics.
+所以，最终产物不是由某种动态过程决定的，而是由遗传因素决定的。
+
+So during that. Simple model is usually created with we measure some assumptions and actually it's not true. There are many many factors within the simple within the size.
+所以在那个过程中。简单模型通常是基于我们测量到的一些假设创建的，但实际上并非如此。在简单的……在尺寸之内，有很多很多因素。
+
+So you you have to almost force a series of these active size.
+所以你几乎必须强制采用一系列这些活动尺寸。
+
+This we here with the first series of large materials with the nucleus is very small. But now with the atoms, uh, some some element then if only three elements then it's come higher very different from the vast value.
+这里我们来看第一系列大材料，其中原子核非常小。但现在有了原子，呃，一些一些元素，那么如果只有三种元素，它就会更高，与大值非常不同。
+
+So here is this three nucleus r is six atoms and it's quick nucleus is only one solid atom.
+所以这里，这三个核的 r 是六个原子，而快速核只有一个固体原子。
+
+Then it cannot shift surface as a as a geometric surface. It's it's more it's not smooth such a smooth sphere. Because this nucleus is made up of this this good atoms of continuous beam.
+那么它不能像几何表面那样移动表面。它更……它不那么光滑，不像一个光滑的球体。因为这个原子核是由这个……连续射束中的这些良好原子组成的。
+
+Also general consider is another another substance.
+另外，一般认为是另一种物质。
+
+Initially you put as a culture or selector is a culture positive culture reactive culture this substan so you use up you use you put nuclear forms into the they have a they have this surface all the time with steering or the wall steering this oxygen space space is gamma k over r k should be constant. Here gamma k is a substance of the surface energy of the k surface and r k is a distance from the center of this nucleus to this facet k of the next different facets you can look at it here you got this one large this gamma zero gamma one here is r zero gamma zero r zero here it's this one will be longer then it's gamma one will be large so then usually。
+最初，你把它作为培养物，或者选择器，是一种培养物、阳性培养物、反应性培养物，这种物质，所以你用完，你用，你把核形式放入其中，它们始终具有这个表面，带有导向或壁导向，这个氧空间，空间是……γk/rk 应该是常数。这里，γₖ是第k个表面的表面能，rₖ是从这个核的中心到下一个不同晶面的第k个晶面的距离。你可以在这里看，这里有这个大的……这个γ₀，γ……这里一个是 r 零，γ 零，r 零，这里这个会更长，所以 γ 一会比较大，那么通常……
+
+if we're passing as a large area, it means a more stable stiff end with small. This one is smaller, so the distance will be smaller. It's a larger; the distance also is larger.
+如果我们通过一个大面积，这意味着更稳定、更刚性的末端，以及较小的……这个更小，所以距离也会更小。它更大；距离也更长。
+
+They also consider this with some adding scissors or strips earlier, and it's a like here: strips earlier, and strips edge. Adding them together should be minimized.
+他们之前也考虑过这一点，加了一些剪刀或条带，就像这里：之前是条带，还有边缘条带。它们的总和应该最小化。
+
+Just so this one is a very good example taken from inspection solution growth. In this work case, a lot of work completion work.
+所以，这个是从 Inspection Solution Growth 中选取的一个非常好的例子。在这个工作案例中，大量工作完成工作。
+
+PD will be put in the PD row PD on this start with 6 PDC.
+PD 将被放入 PD 行。PD 在这里从 6 个 PDC 开始。
+
+Then we do gross, then this final set will be divided by the basically by this 2 times 1 is this weight. See if we drop this PW and one is PW then we it's in half these pieces. We are doing the on the surface and diffuse on the surface around this surface.
+然后我们取总和，最后这一组基本上会除以这个，2乘以1就是这个权重。看看如果我们去掉这个 PW，而另一个是 PW，那么它就把这些部分一分为二。我们是在表面上进行的，并在这个表面周围进行表面扩散。
+
+So the final set will be divided by this ratio. The ratio is 2 gross pieces. PW will be used for this PW much larger than 1 means PW much larger than PW.
+所以最终的集合将按这个比例进行划分。这个比例是2个整体部分。这里会用到 PW，PW 远大于 1，意味着 PW 远大于 PW。
+
+This incoming species they don't have enough time to twist they will stay there. Quickly earlier that underneath there is detectors for this kind of corner.
+这些进入的物种没有足够的时间扭转，所以会留在那里。很快，之前在下面有用于检测这种拐角的探测器。
+
+Then with larger than 1 there is we call it this atoms PD atoms we put it on the surface and diffuse a little bit so they diffuse virtually along these edges. They have this this this kind of product if we're taking the smaller than 1 means this can this atoms PD atoms diffuse so they come out to their circular sides and you have this product which will be much smaller than 1 you have this this more more. For passing to the crystals.
+然后，大于1时，我们称之为这些原子，也就是PD原子。我们把它们放在表面上，让它们稍微扩散一下，所以它们实际上会沿着这些边缘扩散。它们有这种、这种、这种产物。如果我们取小于1的值，就意味着这些PD原子可以扩散，所以它们会扩散到圆边，从而得到这个远小于1的产物。你有这个、这个、更多、更多。传到晶体上。
+
+So it's an excellent you know one of the published 10 years ago.
+所以这是一个非常好的，你知道，十年前发表的论文之一。
+
+You can see in many cases simple interpretation you definitely pass the step for gross versus in many cases they are very knowledge can be shared but in in vacuum in vacuum case in case of vacuum depletion you have many technologies many tools to help us in this in solutions they are not so many tools to help us in many cases only can help by from products up to the gross then it's not the evidence then we see the up to gross including so far they are not so many tools to see those so here we only consider this crystals they are single crystals in many cases it's liquids you can be thin for example this. Thin the golden and the under TN high resolution TN you will see this stitches and this is.
+你可以看到，在许多情况下，简单的解释肯定能让你通过粗略与……之间的步骤。在许多情况下，这些知识可以共享，但在……在真空中，在真空耗尽的情况下，有许多技术和工具可以帮助我们处理这个……解决方案，帮助我们的工具并不多。在很多情况下，只能从产品层面帮助我们，直到 gross，但那并不是证据。然后我们看到，直到 gross，包括到目前为止，还没有那么多工具能看到那些，所以在这里我们……只考虑这些晶体。它们在许多情况下是单晶。液体也可以很薄，比如这个。薄的金色和下面的 TN 高分辨率 TN，你会看到这些接缝，而这是。
+
+scenario. First, the actual events: March 22 happened, typically the either 1 or 5 go to 0. For PEPT, then it's not so clear, this one is a single crystal.
+场景。首先，实际事件：3月22日发生了，通常要么1，要么5变成0。对于 PEPT 来说，就不那么明确了，这个是单晶。
+
+This one is also a single crystal.
+这个也是单晶。
+
+C is the thin.
+C 是薄的。
+
+So you might consider this as liquid, then you see you would have a droplet, and the surface, and so the surface changes. Eh should be satisfying this condition if the force balance, and so the Eh is 1, and so forth, and the balance, then it's Eh will have this surface energy of the liquid, surface energy of the nucleus energy, the liquid, the substrate, and also surface energy of the substrate, then it's 3, which would satisfy this condition, R higher.
+所以你可以把它看作液体，然后你会看到液滴和表面，因此表面会发生变化。呃，如果力平衡满足这个条件，那么 Eh 应该等于 1，等等，然后这个平衡，那么，Eh 将具有液体的表面能、核的表面能、液体的、衬底的……还有衬底的表面能，那么就是3，这将满足这个条件，R更高。
+
+The interface, Rs is the substrate, then Eh is the liquid. For thin, Rs cos is usually it's a compact angle, this has a weighting angle for most surfaces, we call it the compact angle, so compact angle for droplet, we assume a droplet, the Eh is a liquid, compact angle is Eh, this angle, not this one. In many cases we think this is this one, no, it's not true, it's this one.
+界面，Rs 是衬底，那么 Eh 是液体。对于薄的，Rs cos 通常是一个接触角，对于大多数表面，它有一个加权角，我们称之为接触角，所以，对于液滴的接触角，我们假设液滴，Eh 是液体，接触角是 Eh，也就是这个角，而不是这个角。在很多情况下，我们认为这是这个，不，不是，不是这个，而是这个。
+
+And for smaller than 90, it's a. If we think about water, water droplet, it's smaller than 90 degrees, it's not liquid, it's larger than 90 degrees, it's hydrophobic,
+小于90度时，它是一个……如果我们考虑水，水滴，它小于90度，它不是液体，如果大于90度，它就是疏水的。
+
+so then it's thin, and have a weight.
+所以它很薄，并且有重量。
+
+就是你买点卡随便买，但是你给 ChatGPT 充值，那它就不一定。
+You can just buy some cards, but if you top up ChatGPT, it’s not guaranteed.
+
+Almost from same layer on the surface, on the surface surface is called a super hydrophobic lane, with dropping like heat,
+几乎来自表面的同一层，表面被称为超疏水层，具有像热量一样的滴落，
+
+like it was dropping like this. The angle was here, here, and this super hydrophobic, super hydrophobic,
+就像这样滴落。这个角度在这里、这里，而这个超疏水，超疏水，
+
+我是那个，我小乔，呃，大乔，然后未来迪，然后都有标，都是都是。
+I’m that one—I, Xiao Qiao, uh, Da Qiao, and Weilidi—all labeled, all, all.
+
+你答应了吗？
+Did you agree?
+
+不是，他就留留着跳出来了
+No, it just stayed there and popped out.
+
+。
+.
+
+这
+This
+
+is called excess age, edge, similar to a surface energy.
+称为界面能，类似于表面能。
+
+So it's n cubic sites is very special sites. It's a terrible site.
+所以，n 个立方晶格位点是非常特殊的位点。这是一个糟糕的位点。
+
+Then if we can realize 2D location, then you can realize layer by layer purpose.
+那么，如果我们能够实现二维定位，就可以逐层实现目标。
+
+等一下，我
+Wait, I...
+
+mean
+mean
+
+— 由 LecSync 生成

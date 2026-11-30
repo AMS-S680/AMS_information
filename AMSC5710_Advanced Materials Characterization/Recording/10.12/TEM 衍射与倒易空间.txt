@@ -1,0 +1,2181 @@
+TEM 衍射与倒易空间
+日期: 2026年10月12日 12:36
+语言: 英语 → 中文
+时长: 2小时32分1秒
+
+哎，那啥，我感觉去那儿注意点白水边的概率。 老师看着咱俩说得一天比一天靠谱。
+Uh, well, I think if I go there, I’ll be more likely to notice the white water edge. The teacher looks at the two of us and says, “Day by day, we’re becoming more credible.”
+
+其实我今天已经很靠谱了，但是在我心里——
+Actually, I’ve already been pretty reliable today, but in my heart—
+
+你今天已经很靠前了，你要做得全完了。
+You’re already very reliable today. You need to finish the whole thing.
+
+那个时候我已经很靠谱了。
+By then, I was already very reliable.
+
+哦，但是所有在我身边的人都选择了那两个，这边的那三个。
+Oh, but everyone around me chose those two, and the three here.
+
+你看，你这带头作用了。
+Look, you’re taking the lead.
+
+对，所以我没有抢得过他们。我只能——
+Right, so I never managed to catch up with them. I can only—
+
+没人往后是好，太困了。我现在我只是很精神萎靡，如果需要的话——
+No one going back is good. I’m too tired. I’m just really rundown right now. If I need to—
+
+不会太困了。
+I won't be too sleepy.
+
+我需要阳光，我需要阳光。
+I need sunlight. I need sunlight.
+
+我可以会需要一点阳光。
+I might need a little sunshine.
+
+我也需要阳光。我感觉其实人需要活着。
+I need sunshine too. I feel that people actually need to be alive.
+
+原来大家都——
+It turns out everyone—
+
+不是，你主动一会儿，那边那边不是要修路吗？
+No, take the initiative for a bit. Aren’t they planning to build a road over there?
+
+哪儿没有？
+Where not?
+
+是吗？
+Really?
+
+我不知道啊，修路的声音我还听不见。
+I don't know. I can't even hear the sound of the road being repaired.
+
+因为那边他不是——
+Because over there, he isn’t—
+
+我们小区是断路，我知道。
+Our apartment complex has power outages. I know.
+
+对，我是今天他们小区在除草，7点有病。
+Right, they were mowing the grass in their neighborhood today. There was an illness at 7.
+
+是吗？
+Really?
+
+我看了一眼，带了一眼。
+I took a look. I glanced at it.
+
+我的天啊。
+Oh my God.
+
+因为我们在一块，其实。
+Because we’re together, actually.
+
+我在一块。
+I’m together.
+
+而且我我我出发的时候，他正好停了。
+And when I—I—I started off, he happened to stop.
+
+哈哈哈。
+Hahaha.
+
+7点除到10点，他7点就出发的。
+From 7 to 10, he left at 7.
+
+对。
+Right.
+
+那我出发的时候，他刚——
+So when I left, he had just—
+
+10点多一点，我7点半之后。
+A little after ten. After 7:30.
+
+啊？
+Huh?
+
+那么早就过来了。
+You came so early.
+
+10点应该10点多出发的，我11点在那个街口集合吗？我应该10点多出发。
+We should be leaving around ten. Should I meet you at that street corner at eleven? I should leave around 10.
+
+没有出场在家。
+I didn’t show up at home.
+
+他会先跑出去。
+He’ll run out first.
+
+拉死他
+Chop him to death.
+
+。
+.
+
+拉死他。
+Tie him up until he dies.
+
+Um, before that, we classified interactions into elastic scattering and inelastic scattering. So elastic means, right, during the scattering process, the energy of the electrons, or the surge—right, so they do not lose electrons to anybody else.
+嗯，在此之前，我们将相互作用分为弹性散射和非弹性散射。所以，弹性意味着，对吧，在散射过程中，电子的能量，或者说脉冲——对吧，所以它们不会把电子损失给其他任何东西。
+
+And we always say elastic scattering of what? Of electrons. Which electrons?
+我们常说，什么的弹性散射？电子的。哪些电子？
+
+We're always talking about the incoming electrons. So this says we're talking about the elastic scatters, incident electrons. That'll be scattered by your piece of specimen.
+我们说的始终是入射电子。所以这里说的是，我们讨论的是入射电子的弹性散射。这些电子会被你的试样散射。
+
+All right? And then we say, uh, we probably don't look at in two different branches. The first branch, uh, is the so-called back-scattered electrons, the boxy back, right, being collected from the top of the—well, the top surface of the specimen.
+明白吗？然后我们说，呃，我们可能不会在两个不同的分支中查看。第一条分支，呃，是所谓的背散射电子，方形的背，对吧，是从顶部收集的——嗯，样品的顶表面。
+
+Then the other part is also elastic scattered. Then, uh, this is forward scattered, so this back-scattered. This is forward scattered.
+然后另一部分也是弹性散射的。然后，呃，这是向前散射，所以这是背散射。这是向前散射。
+
+All right? So they are collected. From the back surface of the specimen.
+明白吗？所以它们会被收集起来。从样品的后表面。
+
+So that's the only difference. Most of them are scattered, elastically scattered electrons. All right? Then what we have been talking about in the use of these, in the scaling electron microscopy, so this one's already talked about.
+所以唯一的区别就是这个。其中大多数是散射电子，即弹性散射电子。明白吗？那么，我们一直在讨论这些在标度电子显微镜中的应用，所以这个已经讲过了。
+
+Right? But then we haven't really touched the base of this one. Right?
+对吧？但这个的基础部分我们其实还没有真正涉及。对吧？
+
+Which will be utilized in the transmission electron microscope. Right? That is, of course, coming topic. Right? In which we're going to analyze the diffraction of these electrons in to find out the structure information of a piece of useless solid.
+这将在透射电子显微镜中得到应用。对吧？当然，这是接下来要讲的内容。对吧？在其中，我们将分析这些电子的衍射，以找出一块无用固体的结构信息。
+
+Right? Now, of course, we're also going to use these beams, right, and try to understand the contrast of time.
+对吧？当然，我们也会使用这些电子束，对吧，并试图理解时间的对比。
+
+How do they correlate to the specific structures in the specimen?
+它们与样本中的特定结构有何关联？
+
+right, and then of course this is elastic, then there will be in-elastic structures. So we're talking about elastic and elastic; we're always referencing the incident electron beam, all right? So in-elastic scattered electrons also refers to that one, that may be incident beams after it's been scattered by the crystalline solids, right, being locked to certain amount of energy. To the solids, right, so that you will see these part of electrons do have certain amount of loss, right, and by analyzing it you get to infer what—
+对，然后当然，这是弹性结构，那么也会有非弹性结构。所以我们讨论的是弹性散射和非弹性散射；我们始终指的是入射电子束，明白吗？所以，非弹性散射电子也指这个，也就是入射电子束在被晶体材料散射之后，对吧？被锁定在一定的能量范围内。对固体来说，对吧，所以你会看到这些电子确实会损失一定的能量，对吧，通过分析它，你可以推断出什么——
+
+Sorry, you want to—
+抱歉，你想——
+
+—where does this transferred energy go to?
+——这个转移的能量去了哪里？
+
+关键不是这个位置，不是这个位置。
+The key isn't this position, not this position.
+
+In a chemical composition and electronic structure, information.
+在化学组成和电子结构中，信息。
+
+Right, but then in the loss vector, right, we didn't really touch based on that, this will be weighted as to what data.
+对，但之后在损失向量中，对吧，我们并没有真正根据这一点进行处理，这会根据什么数据进行加权。
+
+不是。
+No.
+
+And then we do talk about the consequence of being elastic scattering process, right, which is basically our wave process that we have talked about in one way or another, many times, right, so when you have this thing that—
+然后我们确实谈到了作为弹性散射过程所造成的后果，对吧，这基本上就是我们以这样或那样的方式多次讨论过的波过程，对吧？所以当你有这个东西时——
+
+我觉得应该有。
+I think there should be.
+
+—that's specific about the energy to the specimen, electrons, that will cause these electrons to be.
+——这是关于能量传递给试样、电子的特定情况，这会导致这些电子……
+
+它不太一样。
+It’s a little different.
+
+—about the Fermi level and about—
+——关于费米能级，以及关于——
+
+我的标题和标题。
+My title and the title.
+
+—about the material does happen. These electrons will be displacing from.
+——关于材料确实会发生。这些电子会从……中移位。
+
+就是另一面是翻页，我这儿能看到页数。
+The other side is for turning the page, and I can see the page number here.
+
+They are known as electrons. Right?
+它们被称为电子。对吧？
+
+So see, these are, uh, the same process in FPS when you use actually full.
+所以你看，这些，呃，和 FPS 中的过程是一样的，当你实际上使用完整……
+
+对，222。
+Yes, 222.
+
+And then in those case, uh, here is that we just use a different acceleration source, we're using high-energy electrons. Instead of, uh, X-ray beams. Right?
+然后在那种情况下，呃，我们只是使用了不同的加速源，我们使用的是高能电子。而不是，呃，X射线束。对吧？
+
+But the process is very similar. Right? So we have secondary electrons, right, and this part of electrons together with the depth of electrons have been used in obtaining image in a scanning electron microscope, and in the last chapter, right, last week, we talked about how do we understand the contrast of plane, right, by using different electrons being used.
+但这个过程非常相似。对吧？所以我们有二次电子，对吧？扫描电子显微镜中就是利用这部分电子以及电子的深度来获取图像的。在上一章，也就是上周，我们讨论了如何理解平面的对比度，对吧？通过使用不同的电子。
+
+对，刚刚那个。
+Right, the one just now.
+
+Expected electrons, or secondary electrons. Right? So there, there is difference, right, what we, uh, form the image using different target electrons.
+预期电子，也就是二次电子。对吧？所以，这里是有区别的，对吧？我们，呃，使用不同的靶电子来成像。
+
+Right? Now, of course, what happens with these stars in SEM, which is also relevant to this beam scattering process, right, so here we're talking about the excitation of this secondary electron production is the consequence of excitation process. Right? So what that happens, right, uh, the excitation will be followed, and that will be generating, uh, known as AES, tutorial process, or J electron to configuration, and also characteristic X-rays from the materials. Right? From that, we'll be able to, uh, analyze the complex position of the materials that, uh, I will not discuss in the, uh, SEM, right, this will be.
+对吧？那么，当然，这些星体在扫描电子显微镜中会发生什么，这也与这种束散射过程有关，对吧，所以，这里我们讨论的是次级电子产生的激发，这是激发过程的结果。对吧？所以会发生什么，对吧，呃，激发之后，就会产生，呃，称为 AES 的教程过程，或者从材料中产生 J 电子态，以及特征 X 射线。对吧？由此，我们将能够，呃，分析材料的复杂位置，呃，我不会在，呃，SEM中讨论，对吧，这将是。
+
+Uh, wait until later, uh, when we're talking about EUs. Right? Uh, together for this topic of analytical electron microscopy.
+呃，等一下，等我们谈到 EUS 时再讲。对吧？呃，关于分析型电子显微镜这个主题一起。
+
+Right? We're going to skip the visible light part of the. So in essence. So this is the whole thing, I mean, how, uh, different interactions, right, of the high-energy electrons with the solid will lead to different signals, and in which microscope you're going to analyze which part of the signals, and the name of the user information from the material. So this is probably one of the most important parts, right, in terms of this principles that you need to master.
+对吧？我们要跳过……的可见光部分。所以，本质上。所以这就是全部，我的意思是，呃，不同的相互作用，对吧，高能电子与固体的相互作用方式不同，会产生不同的信号，以及在哪些显微镜下分析信号的哪一部分，以及从材料中获取的用户信息的名称。所以，这可能是你需要掌握的这些原理中最重要的部分之一，对吧？
+
+Right? Now, of course, uh, a bit of the review that we've been, uh, for.
+对吧？现在，当然，呃，我们一直在，呃，复习的一些内容。
+
+对。
+Right.
+
+Techniques, specific techniques involved, that we'll summarize in this last part. Right? So to review what we have done for SEM as a topic is to finish, right?
+技术，也就是所涉及的具体技术，我们会在最后一部分进行总结。对吧？所以，回顾一下我们已经完成的SEM主题，就是结束，对吧？
+
+So SEM stands for scanning electron microscopy. Right? So, uh, if you would recall, right, we're good to have, uh, electron microscope, known as the scanning electron microscope, to carry out all relevant calculations, right, therein.
+SEM 代表扫描电子显微镜。对吧？那么，呃，如果大家还记得的话，对吧，我们已经有了，呃，电子显微镜，也就是扫描电子显微镜，进行所有相关的计算，对吧，就在其中。
+
+Right? So in this microscope, right, we say we mainly focus on two different types of electrons in this dimension: secondary electrons and secondary electrons. Right?
+对吧？所以在这种显微镜中，我们主要关注两个不同类型的电子：二次电子和……二次电子。对吧？
+
+We'll talk about that. Right? Uh, so that leads you to the contrasting SEM imaging.
+我们会讨论这一点。对吧？呃，所以这就引出了对比型扫描电子显微镜成像。
+
+And we say, um, this one is not sensitive to the mechanical composition or the mass of the that atoms. Right? Positive to that materials. But this, right, so, uh, you will be able to sort of, you know, obtain some kind of information when using that scattered electrons.
+我们说，嗯，这个对原子的机械组成或质量不敏感。对吧？对那些材料是正的。但是这个，对吧，呃，当你使用那些散射电子时，就能获得某种信息。
+
+Right? And then, uh, we spent quite a bit of time talking about the instrumentation and the consequence, uh, for SEM imaging. Right? Now, remember, to build an electron microscope, you need to start from the electron source.
+对吧？然后，呃，我们花了相当多的时间讨论了仪器设备，以及它对扫描电子显微镜成像的影响。对吧？现在，记住，要制造一台电子显微镜，需要从电子源开始。
+
+Right? And then we're going to control the trajectory of electrons by using the electromagnetic lens. Right? Now, after that, in the SEM, the question forward, these beams, electron beams, right, bridge the surface of the sample.
+对吧？然后，我们将利用电磁透镜来控制电子的轨迹。对吧？接下来，在扫描电子显微镜中，问题在于，这些束，也就是电子束，对吧，会穿过样品表面。
+
+Right? And interact with the sample. You collect the signals.
+对吧？并与样品发生相互作用。你收集这些信号。
+
+Using, uh, detector. Right? So in this process, we did mention an important concept, which is known as the spatial resolution.
+使用，呃，探测器。对吧？所以在这个过程中，我们提到了一个重要的概念，称为空间分辨率。
+
+Right? So that is probably one of the most important things, right, uh, you need to handle in the topic of SEM. Right? So what determines the spatial resolution in the SEM imaging process?
+对吧？所以，这可能是SEM这个主题中最重要的内容之一，对吧？呃，你需要掌握这一点。对吧？那么，SEM 成像过程中是什么决定了空间分辨率？
+
+So we divide it into two parts of the contributions. One is from the instrumentation itself, and the other is coming from the so-called interaction volume. That describes the scatter process of the incident electrons by how it expands in the volume of specimen.
+所以，我们把它分为两部分来讨论。一部分来自仪器本身，另一部分来自所谓的相互作用体积。这描述了入射电子在试样体积内散射时如何扩展。
+
+Right? So we know both, uh, will play roles in the final resolution of the specimen. Right? So specifically for instrumentation part, right, you at least know three things will affect your final resolution, even without the existence of the so-called interaction volume.
+对吧？所以我们知道，这两种因素都会影响样品的最终分辨率。对吧？所以，具体到仪器设备这一部分，对吧，你至少知道有三件事会影响最终的分辨率，即使不存在所谓的相互作用体积。
+
+That is the size of the electron probe, the lens system, how perfect it is. And lastly, a matching pixel size in between the probe size and the pixel size of the detector. So you need to have that sort of, uh, idea of, you know, so eventually I have a spatial resolution in the imaging that is most important parameters in the, in the imaging process. I need to know, you know, what kind of thing I can manipulate in order to achieve the best imaging resolution.
+那就是电子探针的尺寸，以及透镜系统及其完美程度。最后，探针尺寸与探测器像素尺寸之间要匹配。所以你需要有那种，呃，概念，你知道，所以，归根结底，成像中的空间分辨率是成像过程中最重要的参数。我需要知道，为了获得最佳的成像分辨率，我可以调整哪些参数。
+
+So, so that is, uh, pretty much what is being taught in the SEM last week. Right? Now, we do touch the base of, uh, uh, TEM.
+所以，这基本上就是上周在 SEM 里讲的内容。对吧？现在，我们确实会接触到，呃，呃，TEM 的基础。
+
+Right? Saying that, uh, we're understanding from the point of view what is the difference in between the TEM and SEM, or, well, the only difference was one letter, S and T. Right?
+对吧？也就是说，呃，我们是从……的角度来理解TEM和SEM之间的区别，或者说，嗯，唯一的区别就是一个字母，S 和 T。对吧？
+
+S stands for scanning, T stands for transmission. Right? Whereas scanning process, uh, is also available in a transmission electron microscope, actually.
+S 代表扫描，T 代表透射。对吧？而扫描过程，呃，实际上也可以在透射电子显微镜中进行。
+
+Right? But the real difference is really for SEM, you are collecting every signal from the top surface of the sample for TEM, you're pretty much collecting everything from the back surface, the bottom of the sample. Right? This so-called transmission.
+对吧？但真正的区别在于，对于扫描电子显微镜，你是在采集样品顶表面的每个信号；对于透射电子显微镜，你基本上是从背面，也就是样品的底部收集所有信号。对吧？所谓的透射。
+
+Right? So that defines the difference. Right? So don't just, uh, uh, be sentenced to that.
+对吧？所以，这定义了其中的区别。对吧？所以不要只是，呃，呃，被定罪于那件事。
+
+In the scanning electron microscope, you can scan the electron probes. Well, in the transmission electron microscope, you can scan the electron probes as well. Right? You understand the concept. Right? So, uh, that serves as a quick review of what we have been doing and, uh, today, we're going to move into the very important but quite different understanding in the transmission electron microscope.
+在扫描电子显微镜中，你可以扫描电子探针。嗯，在透射电子显微镜中，也可以扫描电子探针。对吧？你理解这个概念。对吧？所以，呃，这算是对我们所学内容的快速复习，然后，呃，今天，我们将转向透射电子显微镜中一种非常重要但又截然不同的理解。
+
+Right? So we talk about what kind of information we're going to get from TEM. Right?
+对吧？所以，我们要讨论一下通过透射电子显微镜（TEM）可以获得什么样的信息。对吧？
+
+You know, last lecture I kind of introduced a little bit. I compared it to the information I'm getting from the SEM. One of the most important information you obtain from TEM is the so-called microstructure of the samples.
+你知道，上节课我稍微介绍了一下。我把它和从 SEM 获得的信息进行了比较。您从TEM中获得的最重要的信息之一，就是所谓的样品微观结构。
+
+Uh, especially microstructure of a piece of, uh, crystalline solid. Right? Now, uh, how do we get the information from crystals?
+呃，尤其是某种结晶固体的微观结构。对吧？那么，呃，我们如何从晶体中获取这些信息呢？
+
+That, uh, the collection of metal or the most classical method is through diffraction. Right? Uh, so we're going to spend quite a bit of time to explain, uh, what is diffraction.
+收集金属信息，呃，最经典的方法是通过衍射。对吧？呃，所以我们会花相当多的时间来解释，呃，什么是衍射。
+
+发力器呢？
+What about the actuator?
+
+What is some of you may have experience with X-ray, which is also a diffraction-based technique. Right? And here we're going to look at the, you know, similar but diverse from what we know, uh, using X-ray through diffraction, et cetera.
+你们有些人可能接触过X射线，这也是一种基于衍射的技术。对吧？在这里，我们要看看，你知道，与我们通过衍射等方法使用X射线所了解的类似但又有所不同的……
+
+In which case, uh, things are interpreted from the radial space, and here, uh, whenever we talk about electron diffraction, right, we bring up to our to another space, which is called the reciprocal space. Right? Uh, so from there, you will realize, right, without the technical information, um, understand what is crystal structure of a piece of solid, right, and what is the, uh, scientific definition of the structures in terms of the real space lattice and the reciprocal space lattice. There's no way we can look into the topic of diffraction. So, uh, in today's lecture, I'll, my, my lecture will be pretty much focused on the, uh, scientific definitions of how do we define the crystalline structure and, uh, what are the scientific terminologies that will be used, right, uh, in describing the crystalline structures.
+在这种情况下，呃，我们是根据径向空间来解释这些数据的；而在这里，呃，每当我们谈到电子衍射时，对吧，我们会把它转换到另一个空间，称为倒易空间。对吧？呃，所以从那里，你会意识到，对吧，不用技术信息，嗯，就能理解一块固体的晶体结构是什么，对吧，以及，呃，从实空间晶格和倒易空间晶格的角度来看，这些结构的科学定义是什么。我们根本无法深入探讨衍射这个主题。那么，呃，在今天的讲座中，我，我的，我的讲座将主要集中在，呃，我们如何科学地定义晶体结构，以及会使用哪些科学术语，对吧，呃，在描述晶体结构时。
+
+Right? So we're going to do that today.
+对吧？所以，我们今天会讲这个。
+
+Right? Uh, so as you see, right, our focus of the TEM will be focused on what we could have the, uh, diffractions. Um, um, today we're going to cover A and B, so we'll talk about, uh, the most important feature of the system, which is symmetry. Right?
+对吧？呃，所以正如你们所看到的，对吧，我们对 TEM 的关注将集中在我们可能有的，呃，衍射现象上。嗯，嗯，今天我们讲A和B。首先，我们会讨论这个系统最重要的特征，也就是对称性。对吧？
+
+And then we'll talk about the scientific definition to describe it from a material space and reciprocal space. And, uh, next week we're going to move into how do we understand the electron scattering or diffraction process and their meaning using the diffraction patterns from the reciprocal side.
+然后，我们将从实空间和倒易空间的角度，讨论用于描述它的科学定义。呃，下周我们将探讨如何利用倒易空间中的衍射图样来理解电子散射或衍射过程及其含义。
+
+还有两个月的期末。
+The final exam is still two months away.
+
+And then, uh, a bit of practice on diffraction pattern index.
+然后，呃，稍微练习一下衍射图样的指数标注。
+
+黄建峰老师，你可以不要给他考试。
+Professor Huang Jianfeng, you can skip giving him the exam.
+
+Uh, we'll also bring in.
+呃，我们也会引入。
+
+而且可以几个月时间的期末。
+And the final exam could be in a few months.
+
+It stands for.
+它代表。
+
+这个吗？
+This one?
+
+So and then to.
+然后到……
+
+那个所有所有就一个期中。黄建峰只有黄建峰的期中。他的期中是11月9号。他的期末是12月9号。差了。
+All of it, all of it, is just one midterm. Huang Jianfeng only has Huang Jianfeng’s midterm. His midterm is on November 9. His final exam is on December 9. It’s different.
+
+你觉得经历了他的期中应该他的期末就会。
+You think that after his midterm, his final exam will...
+
+他那个。
+His...
+
+Right? So, uh.
+对吧？所以，呃。
+
+他那个我还没看。
+I haven’t seen his exam yet.
+
+To the row today, the major row today, uh, of just some crystals. Right? So when we look at the crystal crystals and how we differentiate.
+到今天的这一行，也就是今天的主要一行，呃，只是一些晶体。对吧？所以，当我们观察这些晶体，以及我们如何区分它们时。
+
+用反着讲。
+Say it the other way around.
+
+Uh, of these crystals.
+这些晶体的。
+
+你觉得所有的话应该这个才是第一期。
+You think that all the content should be, this is the first episode.
+
+Right? So if we look at crystal, you pretty much know it's a crystal. And, uh, the very, uh, common example would be, uh, if you get a piece of quartz, right, uh, versus a piece of glass.
+对吧？所以，如果我们看到一个晶体，基本上就能知道它就是晶体。呃，一个非常常见的例子是，呃，如果你拿到一块石英，对吧，呃，和一块玻璃。
+
+Right? Um, so if you I, I gave you two solids. One is quartz, the other is glass.
+对吧？嗯，所以，如果我……我给你两块固体。一个是石英，另一个是玻璃。
+
+Right? And then ask you, uh, would you be able to tell which is a crystal, which is not? What can you do?
+对吧？然后问你，呃，你能分辨出哪一个是晶体，哪一个是非晶体吗？你能做什么？
+
+XRD.
+XRD。
+
+What can you do? Well, there are many ways you can do, because, uh, the properties of a crystal differs significantly from a non-crystal. Well, the reason why I bring this to, uh, this work, some of you may, may not know.
+你能做什么？嗯，你可以用很多方法来做，因为，呃，晶体的性质与非晶体有很大不同。嗯，我之所以把这一点和这项工作联系起来，你们有些人可能知道，也可能不知道。
+
+Because of them are made of the same, uh, material or composition. So both quartz and, uh, glass are made of a silicon, dioxide, SiO2. So their composition is the same. Right? But nonetheless, uh, with the same composition, um, they have very different properties.
+因为它们由相同的，呃，材料或成分制成。所以，石英和玻璃都是由二氧化硅，也就是 SiO₂ 组成的。所以它们的成分相同。对吧？但尽管成分相同，它们的性质却非常不同。
+
+For example, silicon, the oxide in the form of quartz is highly anisotropic, and glass is isotropic. So it's two different things. Now I'll give you two pieces of material and then ask you, uh, can you tell the difference?
+例如，二氧化硅以石英的形式存在时具有高度的各向异性，而玻璃则是各向同性的。所以这是两种不同的东西。现在我给你们两块材料，然后问你们，呃，你们能分辨出区别吗？
+
+Well, we're just taking it and looking at it probably not. Most of them are transparent. Right?
+嗯，我们只是拿起来看看，大概不是。大多数都是透明的。对吧？
+
+Then what you can do.
+那么你可以做的是。
+
+Very simple ways. Right? Don't tell me you're going to use some very complicated.
+非常简单的方法。对吧？别告诉我你会用一些非常复杂的……
+
+There's all structure.
+所有结构都在那里。
+
+Like that. Not that complicated.
+像那样。没那么复杂。
+
+What can you do?
+你能做什么？
+
+收它吗？什么？金钱花？
+Should I collect it? What? Money?
+
+Melting?
+融化？
+
+And you smash it.
+然后你把它砸碎。
+
+磨一下不行吗？
+Can’t we just rub it a little?
+
+So in the core, in every case.
+所以在核心中，每种情况下都是如此。
+
+啊，都磨。
+Ah, grind them all.
+
+Right?
+对吧？
+
+你说磨一下要用那个光学效应镜看它的表面吗？不是。
+Are you saying that to check its surface after sanding, I need to use that optical effect mirror? No.
+
+Right?
+对吧？
+
+They have to.
+他们必须这样做。
+
+晶体和飞机的区别。
+The difference between a crystal and an airplane.
+
+Right? So that's.
+对吧？所以那就是。
+
+收。对啊。那glass的话是不会有那个玻璃化温度的。
+Collect. Yeah. Glass doesn’t have a glass transition temperature.
+
+玻璃化温度。
+Glass transition temperature.
+
+Uh, very, uh, ordered determinate surfaces, no.
+呃，非常，呃，有序的确定性表面，不。
+
+说得上。
+It can be said.
+
+Right?
+对吧？
+
+你不能再说了。
+You can't say any more.
+
+All right, we're done. And, uh, next question would be. So for determinants, uh, these materials can be terminated because we already find that it's
+好了，我们结束了。那么，呃，下一个问题是。所以对于确定性，呃，这些材料可以终止，因为我们已经发现它是……
+
+你刚刚说这个答案是啥？
+What did you just say the answer was?
+
+But glass doesn't.
+但玻璃不行。
+
+翻译进步上我俩说的话。
+Translate what the two of us said in terms of progress.
+
+Sure. So what determinants have?
+当然。那么，有哪些决定因素？
+
+So there must be something, right? Must be something determinant. Right?
+所以肯定有什么东西，对吧？肯定是某种决定因素。对吧？
+
+That something, uh, is you have to think about how matters are formed. So matter is composed of atoms. And how matters are formed.
+那个东西，呃，就是你得思考事物是如何形成的。所以，物质是由原子组成的。以及物质是如何形成的。
+
+You stacked atoms together. Right? But in crystals, you need to stack these atoms in a specific manner of the so-called following a certain periodic order.
+你把原子堆叠在一起。对吧？但在晶体中，你需要以特定的方式堆叠这些原子，也就是遵循某种周期性排列。
+
+Right? So you stack them this way, or that way, in a three-dimensional space. Follow certain rules.
+对吧？所以，你把它们以这种方式或那种方式堆叠在三维空间中。遵循一定的规则。
+
+Right? So let us say you put the first atom here, then the next atom here, and there, and there, and hammer the next one. Right?
+对吧？所以，假设你把第一个原子放在这里，然后把下一个原子放在这里、这里和这里，再把下一个原子敲进去。对吧？
+
+So where you're going to put these atoms have a special sequencing order. It's not a random. Right? So if you're going to put it in random way, right, uh, you would not form this kind of structure.
+所以，你要把这些原子放在这里，它们有一个特殊的排列顺序。这不是随机的。对吧？所以，如果你把它随机排列，对吧，呃，你就不会形成这种结构。
+
+So, so that's a trick. Right? Now, uh, so, uh, you're going to use, uh, one word, right, to, uh, describe the trick, uh, that we're going to see a bit later, is the so-called symmetry. Right? And that will be the first topic we discuss today. Right? Now, here, uh, since we're talking about the crystalline structures, right, and people will ask you, so, uh, what is the crystalline structure?
+所以，这就是一个技巧。对吧？现在，呃，所以，呃，你要用，呃，一个词，对吧，来，呃，描述这个技巧，呃，我们稍后会看到的，就是所谓的对称性。对吧？这将是我们今天讨论的第一个主题。对吧？那么，呃，既然我们正在讨论晶体结构，对吧，人们会问你：那么，呃，什么是晶体结构？
+
+The common conclusion is you also talk about some people talk about crystal lattice. Crystal lattice, crystalline structure. Are they the same thing?
+常见的结论是，你也谈到过一些人所说的晶格。晶格，晶体结构。它们是一回事吗？
+
+Now, here I'm going to tell you, they are not the same thing. Right? So when we're talking about crystalline structures, it's very common terminology in context.
+现在，我要告诉你们，它们不是一回事。对吧？所以，当我们谈到晶体结构时，这是该语境中非常常见的术语。
+
+Right? Uh, really, callus, right, two fundamentals. Right?
+对吧？呃，其实，callus，对吧，两个基础概念。对吧？
+
+One is called atom I'm sorry, the basis, and the other is called the lattice. Uh, so what are they? Right?
+一个是原子——抱歉，是基元——另一个是晶格。呃，那么它们是什么？对吧？
+
+Basis, right, are made of real atoms. So we say matter is made of atoms, you have to stack atoms. So you have to have something.
+基组，对吧，是由实际的原子构成的。所以我们说，物质是由原子构成的，原子必须堆叠起来。所以你必须有某种东西。
+
+Right? Atom is the basis. Right?
+对吧？原子是基础。对吧？
+
+The basis, uh, is not necessarily a single atom.
+基础，呃，不一定是一个原子。
+
+Right? And you can have a number of atoms, two, three, or as many as you wish. Right?
+对吧？你可以有任意数量的原子，两个、三个，或者任意多。对吧？
+
+And that is called a motif, or a basis, right, for the crystalline structures. And then it's a thing I'm talking about. So how are we going to place it in a certain order?
+这被称为晶体结构中的基元，对吧？然后，这就是我正在谈论的东西。那么，我们要如何按照一定的顺序排列它呢？
+
+That forms the lattice. Right? And you see, lattice is composed of points.
+这构成了晶格。对吧？你看，晶格是由点组成的。
+
+And each of the points, right, does not have a volume. Right? And what you have put in the basis into the lattice, you form the crystalline structure.
+而且每个点，对吧，都没有体积。对吧？把基元放入晶格中，就形成了晶体结构。
+
+Or in other words, right, the crystalline structure, right, can be abstractive to a lattice pattern. Without a real lattice, I see what you mean. Right? So that's the correlation individuals. And in most cases, when we're talking about symmetry is a bit around all analysis, depressions, right, are all based on the crystalline lattice.
+换句话说，对吧，晶体结构，对吧，可以抽象为一个晶格图案。没有真正的晶格，我明白你的意思。对吧？所以，那就是相关个体。而且在大多数情况下，当我们谈到对称性时，所有分析、凹陷，对吧，都或多或少是以晶体晶格为基础的。
+
+Right? Are based on the crystalline lattice form. So you say crystalline structure less important?
+对吧？基于晶体晶格形式。所以你是说，晶体结构没那么重要？
+
+Right? Where are the atoms also important? Right? Nonetheless, a lot of these questions are based on the lattice, which does not contain any atoms at all.
+对吧？原子的位置也很重要吗？对吧？尽管如此，很多这些问题都是基于晶格的，而晶格中完全不包含任何原子。
+
+So the crystal lattice is an abstractive definition from the crystalline structure. Right? Now, we're going to have a practice, uh, in the next chapter, and you're going to see, uh, later.
+所以，晶体晶格是从晶体结构中抽象出来的定义。对吧？现在，我们会在下一章进行练习，呃，你们稍后会看到，呃。
+
+Right? So I'm here, as I said. First of all, crystals have different properties.
+对吧？所以，正如我所说，我在这里。首先，晶体具有不同的性质。
+
+Here, what I'm trying to emphasize is a certain symmetry. So what is symmetry? I mean, here I put down a few examples, and I trust that everyone of you, uh, heard about the word symmetry, and what is the symmetry, and play around with symmetry when you're young, and things like that.
+这里，我想要强调的是某种对称性。那么，什么是对称性呢？我的意思是，我在这里列出了几个例子，我相信你们每个人都听说过“对称性”这个词，什么是对称性？你们小时候也玩过对称性之类的。
+
+Right? Right? Nonetheless, right, uh, what I will ask you, uh, what are exactly the symmetry that is, right, to describe?
+对吧？对吧？不过，呃，我想问的是，呃，到底要描述哪些对称性，对吧？
+
+What is the symmetry? Right? You, you can think.
+对称性是什么？对吧？你可以想一想。
+
+So what is the symmetry definition of symmetry? Right? And that has to nail down into the exact symmetry elements.
+那么，对称性的定义是什么？对吧？而且必须精确确定对称元素。
+
+Right? Uh, but then in a piece of a crystal lattice, right, uh, we're going to need to use two distinct types of symmetries. One is called the point symmetry, and the other is called the translational symmetry.
+对吧？呃，但在晶体晶格的一部分中，对吧，呃，我们需要使用两种不同的对称性。一种称为点对称，另一种称为平移对称。
+
+Right? So that is the two different types of symmetry. Uh, crystal lattice have in a conventional definition. Right?
+对吧？所以，这就是两种不同的对称性。呃，按照传统定义，晶体晶格具有……对吧？
+
+So, so I have to assume from, uh, find it myself. In the conventional definition, that means, uh, in unconventional definition, something might be different. Yeah.
+所以，所以我得假设，呃，自己去找。按传统定义，这意味着，呃，按非传统定义，情况可能会有所不同。对。
+
+So we're going to see that, how that happens. Right? But let's stick to the conventional definition first.
+所以我们会看到这是如何发生的。对吧？不过，我们先坚持使用传统的定义。
+
+So a crystal is a crystal lattice plus like a point symmetry, and the translation symmetry. Right? And, uh, mathematically, there are ways to describe it in a very straightforward manner.
+所以，晶体就是晶格加上点对称和平移对称。对吧？而且，呃，从数学上来说，有一些方法可以非常直接地描述它。
+
+So the point symmetry, all of the point symmetry elements need to form a point group. Right? So a crystal lattice, there will be 32 point groups, and for translation symmetries, you want to form the same thing, and they have the translation group. Right? Now, uh, I think I have listed the definition of the mathematical definition of a group.
+所以，点对称性方面，所有的点对称元素必须构成一个点群。对吧？所以，对于晶格，会有32个点群；对于平移对称性，你也想形成同样的东西，它们具有平移群。对吧？现在，呃，我想我已经列出了群的数学定义。
+
+Right? I have no intention to let you to go through it, but I'm going to use it as an example to introduce the translation symmetry. Right? Uh, translation symmetry is intrinsic, right, or in all definition of a crystal lattice.
+对吧？我无意让你通读一遍，但我会以此为例来介绍平移对称性。对吧？呃，平移对称性是晶体晶格所有定义中固有的，对吧？
+
+Right? Now, let's see, uh, what we're going to involve, what translation symmetry. Right?
+对吧？现在，我们来看看，呃，我们要涉及什么，也就是什么平移对称性。对吧？
+
+Now, briefly, right, when you define the symmetry group, right, you're going to have two criteria. One is you have to define the group of elements, and in the case of symmetry, uh, this is the symmetry operators. Right? With symmetry operational elements, with symmetry elements that are involved. Right? And then you have to define operation, which is a binary operation among the symmetry that the group elements.
+现在简单说一下，对称群的定义有两个标准。一是必须定义元素的群，在对称性的情况下，呃，这些是对称运算。对吧？用对称操作元素，用所涉及的对称元素。对吧？然后你必须定义运算，也就是群元素之间的一种二元运算。
+
+Right? So let's see, in the case of translation symmetry, what does that mean? Now, here I put down a two-dimensional lattice.
+对吧？那么我们来看一下，在平移对称性的情况下，这是什么意思？现在，我在这里画了一个二维晶格。
+
+Right? And here I put down, uh, A1 and A2, and it has the two vectors. Right? Uh, describing this lattice. Right? So the group of elements in the translation symmetry group, there are actually each of individual lattice vectors.
+对吧？这里我标出了，呃，A1 和 A2，也就是它的两个矢量。对吧？呃，描述这个晶格。对吧？所以，平移对称群中的元素群实际上就是各个单独的晶格向量。
+
+That is integrated then, because if I know all of them, I know how the lattice looks like. All right? So that's the elements.
+那么这些就整合起来了，因为如果我知道了所有这些，我就知道晶格是什么样的。明白吗？所以，这些就是元素。
+
+Now, what about the binary operation of lattice symmetry operation? Uh, associated with the translational group. Right?
+那么，格子对称操作的二元运算呢？呃，与平移群相关。对吧？
+
+Is the vector summation. Right? What do they mean, vector summation? That is the high school, you should know. A1 is a vector, A2 is a vector, a vector summation is A1 plus A2.
+是向量求和。对吧？他们说的“向量求和”是什么意思？那是高中内容，你应该知道。A1 是一个向量，A2 是一个向量，向量相加就是 A1 加 A2。
+
+That gives you a set vector, which is called this one. Right? So that's the vector summation.
+这就得到了一个向量，称为这个。对吧？所以这就是向量求和。
+
+Now, of course, you can have different combinations of vectors. For example, right, you can have A1 plus A1. So that means the lattice is pending, right, into that direction.
+当然，向量可以有不同的组合。例如，对吧，你可以有 A1 加 A1。所以这意味着晶格沿那个方向延伸，对吧。
+
+Right? You can add another A1, it's pending again, again. So translation symmetry as you see is very important for so-called crystals. Why?
+对吧？你可以再加一个 A1，它又会悬垂，又会。所以，正如你们所看到的，平移对称性对于所谓的晶体非常重要。为什么？
+
+Now, we just said you have the atoms in there, as a unit block. Right? You cue the crystal.
+刚才我们说过，原子以单元块的形式存在于其中。对吧？你触发晶体。
+
+How? You're going to extend it indefinitely. In principle.
+怎么？你要无限延伸它。原则上。
+
+Right? In the three-dimensional space. So it's the way that how are we to put it one by one and extend it?
+对吧？在三维空间中。所以，我们要怎么把它一个一个地放进去并扩展出来呢？
+
+Right? And, and that tells you how would you be able to extend. So that is the so-called translation symmetry. Right? So there are some properties associated with the translation group, and we'll speak now very important that's not required.
+对吧？而且，这告诉你该如何扩展。所以这就是所谓的平移对称性。对吧？所以，平移群具有一些相关的性质，我们现在会讲到，这非常重要，但不是必需的。
+
+It's just that I want you to have the idea, right, what does translation symmetry mean in terms of building up the crystal lattice. Right? Basically, you just add up and extend your lattice.
+我只是想让大家理解，对吧，平移对称性在构建晶体晶格方面意味着什么。对吧？基本上，你只要把晶格叠加并延伸出去。
+
+That's the translation symmetry.
+这就是平移对称性。
+
+All right. Uh, point symmetry. Right?
+好的。呃，点对称性。对吧？
+
+As said, it's the front. Right? Uh, point symmetry have one rule, is that in the symmetry operation, you must have at least one point, not two. At least one point, not two.
+正如所说，这是正面。对吧？呃，点对称有一个规则：在对称操作中，必须至少有一个点，不能有两个。至少有一个点，而不是两个。
+
+Right? So let's see, uh, what does that mean by looking at the example. Right? So there are a few different types of point symmetry operations.
+对吧？那么我们来看一下，呃，通过看这个例子，这到底是什么意思。对吧？所以，点对称操作有几种不同类型。
+
+Uh, including the inversion, rotation of the point inversion, and the mirror. Right? But that we're going to see how they are used one by one.
+呃，包括反演、点反演旋转和镜像。对吧？不过，我们会逐一了解它们是如何使用的。
+
+Uh, first comes first. Right? Uh, inversion center. Right? So what is the inversion center? Right? So if you have defined the origin here, right, and you have an object here, right, the inversion of this object to this inversion point, that's the origin, would be here. Right? So that's the inversion. Or mathematically, it's more easy to understand. You stand with a coordinate, X, Y, Z, the inversion of it would be minus X minus Y minus Z.
+呃，先来先得。对吧？反演中心。对吧？那么，什么是反演中心？对吧？所以，如果你在这里定义了原点，对吧，这里有一个物体，对吧，那么这个物体关于这个反演点的反演，原点会在这里。对吧？所以这就是反演。或者从数学上来说，这样更容易理解。你用一个坐标，X、Y、Z，它的反演就是负X、负Y、负Z。
+
+Right? So that's the inversion operation. Very straightforward. All right? So then in that operator, symmetry operating process, you see there's one point fixed.
+对吧？所以这就是反演操作。非常简单明了。明白吗？那么，在这个操作，也就是对称操作过程中，你可以看到有一个点是固定的。
+
+Which point is fixed? The origin. It's fixed.
+哪个点是固定的？原点。它是固定的。
+
+That was the origin. All right? So that was the, the what do I mean by, uh, point symmetry is you have to pick one point always fixed. Then, uh, the second ones would be the rotations.
+那是原点。明白吗？所以，呃，我所说的点对称，就是必须始终选择一个固定点。然后，呃，第二类是旋转。
+
+And that is also very easy to understand. Right? Uh, rotations means, right, you can find the rotation axis. Right? And the rotation operation one is a ball, you end up with exactly the same object, uh, as before.
+这也很容易理解。对吧？呃，旋转意味着，对吧，你可以找到旋转轴。对吧？旋转操作中，旋转轴是一个球，最终得到的物体和之前完全相同。
+
+Right? So that's the inversion symmetry. So for example, right, every one of this has this one point rotation.
+对吧？所以这就是反演对称性。比如，对吧，这些中的每一个都有这个点旋转。
+
+What does that mean? Right? A ball is, uh, tells you how many rays you got to rotate.
+这是什么意思？对吧？一个球，呃，告诉你需要旋转多少条射线。
+
+Right? One ball is 360 divided by, divide, divided by 1. Right? So that's 360. That means I stand here, and this is my rotation axis, and I rotate it 360 degrees.
+对吧？一个球是360除以，除，除以1。对吧？所以是360。这意味着我站在这里，这是我的旋转轴，然后我绕它旋转360度。
+
+I go back to myself. Right? So every one of us have a one ball rotation, or every object in the world has this one ball rotation.
+我又回到了原来的位置。对吧？所以，我们每个人都有一个球的自转，或者说，世界上每个物体都有这个球的自转。
+
+Right? Now, two ball rotation is a little bit different. Right? So since you guys are in CHK campus, right, there are many ghost stories about CHK.
+对吧？现在，两球旋转则略有不同。对吧？所以，既然你们都在CHK校园里，对吧，关于CHK有很多鬼故事。
+
+But one of the very common ones I think similar story during mainland as well is that, uh, so you walk, right, late at night, uh, for a very quiet path, and you see a girl very slim, uh, walking in front of you, have a very nice ponytail, which looks great. Right? So, so you, you walk a bit fast and pass her, and I look back and see exactly the same ponytail, everything.
+但我认为，其中一个非常普遍的故事，和大陆的类似故事也很像，就是，呃，所以你深夜走路，对吧，呃，走在一条非常安静的小路上，你看到一个非常苗条的女孩，呃，走在你前面，留着非常漂亮的马尾辫，看起来非常漂亮。对吧？所以，你加快脚步从她身边走过，回头一看，发现她还是那条漂亮的马尾辫，一切都一样。
+
+And that one has a two ball rotation symmetry. Right? So that means main stand here, you rotate 180 degrees.
+而那个具有二球旋转对称性。对吧？所以这意味着，这里的主要部分旋转180度。
+
+Oh, you see the same knee. All right? So that is, uh, what it's about. Right? Two ball rotation symmetry.
+哦，你看到的是同一个膝盖。明白吗？所以，呃，这就是它的意义所在。对吧？两个球的旋转对称性。
+
+Now, similar things, and again, happen with three ball, four ball, six ball, is that it's a rotation angle is being changed by 20, 90, and 60. So, so these are the rotation operations. Right?
+现在，类似的情况同样适用于三球、四球、六球，也就是说，旋转角度分别变化20、90，以及60度。所以，这些就是旋转操作。对吧？
+
+Uh, associated with.
+呃，与……相关的。
+
+Now, uh, that's not the end of it. Right? So we talk about inversion center.
+现在，呃，这还不是全部。对吧？所以我们来谈谈反演中心。
+
+We talk about, uh, rotation. Right? Now, we're going to bring the two of them together is that one after another.
+我们讲的是，呃，旋转。对吧？现在，我们要把这两个放在一起，也就是说，一个接一个。
+
+Let me first do the rotation, then after that, we will do an inversion. So the combination of the two will see whether it's going to bring in new symmetry element at all. All right?
+我先进行旋转，然后进行反转。所以，把这两种操作结合起来，看看是否会引入新的对称元素。明白吗？
+
+So now, let's think about the one ball plus inversion. It's like one. So I rotate it 160, oh, sorry, 360 degrees.
+那么现在，我们来考虑一下“一个球加反演”。就像一个。所以我把它旋转160，哦，抱歉，360度。
+
+And then I do the inversion. So that is the same as not doing anything and doing the inversion. Is that right? Yeah. So one bar rotation, which is, uh, uh, rotation one ball rotation plus an inversion center is identical to inversion center. Right? So nothing new.
+然后我进行反演。所以这和什么都不做，然后进行反演是一样的。对吗？对。所以，一次杆旋转，也就是，呃，呃，旋转一次球杆旋转，再加上一个反演中心，等同于反演中心。对吧？所以没什么新意。
+
+All right? Now, how about two ball rotation? So basically, you rotate it, uh, 180 degrees.
+明白吗？那么，两个球的旋转呢？所以基本上，你把它旋转，呃，180度。
+
+Right? And then you do the inversion. Now, what happens?
+对吧？然后进行反转。那么，会发生什么？
+
+So this chart, uh, gives you a hero picture. Is that right? So you just start from A, right?
+所以，这张图，呃，给你一张英雄图片。对吗？所以你就从 A 开始，对吧？
+
+So you take 180 degrees that way. This location, but that's not the end of the story. Right? You have to do an inversion that way to point B. Right? So if you look at the relationship between A and B, what's the relationship?
+所以你朝那个方向转180度。这个位置，但故事还没结束。对吧？你必须那样反转到 B 点，对吧？所以，如果你看一下 A 和 B 之间的关系，它们是什么关系？
+
+It's a mirror plane in between two of them. So two bar rotation is equivalent to a mirror operation. That is a new operation, though. It's not the same as two bar rotation.
+它们之间有一面镜面。所以，二杆旋转等同于镜像操作。不过，那是一种新的操作。这和两次旋转并不相同。
+
+Two rotation is not the same as inversion. Right? So two bar rotation, or two plus an inversion, bring you a new element, which is the mirror.
+两次旋转并不等同于反演。对吧？所以，二重旋转，或者说二重旋转加反演，会得到一个新的元素，也就是镜像。
+
+Right? Mirror plane. Right? So that's a new one. Well, you can try the, uh, three bar, four bar, and the six bar, uh, in a similar manner and trying to figure out the symmetry, uh, uh, relationship among the, uh, points.
+对吧？镜面。对吧？所以这是一个新的。嗯，你可以试试，呃，三杆、四杆和六杆，呃……以类似的方式，试着弄清楚这些点之间的对称关系。
+
+Right? And you will find that three bar and six bar does not bring you any new symmetry element at all. But four bar does. Right? So here, if you're going to summarize, all of the others is a mirror.
+对吧？你会发现，三重旋转轴和六重旋转轴根本不会产生任何新的对称元素。但四次轴会。对吧？所以在这里，如果你要总结的话，其他所有内容都是镜像。
+
+Right? So to summarize, all of the, uh, the, uh, symmetry elements, right, so by, uh, introducing the inversion center to the original, uh, rotations, we create, uh, new, uh, mirror operation. And a new four bar operation. And add them together, uh, here, in a piece of a crystal.
+对吧？所以，总结一下，所有的，呃，对称元素，对吧，也就是说，通过在原来的，呃，旋转中引入反演中心，我们创建了新的镜像操作。以及一个新的四重旋转操作。然后把它们加在一起，呃，这里，在一块晶体中。
+
+That is here I emphasize. Right? For the point symmetry elements, we have eight independent ones.
+我在这里强调这一点。对吧？对于点对称元素，我们有八个独立的。
+
+And they are one, two, three, four, six rotations. An inversion center. Uh, mirror plane operation.
+它们分别是1次、2次、3次、4次和6次旋转对称。一个反演中心。，镜面操作。
+
+And a four bar rotation operation. So that's all we have. For the point symmetry operators. That's not about eight. Right? It's not about. But that eight symmetry operators already lead to the generation of 32 point groups.
+以及四次旋转操作。所以我们只有这些。对于点对称操作。那不是关于八的。对吧？不是关于……但这八个对称操作已经能产生32个点群。
+
+And that 32 point groups, uh, eventually, uh, determine the seven crystalline systems and the 14 lattice lattice. And that will be discussed, uh, will be later, right, in terms of the characteristics in the following chapter. Right? Uh, but then, right, now let's say, uh, crystal lattice have both point symmetry and the translation of symmetry.
+而这32个点群，呃，最终，呃，决定了七种晶体体系和14种晶格。这将在后面讨论，对吧？也就是在下一章讨论其特征。对吧？呃，不过，对吧，现在我们假设，呃，晶体晶格同时具有点对称性和平移对称性。
+
+Now, here I just only talk about point symmetry. Right? Now, I separately talk about the translation of symmetry. Now, if you combine the two of them, uh, they are going to produce some new symmetry element as well.
+现在，我只谈点对称性。对吧？现在，我单独谈谈平移对称性。现在，如果把这两个结合起来，呃，它们也会产生一些新的对称元素。
+
+And that will actually describe all of the possible symmetry operators in a piece of a crystal lattice. Right? Uh, so that, uh, how that happened, uh, well, if you're going to use mathematical layers, a long story, uh, but here the intention is just to let you see, right, what are the possible symmetries that are in there in a crystal lattice. So instead of going through the induction process, I'm going to tell you the result is that at the, at the end, you're going to generate another two new types of symmetry operators.
+这实际上可以描述晶格中所有可能的对称操作。对吧？呃，所以，呃，这是怎么来的呢，呃，好吧，如果你要用数学层面来解释，那篇篇幅很长，呃，但这里的目的只是让你看看，对吧，晶格中可能存在的对称性有哪些。所以，我就不讲归纳过程了，直接告诉你结果是，在最后，你会得到另外两类新的对称操作。
+
+Right? One is called the skew axis, and the other is called glide planes. Right? Uh, the understanding is actually quite straightforward.
+对吧？一种称为斜轴，另一种称为滑移面。对吧？呃，其实理解起来很简单。
+
+Right? Now, you have point symmetry operator. So that's pretty much rotation based.
+对吧？现在，你有一个点对称运算符。所以这基本上是基于旋转的。
+
+Right? After you do that, you have to do translation. Translation is what? Translation is move.
+对吧？做完那个之后，你还得进行平移。平移是什么？翻译就是移动。
+
+Right? So that means you have to combine rotation and the move. That's all.
+对吧？所以这意味着你必须把旋转和移动结合起来。就这些。
+
+Right? So there are two different ways. Right?
+对吧？所以有两种不同的方法。对吧？
+
+Um, you're going to do this. One is the so-called skew axis that combines directly to rotation and the move. Right? So you can read about the definitions, which is let's see, but that, that's just look at one example and you're going to appreciate right away.
+嗯，你要这样做。一种是所谓的斜轴，它直接将旋转和移动结合起来。对吧？所以你可以了解一下这些定义，怎么说呢，不过那个，只要看一个例子，你就会马上明白。
+
+So here, right, the skew axis, uh, can be labeled as N. This is surface of P. Right?
+所以这里，对吧，偏斜轴，呃，可以标为 N。这是 P 的表面。对吧？
+
+So what is N? N is the fold of rotation, for example, if you have two folds, that means you rotate your 180 degrees. Okay? And what is P? P is the lens, right, that you are moving defined as a fraction, uh, of the one unit that is vector.
+那么，N 是什么？N 是旋转轴。例如，如果有两个折点，就意味着你旋转了 180 度。明白吗？那么，P 是什么？P 是透镜，对吧，它被定义为一个向量单位的某个分数，呃。
+
+Right? So that P must be a integer and that is smaller than N. Now, taking two ones, two axis example.
+对吧？所以 P 必须是整数，并且小于 N。现在，以两个轴为例。
+
+Right? So if you have two fold rotation, right, then P can only be one because there has to be an integer and this is smaller than two. Right? So you have two one skew axis. Right?
+对吧？所以，如果有二重旋转，对吧，那么 P 只能是 1，因为 P 必须是整数，而且小于 2。对吧？所以你有两个一斜轴。对吧？
+
+And that means one. So you're going to operate for, uh, two fold rotation first. Right? So, uh, rotate it to 180 degrees. Right? But that's not the end of it because now I'm going to move along the axial directions to a half of the lattice vectors.
+这意味着一个。所以你首先要进行，呃，二重旋转操作。对吧？所以，呃，把它旋转到180度。对吧？但这还不是终点，因为现在我要沿轴向移动到晶格矢量的一半。
+
+Right? So there's a one over two. Right?
+对吧？所以是二分之一。对吧？
+
+So rotate two fold plane a half. And that you finish, uh, this symmetry operator. All right?
+所以，二重旋转平面旋转了二分之一。这样你就完成了，呃，这个对称操作。明白吗？
+
+And to complete the symmetry operation, you're going to rotate again for 180 degrees. And time a half. So if you finish that plane, you are actually end up at the other lattice point.
+为了完成对称操作，你还需要再旋转180度。还有半次。所以，如果你完成这个镜面操作，实际上会到达另一个晶格点。
+
+All right? So, so that's how, uh, it works in a piece of a crystal lattice in terms of the skew axis. Right?
+明白吗？所以，这就是晶体晶格中关于斜轴的运作方式。对吧？
+
+Another time is also straightforward. It's called the glide plane. So you have skew axis, you rotate a plane. Right? But don't forget, you have another type of slightly different operations in terms of point symmetry.
+另一种情况也很简单。它叫滑移面。所以，你有一个斜轴，然后旋转一个平面。对吧？但别忘了，还有一种点对称操作，只是略有不同。
+
+Uh, is the, uh, mirror plane. Right? So in this, in this category, right, then you're going to carry out a mirror image, but that's not the end of it.
+呃，是，呃，镜面。对吧？所以在这一类中，对吧，你要进行镜像操作，但这并不是终点。
+
+You're going to glide along a certain direction of this plane. Right? After you do the mirror image, so this might end up a mirror image here, end up have to glide this distance, and then.
+你要沿着这个平面的某个方向滑动。对吧？做完镜像之后，这里可能会得到一个镜像，最终需要沿着这个距离滑动，然后……
+
+A mirror image and glide again. So, so this is the, uh, glide plane operations. Now, with that, right, that gives you in total, right, combining the point groups and the translation of groups, uh, is during all these new symmetry elements included that leads to the generation of 230 space groups, uh, at that number, uh, used to describe all of the crystalline systems potential crystalline systems exist. Right? So this is a, a bit of a, uh, basic understanding of, uh, symmetry and why that is important.
+镜像，然后再平移。所以，这就是，呃，滑移面操作。那么，这样一来，对吧，这总共就，对吧，把点群和平移群结合起来，呃，在所有这些新对称元素被纳入后，就会生成230个空间群，呃，就是这个数量，呃，用于描述所有可能存在的晶体系统。对吧？所以，这就是对对称性以及它为何重要的一个基本理解。
+
+In, uh, crystal lattice. Right? Now, with that, uh, let's now, all right, go to go back to look at this table that I showed earlier.
+在，呃，晶体晶格中。对吧？那么，呃，现在我们回到刚才那张我展示过的表格。
+
+So this table summarizes the, uh, possible rotation, uh, or, uh, rotation symmetry element in a crystal lattice. Right? So, uh, here, show here.
+所以，这张表总结了晶体晶格中可能的旋转，呃，或者说旋转对称元素。对吧？所以，呃，这里，展示在这里。
+
+So by looking at this table, right, intuitively, you're going to use this image.
+所以，通过看这张表，对吧，凭直觉，你会使用这个图像。
+
+Anything strange about this table?
+这张表有什么奇怪的地方吗？
+
+Not strange? Looks normal?
+不奇怪吗？看起来正常吗？
+
+Yeah.
+对。
+
+Yeah. Fine. Right?
+对。好的。对吧？
+
+This is at least something. Then you can see, right? So, uh, this table, it tells you there's no five and there's nothing above seven.
+这至少算点什么。然后你就能看到了，对吧？所以，呃，这张表告诉你，没有5，7以上也没有。
+
+Right? And does that make sense? Right? So in a natural world around you, do you see five-fold symmetry rotation symmetry?
+对吧？明白吗？对吧？那么，在你周围的自然界中，你能看到五次对称或旋转对称吗？
+
+You don't?
+没有吗？
+
+What's this?
+这是什么？
+
+It doesn't matter.
+没关系。
+
+Is that another five-fold symmetry? Yeah? Well, of course, there are a lot of things around you, flowers and then all this art crafts and then things.
+那是另一种五次对称吗？是吗？嗯，当然，你身边有很多东西，比如花，还有这些艺术工艺品之类的。
+
+A lot of them kind of are a lot of them are five-fold symmetry. But the five-fold symmetry is there. Uh, there anything else?
+其中很多，很多都有五次对称性。但五次对称性是存在的。呃，还有别的吗？
+
+Seven-fold of opposite symmetries? Of course. Right? Even if this isn't exist, you can create. So in the world around you, well, there are in, uh, the symmetry, the, the role of, uh, sorry, the, the fold of the point symmetry, it can be as many as you wish.
+七重反向对称？当然。对吧？即使这个不存在，你也可以创造出来。所以在你周围的世界里，嗯，存在着，呃，在对称性中，呃，这个，这个……抱歉，这个，点对称的折叠，可以任意多。
+
+Right? Whatever. Right?
+对吧？随便。对吧？
+
+But here, in this table, right, I only list one, two, three, four, six.
+但在这里，这张表里，对吧，我只列了1、2、3、4、6。
+
+Right? So what went wrong?
+对吧？所以哪里出错了？
+
+What is going on here?
+这里发生了什么？
+
+Let's figure out what is going on. You have to figure out. So what is the difference in between the thing I'm talking about here and the thing I'm talking about here?
+让我们弄清楚发生了什么。你得弄清楚。那么，我在这里说的这个东西和我在这里说的这个东西有什么区别？
+
+So here, I ask you, in the world around you, do you see five-fold symmetry? And the answer is yes. And then here, obviously, I didn't say in the world around you, I say in the piece of first line lattice.
+所以在这里，我问你们，在你们周围的世界中，你们能看到五次对称吗？答案是肯定的。然后这里，显然，我没有说“在你周围的自然界中”，而是说“在第一行晶格中”。
+
+Right? So the condition is different. Right? Now, the question becomes straightforward.
+对吧？所以条件是不同的。对吧？现在，这个问题就很简单了。
+
+So what's the difference between the world around you and the piece of crystal lattice?
+那么，你周围的世界和一块晶体晶格有什么区别？
+
+So crystal lattice must have something that the world around you doesn't have. Is that right? So we just say crystal lattice modifies the piece of crystal lattice.
+所以，晶格一定具备你周围的世界所不具备的东西。对吗？所以我们只是说，晶格会修饰晶格的一部分。
+
+So the beauty of crystal lattice is, is, it can infinitely in a three-dimensional space. Is that right? In principle.
+所以，晶体晶格的美妙之处在于，它可以在三维空间中无限延伸。对吗？原则上。
+
+So that has the so-called translation symmetry in a conventional definition. So you can be built, right? What is the translation symmetry? So the translation symmetry in labeled is capability to be extended in a three-dimensional space.
+所以，按照传统定义，它具有所谓的平移对称性。所以你可以构建它，对吧？什么是平移对称性？所以，标记中的平移对称性是指能够在三维空间中扩展。
+
+You can understand that way. Okay? So, uh, that is the condition we have to use. So you have to have the.
+你可以这样理解。明白吗？所以，呃，这就是我们必须使用的条件。所以你必须有这个……
+
+This is the symmetry as well. Um, do we have an answer? Why five-fold does not work?
+这也是对称性。嗯，我们有答案了吗？为什么五次对称行不通？
+
+Can you repeat the question?
+你能重复一下问题吗？
+
+If no, we have additional hints. Now, we have to have the translation symmetry. And we also know what is the consequence of the translation symmetry is that you can extend your lattice infinitely in a three-dimensional space.
+如果没有，我们还有其他提示。现在，我们必须具有平移对称性。我们还知道，平移对称性的后果是，你可以在三维空间中无限扩展晶格。
+
+Right? So if you don't know the answer, uh, we're going to go to, uh, Kindergarten game. Right?
+对吧？所以，如果你不知道答案，呃，我们就去玩，呃，幼儿园游戏。对吧？
+
+So, uh, here, I give you some things. Right? Now, they'll ask you, right, to put the shapes together.
+那么，呃，这里我给你们一些东西。对吧？现在，他们会要求你把这些形状拼在一起，对吧？
+
+Right? So that shape will cover the entire area of the floor. Right?
+对吧？这样，那个形状就会覆盖整个地板区域。对吧？
+
+So I give you squares. Can you do that?
+所以我给你正方形。你能做到吗？
+
+Yeah? Obviously, just pack it up. Right?
+对吧？显然，把它打包就行了。对吧？
+
+That works.
+这样就行。
+
+Could you do it?
+你能做到吗？
+
+And a square must do because they have four-fold symmetry, and now it's going to work. Right? So let me give you something that works in five-fold symmetry.
+正方形必须这样做，因为它们具有四次对称性，现在它应该能正常工作。对吧？那么，我来给你们一个适用于五次对称的东西。
+
+Right? I wanted to map out the floor the same way.
+对吧？我想用同样的方式绘制地板。
+
+Could you do that together?
+你们能一起做吗？
+
+Does that work? Right? When you put the third one, say, problems that's up here.
+这样可行吗？对吧？当你放第三个时，比如说，问题就放在这里面。
+
+Right? So what's the problem? Right? How, how are you going to get out this thing here?
+对吧？那么问题是什么？对吧？你打算怎么把这里这个东西弄出来？
+
+Right? What's another pentagon of this doesn't work. Right? So that's the, uh, very old paradox. Right? Uh, uh, long time ago, we said if you have something that was five-fold symmetry and you try to, uh, sort of fill the space, right, in a continuous manner, that doesn't really work.
+对吧？另一个这样的五边形不行。对吧？所以，这就是，呃，一个非常古老的悖论。对吧？呃，呃，很久以前，我们说过，如果你有一个具有五次对称性的物体，然后你试图，呃，以连续的方式填充空间，对吧，这其实不太可行。
+
+Right? So the translation symmetry is broken. Right?
+对吧？所以，平移对称性被打破了。对吧？
+
+In using the five-fold symmetry, including building blocks. Right? So that's why.
+在使用五次对称性时，包括构建模块。对吧？所以，这就是原因。
+
+Now, of course, we go to a bit of the, uh, science. Right? People ask you to solve this problem. Right? You tell me why the crystal lattice, right, uh, five-fold and anything above seven doesn't exist in terms of a four-fold symmetry.
+现在，当然，我们稍微讲一点，呃，科学内容。对吧？人们要求你解决这个问题。对吧？告诉我，为什么晶格，对吧，呃，五次对称以及七次以上的对称，在四次对称的情况下都不存在。
+
+Right? You've got a perfect, very nice shape. Right?
+对吧？你得到了一个完美的、非常漂亮的形状。对吧？
+
+Using the concept of a building of a crystal lattice. Right? So the idea is that you start with a vector, a lattice vector.
+运用晶体晶格的构建概念。对吧？所以，思路是从一个矢量，也就是晶格矢量开始。
+
+Right? Now, you're going to let it rotate. The angle of rotation theta equals to what? 360 divided by n.
+对吧？现在，你要让它旋转。旋转角度 θ 等于多少？360除以n。
+
+N is the fold of rotation. Is that right? So you rotate it, uh, counterclockwise.
+N 是旋转的次数。对吗？所以你逆时针旋转它。
+
+You rotate it clockwise. You pull two vectors. All right?
+你顺时针旋转它。你拉出两个向量。明白吗？
+
+So this is the original vector. Now, you pull two vectors. Rotate it. All right? Now, with the two vectors, what's going to happen?
+所以这是原来的向量。现在，你拉两个向量。旋转它。明白吗？那么，用这两个向量，会发生什么？
+
+You know the vector summation is going to bring you a new lattice point. Right? So AC plus AD equals to AE. Right? Then you see IAE because the symmetrical relationship must be in line with AB, which is a unique your original or initial lattice vector.
+你知道，向量相加会得到一个新的晶格点。对吧？所以 AC 加 AD 等于 AE。对吧？然后你会看到 IAE，因为对称关系必须与 AB 一致，而 AB 是你原来的或初始晶格矢量。
+
+Is that right? So they're on the same. Direction. And you're going to be multiplication integral multiplication relationship between the two.
+对吗？所以它们在同一条直线上。方向。你们接下来会讲乘积，也就是两者之间的乘积关系。
+
+So AE must equals to m times AB with m as an integral. All right? So you have, uh, a very fixed mathematical relationship in this one.
+所以，AE 必须等于 m 乘以 AB，其中 m 是一个积分。明白吗？所以，呃，这里有一个非常确定的数学关系。
+
+Now, you will see n can only take a pin lattice one, two, three, four, and six. So that's the mathematical solution. So you see, the trick is that you build a lattice.
+现在，你会看到 n 只能取一、二、三、四和六。所以这就是数学解。所以你看，诀窍就是构建一个晶格。
+
+Right? You build the translation symmetry. Right?
+对吧？你建立平移对称性。对吧？
+
+In the solutions. All right? So that's the, uh, uh, pretty introduction of how symmetry determines the lattice, uh, we're going to explore. And later. Right? Uh, but then, right, as I said, conventional, this is a conventional definition, and it's been there for many, many years.
+在解中。明白吗？所以，这就是，呃，呃，一个关于对称性如何决定晶格的简要介绍，呃，我们将进一步探讨。稍后。对吧？呃，不过，对吧，就像我说的，这是传统的，这是一个传统定义，已经沿用了很多很多年。
+
+Right? And we understand a crystal lattice five-fold symmetry to small the wall. Until I, um, can 10 years ago, some time ago. Right? Um, this is broken.
+对吧？我们理解，晶体晶格的五次对称性很小，以至于……直到我，嗯，可以……十年前，不久前。对吧？嗯，这个坏了。
+
+All right? So this is a pattern, all right, commonly found in the, uh, on the floor of your bathrooms, maybe. Right? All right? So, so let's look at this.
+明白吗？所以这是一种常见的图案，可能常见于浴室的地板上。对吧？明白吗？那么，我们来看一下这个。
+
+Right? So this doesn't happen to have a five-fold symmetry.
+对吧？所以这个恰好具有五次对称性。
+
+If you look at this. Yes. They do have the so-called five-fold.
+如果你看这个。是的。它们确实具有所谓的五次对称性。
+
+You put this point, you rotate it, right, there are five-fold symmetries. Right?
+你把这个点放在这里，然后旋转它，对吧，这里存在五次对称性。对吧？
+
+You have to change.
+你必须改变。
+
+And this is the pattern.
+这就是这个图案。
+
+So to define the translation symmetry of this pattern we talked about, right, we're going to look into that later. But the idea is that you define a unit. You define a unit. All right?
+所以，为了定义这个图案的平移对称性，我们刚才谈到了，对吧？我们稍后会再讲这个。但关键是要定义一个单位。你定义一个单位。明白吗？
+
+Then you're going to move this unit, right, one step and one step along the directions. Right? So that's how you define something.
+然后你会沿着这些方向，让这个单位移动一步，对吧？一步。对吧？所以，这就是如何定义某样东西。
+
+Now, let's look at this. Do we have such a unit? Now, in this one, it looks like the same as this one.
+现在，我们来看这个。我们有这样的单位吗？现在，这个看起来和这个一样。
+
+Right? Let's see. If I start with this, uh, do we have a unit?
+对吧？我们来看看。如果我从这个开始，呃，我们有一个单位吗？
+
+Right? So I start with this. This looks fine.
+对吧？所以我从这个开始。这看起来没问题。
+
+So this one is the same as this one.
+所以这个和这个是一样的。
+
+Table.
+表。
+
+Now, for the rest, if you're going to look at here, and there. But they stand here. Here, and there.
+现在，至于其他的，如果你要看这里和那里。但他们站在这里。这里，还有那里。
+
+You know what I'm saying? So it means it's not like moving this to the side. Right?
+你明白我的意思吗？所以这意味着，这并不像把这个移到一边。对吧？
+
+Well, you can try a few different things. Right?
+嗯，你可以尝试几种不同的方法。对吧？
+
+And you will see translation symmetry is not there. It's just the same one. That, that is to say, right, you can use, right, compared to the previous example I gave. Right? So here I'm using a unit of five-fold symmetry. All right? Uh, that does not cover, uh, the floor in a continuous manner, seamlessly.
+你会发现这里不存在平移对称性。它只是同一个。也就是说，对吧，你可以用它，对吧，和我之前举的例子相比。对吧？所以这里我使用的是五次对称单元。明白吗？呃，这并不能以连续、无缝的方式覆盖，呃，地板。
+
+Right? But if you're going to use two long beams, right, you can contain both the five-fold symmetry, rotation symmetry, and, right, map out the floor, right, in a continuous manner. There's no containing the translation symmetry. Right? And that discovery, uh, is basically the discovery of discovery of, uh, quantum prisms.
+对吧？但是，如果你要用两根长梁，对吧，你既可以保留五次对称性，也可以保留旋转对称性，而且，对吧，以连续的方式绘制出楼层平面，对吧。无法包含平移对称性。对吧？而这一发现，呃，基本上就是量子棱镜的发现。
+
+Right? So we're going to see, uh, a video, right, uh, should interview a scientist, right, talking about discovery of quantum prisms.
+对吧？所以我们要看一段视频，对吧？视频里应该会采访一位科学家，对吧？这位科学家会谈论量子棱镜的发现。
+
+So you want to slow it down.
+所以你想把它放慢。
+
+但是有的人真的就是天才，这也能行。
+But some people are truly geniuses, and this works for them.
+
+Matter is our world. Our world is, is matter is constructed of atoms that combine together to build molecules, which combine together to build materials that we can see.
+物质构成了我们的世界。我们的世界，物质是由原子构成的，原子结合形成分子，分子再结合形成我们能看到的材料。
+
+这叫抗。
+This is called “resistance.”
+
+The fact that matter is composed of atoms was speculated a long time ago. The Greeks spoke about it. They also speculated that there are some arrangements in which atoms are arranged.
+物质是由原子构成的这一事实，早在很久以前就已得到推测。希腊人曾对此进行过探讨。他们还推测，原子是按照某种排列方式排列的。
+
+Now, the beginning of science is science of the arrangement of atoms in matter started in 1912 with an experiment by a German scientist named von Laue. He showed that indeed a spherical floor before atoms have certain arrangement to them. That experiment that von Laue performed in 1912, the first time he performed it, and you shine a monochromatic which means single wavelength of X-rays onto a specimen, and the atoms in the specimen diffract that beam to form a pattern behind the specimen or back reflection in the front of the specimen. That pattern, which is composed of dots or circles, tell you everything about the structure in which the atoms are arranged.
+科学的开端——研究物质中原子排列的科学——始于1912年，由一位名叫劳厄的德国科学家进行了一项实验。他证明了，确实，原子在空间中具有某种特定的排列。冯·劳厄在1912年进行的那次实验，是他第一次进行的实验，然后用单色的，也就是说波长单一的X射线照射样品，样品中的原子使该射线发生衍射，从而在样品后方形成衍射图案，或在样品前方发生背散射。由点或圆组成的那个图案，能够告诉你原子在其中的排列结构。
+
+He looked at crystals and crystals mean meant that atoms are arranged in a way which is periodic. Periodic is like tiles on the floor. When you know the order, you can speculate where the next tile will be.
+他研究了晶体，而晶体意味着原子以周期性的方式排列。周期性就像地板上的瓷砖。当你知道排列顺序时，就可以推测下一块瓷砖会在哪里。
+
+Even if you don't see it, you know that the next tile will be there, and the next one there, so you know you understand the order. And in order to atoms, you can have several ways which you can rotate and have rotational symmetry. Rotational symmetry means the following. If you look at square tiles on the floor, and imagine that you turn it 90 degrees, and look again, you will not know that I turned it because it looks the same.
+即使你看不见，你也知道下一块瓷砖会在那里，再下一块会在那里，所以你知道，你理解了这个顺序。对于原子，你可以有多种旋转方式，并具有旋转对称性。旋转对称性是指以下情况。如果你看地板上的正方形瓷砖，想象一下把它旋转90度，然后再看，你不会知道我把它转了，因为它看起来还是一样。
+
+90 degrees again, and 90 degrees. You can do it four times, one, two, three, four, and it comes back to the same position. This is called four-fold symmetry.
+再转90度，再转90度。你可以旋转四次，一、二、三、四，它会回到原来的位置。这称为四次对称。
+
+Since 1912, up until 1982, when I performed my experiments, all the crystals were ordered. There was order to the atoms, and they were periodic. So the symmetry is that I'm allowed in periodic systems are one, two, three, four, and six.
+从1912年到1982年，也就是我进行实验的那一年，所有晶体都是有序的。原子排列有序，而且具有周期性。所以，在周期性系统中，允许的对称性有1、2、3、4和6。
+
+No five. And nothing beyond six.
+没有五。而且不超过六。
+
+And so based on that, the paradigm grew. The paradigm was created. The paradigm is something that does not come from, uh, theory, but comes from observations.
+所以，基于这一点，这一范式不断发展。这个范式被创立了。这个范式并非源自理论，而是源自观察。
+
+And the paradigm was that crystals are order and periodic, no exceptions. And in 1982, I have found a crystal within several crystals that were that acted like every other crystal, I discovered it in the electron microscope, they created a sharp diffraction like every other crystal, but it had five-fold rotational symmetry. Which was forbidden. By the paradigm. By the rules that the International Union of Crystallographers created.
+该范式认为，晶体具有有序性和周期性，毫无例外。1982年，我在许多其他晶体中发现了一种晶体，它和其他所有晶体一样，我在电子显微镜下发现了它。它像其他所有晶体一样产生了清晰的衍射图案，但却具有五次旋转对称性。这是被禁止的。按照范式。由国际晶体学联合会制定的规则所禁止。
+
+It was in the morning. I was alone in the electron microscope room looking at the new material they just created, composed of aluminum and manganese. Right there in the beginning of the morning, I looked at the material and it looked very strange to me.
+那是上午。我独自一人在电子显微镜室里，观察他们刚刚制备出来的一种由铝和锰组成的新型材料。就在那天早上的开始，我看着这种材料，觉得它看起来非常奇怪。
+
+And I took a diffraction and electron diffraction from that area that looked strange, and lo and behold, I see a diffraction pattern that has five-fold rotational symmetry. And that diffraction is composed of spots. So you count the spots.
+然后我用衍射仪和电子衍射仪对那个看起来很奇怪的区域进行了分析，结果不出所料，我看到了一个具有五次旋转对称性的衍射图案。而这个衍射图由一系列斑点组成。所以你数一下这些点。
+
+And I counted there were 10 spots. And I said, "No, cannot be." And I counted the other way, 10 spots.
+我数了一下，有10个斑点。我说：“不，不可能。”我又从另一个方向数了一遍，也是10个斑点。
+
+This cannot be. It implies five-fold rotational symmetry. I look again, and I study a little bit, and then I said, "I must, I must share it with somebody.
+这不可能。这暗示着五次旋转对称性。我再仔细看了一会儿，做了些研究，然后我说：“我必须，我必须把它分享给某个人。”
+
+" I mean, this is an amazing thing. The world, by the way, was done at National Bureau of Standards NBS in Washington, where I spent my sabbatical. So I looked in the corridor, it's a very long corridor, I looked right, I looked left, there was nobody there.
+“我的意思是，这是一件了不起的事情。顺便说一下，这个“世界”是在华盛顿的国家标准局（NBS）完成的，我休学假时就在那里。于是我往走廊里看了看，那是一条很长的走廊，我往右看，又往左看，那里一个人也没有。
+
+Nobody to share with. So I went back to the microscope, and I spent the whole day performing experiments. Now, what I thought was that this is a periodic material, which is twined.
+没有人可以分享。于是我回到显微镜旁，一整天都在做实验。我当时认为，这是一种周期性材料，是交织在一起的。
+
+Twined means that the atoms are arranged in such a way that they form a mirror image. One like this, and one like this. These are rows of atoms are arranged such in such a way that they form a mirror image of each other.
+“Twined”意味着原子以这样一种方式排列，从而形成镜像。一个像这样，一个像这样。这些原子排成的行以这样的方式排列，彼此形成镜像。
+
+And in between is the twin boundary.
+中间就是孪晶界。
+
+And I saw, I looked for twins. I couldn't find them. I make larger enlargements.
+我看到了，我寻找孪晶。我找不到它们。我放大了更多倍。
+
+Larger and larger. I could not find any twins there. So I was convinced from the first minutes of my observations that we don't have twins there.
+越来越大。我在那里找不到任何双胞胎。所以我从观察的第一分钟起就确信，那里没有双胞胎。
+
+So what is it, if not twins? And then it took two years to decipher for a couple of years, I was alone I was ridiculed, I was treated badly by my peers, and my colleagues, and the head of my laboratory came to me and smiling sheepishly, and he put a book on my desk and said, "Danny, why don't you read this and see that it is impossible what you are saying?" And I said, "You know, I teach this book.
+那么，如果不是双胞胎，那是什么？然后花了两年时间才弄明白。有那么几年，我孤身一人，还遭到了嘲笑，我受到了同龄人和同事的恶劣对待，而我实验室的负责人走到我跟前，腼腆地笑着，他把一本书放在我的桌上，然后说：“丹尼，你为什么不读一下这本书，看看你所说的不可能实现吗？”我说：“你知道，我就是教这门课的。”
+
+I don't need to read it. I know it's impossible, but here it is." This is something new.
+我不需要读它。我知道这是不可能的，但事情就是这样。”这是新东西。
+
+That person expelled me from his group. He said, "You are disgrace to our group. I cannot bear this disgrace, and he asked me to leave the group." So I left the group.
+那个人把我踢出了他的群。他说：“你是我们团体的耻辱。我无法忍受这种耻辱，他还让我离开这个团体。”所以我离开了那个团体。
+
+And he was a good friend of mine. I mean, but he could not, he could not stand that people say that this nonsense come from your group. This was the atmosphere. People not only did not believe in what I said, people were hostile.
+他是我的好朋友。我的意思是，但他无法忍受别人说这些胡说八道出自你们集团。这就是当时的氛围。人们不仅不相信我说的话，还对我怀有敌意。
+
+The community of non-believers was very large in the beginning. In fact, it included everybody. The leader of that group was Professor Linus Pauling, a two-time Nobel laureate.
+一开始，非信徒群体非常庞大。事实上，它包括所有人。该团体的领袖是两次诺贝尔奖得主莱纳斯·鲍林教授。
+
+He was a very important figure in the idol of the American Chemical Society, and to his last day, he was standing on stages and published papers saying that Danny Schaffman is talking nonsense.
+他是美国化学学会的偶像，一位非常重要的人物，直到生命的最后一天，他站在讲台上，发表论文说丹尼·沙夫曼在胡说八道。
+
+Two years later, I came back to Technion, and here I met Professor William Blair, who was the first person to believe in my observations. And we linked force, and he proposed a model, a theoretical model, that explains how these crystals could form. And the two of us sent a paper for publication, in a journal called Journal of Applied Physics. And the paper was rejected.
+两年后，我回到Technion，在这里我遇到了威廉·布莱尔教授，他是第一个相信我的观察结果的人。我们把力联系起来，他还提出了一种模型，也就是理论模型，来解释这些晶体是如何形成的。我们俩共同投稿，发表在一本名为《应用物理杂志》的期刊上。那篇论文被拒了。
+
+On the grounds that it will not interest the community of physicists. And so that summer of 1984 now, I went back to NBS, and met another colleague of mine, John Kahn, who is a chief scientist there. And he invited another scientist from France named Denis Gratias, and the four of us published another paper, which was published very quickly.
+理由是它不会引起物理学家群体的兴趣。所以，1984年的那个夏天，我回到了国家标准局，并见到了我的另一位同事约翰·卡恩。他是那里的首席科学家。他邀请了另一位来自法国的科学家，名叫丹尼斯·格拉蒂亚斯，我们四个人又发表了一篇论文，而且发表得非常快。
+
+And then hell broke loose, because they did interest the community, and many scientists around the world started to, uh, work on these materials, and they called me from around the world, "I have it, I have it, I have it too."
+然后事情就彻底火了，因为他们确实引起了学术界的兴趣，世界各地的许多科学家开始，呃，研究这些材料。他们从世界各地给我打电话：“我有，我有，我也有。”
+
+这真好。
+This is really good.
+
+And so the community of believers grew slowly. The community of non-believers from the new form of matter, which have different symmetries than known before, which is called quasi-periodic crystals, or in short, quasi-crystals. Is accepted into the community of crystals. So the definition of crystal was broadened to include other crystals, which were not known before.
+于是，信奉这一理论的群体慢慢壮大起来。由这种新物质组成的非信仰群体，它具有不同于以往已知物质的对称性，被称为准周期晶体，或者简称为准晶体。被晶体界所接受。因此，晶体的定义得到了扩展，以包括以前未知的其他晶体。
+
+It is used as a strengthening particles, in a steel that needs to touch the human body. Such as electric shavers, also surgical equipment. It is the best marriaging stainless steel available today in the world.
+它被用作需要接触人体的钢材中的强化颗粒。例如电动剃须刀，以及手术设备。它是当今世界上最好的可焊接不锈钢。
+
+Extremely strong steel. Which can be hardened and amazing. And it is, and its strength is based on quasi-periodic materials.
+极其坚固的钢材。可以进行硬化，非常神奇。确实如此，而且它的强度基于准周期材料。
+
+Hey, if you're a scientist and believe in your results, then fight for them. Then fight for the truth, right? Listen to others, but fight for what you believe in.
+嘿，如果你是一名科学家，并且相信自己的研究成果，那就为之奋斗吧。那就为真理而战，对吧？倾听他人，但要为自己的信念而奋斗。
+
+And fight ideas. And, uh, the result was extremely good. For many people, including me.
+并为理念而奋斗。而且，呃，结果非常好。包括我在内的许多人都是如此。
+
+All right, there we go. So that's the, uh, video that we shared, right? Uh, Daniel Schaffman, or if you want to be the broadcast leader for the Discovery of Micromicroscopes, right?
+好了，开始吧。所以，这就是我们分享的视频，对吧？呃，丹尼尔·沙夫曼，或者如果你想成为显微镜发现的广播负责人，对吧？
+
+So that's, uh, the contribution is really it can the conventional concept of, uh, crystal materials, right? Uh, uh, it doesn't have to have electricity.
+所以，呃，这项贡献其实可以颠覆传统的，呃，晶体材料概念，对吧？呃，呃，它不一定需要有电。
+
+It doesn't have to have periodicity. Uh, but then, uh, you can grow into a, a crystal with five-fold symmetries, and, uh, beyond. Right? So with that, I think I, um, covered most of the materials.
+不一定具有周期性。呃，但是，呃，你可以长成一个具有五次对称性的晶体，呃，甚至更高。对吧？所以，我想我，嗯，已经讲完了大部分内容。
+
+For the symmetry, right?
+关于对称性，对吧？
+
+And following that, uh, we're going to move to something a bit boring, all right? With this very important, right? Before we have moved into the explanation of electron scattering and deflections.
+接下来，呃，我们要讲一个稍微有点无聊的内容，好吗？这个非常重要，对吧？在我们进入电子散射和偏转的解释之前。
+
+Right? So this is the, the basic, uh, nomenclatures or terminologies I've covered in describing the crystal lattice, right? So we have to describe them from both the real space and the restricted space. So from Daniel Schaffman's talk, right, um, he gave example, uh, um, a bit of the definitions using X-rays.
+对吧？所以，这些就是我在描述晶体晶格时所介绍的基本命名法或术语，对吧？所以我们必须从实空间和限制空间两个方面来描述它们。那么，从丹尼尔·沙夫曼的演讲来看，对吧，嗯，他举了例子，呃，嗯，还稍微讲了一些利用X射线进行定义的内容。
+
+The X-rays usually, right, uh, we describe the crystals from the real space over the refraction and nature of refraction actually took place in the restricted space. Right? So, uh, what are they then? Um, now let's go back to this, right, report, uh, because it's the, the first slides that I showed, right, where you have a slice factor like that, right? Uh, what you really want to take it out is what does the crystal lattice look like, and what are the basics of the motifs, uh, for that.
+X射线通常，对吧，呃，我们从实空间描述晶体，而实际上，衍射及其性质发生在受限空间中。对吧？那么，呃，它们是什么呢？嗯，现在我们回到这份报告，对吧，呃，因为这是，这是我展示的第一张幻灯片，对吧，那里有一个像这样的切片因子，对吧？呃，你真正需要弄清楚的是：晶格是什么样的，以及 motif 的基本结构是什么。呃，为此。
+
+Right?
+对吧？
+
+比如说。
+For example.
+
+So here, uh, it's, uh, a few examples of, of, of the lattice that we show here, but then in terms of the real crystal structures, right, uh, that can be, uh, varied. And you have different patterns, right? So, uh, to emphasize the lattice, the lattice point, right, is a geometrical point without any volume, right?
+所以，呃，这里有几个我们在这里展示的晶格的例子，但在实际晶体结构方面，对吧，呃，可能会有所不同。而且有不同的图案，对吧？所以，呃，为了强调晶格，晶格点，对吧，是一个没有体积的几何点，对吧？
+
+And the lattice points do not have to be at the center of that. Right? So this is the, uh, definition. Right? Now, example is that if I give you, uh, a piece of a real crystal, uh, um, a real piece of a crystal structure, right, like that one right here, right, the common practice is that I want to, to be able to draw a lattice associated with that. Right? So as I said, right, the lattice still following the conventional definition should have what?
+而且晶格点不一定位于其中心。对吧？所以这就是，呃，定义。对吧？现在，举个例子，如果我给你们一块真正的晶体，呃，嗯，一个真正的晶体结构，对吧，就像这里这个，对吧，通常的做法是，我想能够画出与它相关的晶格。对吧？所以，正如我刚才所说，按照传统定义，晶格应该具有什么？
+
+Phone symmetry and translation symmetry. And translation symmetry is pretty much the key that they can use to cast whether your lattice is a real crystal lattice. Now, for example, this is a crystalline structure of graphene.
+旋转对称和平移对称。而平移对称性基本上是判断你的晶格是否为真实晶体晶格的关键。例如，这是石墨烯的晶体结构。
+
+How would I say it? Crystalline structure. That means each of the points I put here is a position of a real atom.
+我该怎么说呢？晶体结构。这意味着我在这里标出的每个点都是一个真实原子的位置。
+
+So the real atom forms this kind of structures, right? But that is not the crystalline structure of the, uh, that's not the crystal lattice of graphene. Right?
+所以，实际的原子会形成这种结构，对吧？但那并不是，呃，那并不是石墨烯的晶体结构，也不是它的晶格。对吧？
+
+So my question is that, was this crystalline structure? Right? Each of the spots represents one carbon atoms, right?
+所以我的问题是，这是晶体结构吗？对吧？每个点代表一个碳原子，对吧？
+
+What would be the corresponding lattice?
+相应的晶格会是什么？
+
+What is the lattice?
+晶格是什么？
+
+Now, before we do that, the first understanding why this is not a lattice. Why this is not a lattice?
+现在，在我们这样做之前，先要理解为什么这不是一个格。为什么这不是一个格？
+
+这个六边形。
+This hexagon.
+
+So lattice means you need to have translation symmetries. Is that right? So you have lattice factors, for example, right?
+所以，晶格意味着你需要有平移对称性。对吗？所以，比如，你有晶格因子，对吧？
+
+Assuming that for me this way. All right? So if I do this, right, I'm going to move along this directions, to the next one. If this is the lattice. So I extend it here, I should end up with another lattice spot.
+假设对我来说是这种方式。明白吗？所以，如果我这样做，对吧，我会沿着这个方向移动到下一个。如果这是晶格。所以我把它延伸到这里，最后应该会得到另一个晶格点。
+
+Do I have one in that case?
+这种情况下，我有一个吗？
+
+So say if I start from here, right, so this is my unit, I move it here. Do I find the lattice point? No, I don't.
+所以，假设我从这里开始，对吧，这是我的单位格，我把它移到这里。我找到晶格点了吗？不，我没有。
+
+So this one doesn't have a translation symmetry. This is not a lattice. This is a crystal structure.
+所以这个没有平移对称性。这不是一个晶格。这是一种晶体结构。
+
+This is not a lattice.
+这不是晶格。
+
+不太一样。
+Not quite the same.
+
+So what is the lattice?
+那么，什么是晶格？
+
+不知道。
+I don't know.
+
+真的。
+Really.
+
+Now, so this is the trick. You have to be able to abstract, right, the real accomplishes that into the lattice point. Right? So how do we do that?
+现在，这就是诀窍。你必须能够进行抽象，对吧？现实世界中的实现被抽象成晶格点。对吧？那么，我们该怎么做呢？
+
+We'll learn in a different way to do that, right? Uh, you will think, oh, this is the basic unit, right? This is the unit that we repeated. So an easy way is that for each of the units, I will abstract it into one lattice point.
+我们会用一种不同的方式来学习如何做到这一点，对吧？呃，你会想，哦，这是基本单位，对吧？这就是我们重复使用的单元。所以，一个简单的方法是，对于每个单元，我把它抽象成一个晶格点。
+
+Can we do that? All right? So for these, right, I'm going to take the lattice point.
+我们可以这样做吗？明白吗？所以对于这些，对吧，我要取晶格点。
+
+Lattice point can be anywhere, right? You can put the lattice point here, you can put the lattice point here in the middle. It doesn't matter.
+晶格点可以位于任何位置，对吧？你可以把晶格点放在这里，也可以把它放在中间这里。没关系。
+
+All right? So let's say if I put it in the middle is more straightforward to see, right? So for this unit, I abstract it to one point.
+明白吗？所以，假设我把它放在中间，就能更直观地看到，对吧？所以对于这个单元，我把它抽象成一个点。
+
+I put it here. For this one, I put it here, right? And that one I put there.
+我把它放在这里。这个我放在这里，对吧？那个我放在那里。
+
+So imagine in each center of the. Has a box, all right? Now you create an imaginary lattice point, all right?
+所以想象一下，在每个……的中心。有一个盒子，好吗？现在，你创建一个假想的晶格点，好吗？
+
+Then you're being conducting all these lattice points. What do you have?
+然后你把这些晶格点全部连接起来。你有什么？
+
+You're going to have a lattice like this. All right? So this lattice is extended, all right?
+你会得到一个像这样的晶格。明白吗？所以这个晶格是扩展的，明白吗？
+
+What's the translation symmetry? Why? Because if I move along this lattice directions, next one will be here. Next one will be there. So it will be always lattice points following. So this lattice can be extended in the three-dimensional space to this three-dimensional space, right, in the continuous and the infinite manner.
+什么是平移对称性？为什么？因为如果我沿着这个晶格方向移动，下一个就会在这里。下一个会在那里。所以它总会沿着晶格点移动。所以，这个晶格可以以连续且无限的方式扩展到三维空间，对吧？
+
+All right? So this is how, uh, we're going to fix the lattice from this lattice point that's attached to the other atom. It can be put anywhere, all right?
+明白吗？所以，呃，我们要用这个附着在另一个原子上的晶格点来固定晶格。它可以放在任何位置，明白吗？
+
+So you can put it in this event like that. Right? From here. Right? So all these end up with the same lattice. So this is an example of how you're able to draw, uh, crystal lattice from a real crystalline structure.
+所以你可以像这样把它放在这个事件中。对吧？从这里开始。对吧？所以所有这些最终都会得到同一个晶格。所以，这是一个如何根据实际晶体结构绘制晶体晶格的例子。
+
+Okay? Right? Now, with that, right, here I show the lattice. Say, uh, now how I'm going to draw, uh, a cell, right, that can repeat in this crystal lattice.
+明白吗？对吧？现在，有了这个，对吧，我在这里展示晶格。那么，呃，现在我要怎么画一个可以在这个晶体晶格中重复的单元格呢，对吧？
+
+Right? Now, before you can do that, you need to define the lattice vectors. Well, basically, you connect any two spots.
+对吧？在进行这个操作之前，你需要定义晶格矢量。嗯，基本上，你把任意两点连接起来。
+
+You create a lattice vector. So all of them are lattice vectors, right? And here, I said you've got to define the primitive vectors, right?
+你创建一个晶格向量。所以它们全都是晶格向量，对吧？这里，我说过你们必须定义原胞向量，对吧？
+
+Uh, so those are, uh, the, the, the so-called minimal set of translation vectors that generate all lattice points by, uh, integrating information. For example, you can use this point, all right? So the nearest animation of these two vectors will be able to generate the whole set of lattice points, right?
+呃，所以那些，呃，是，是，所谓的最小平移矢量集，通过，呃，整合信息来生成所有晶格点。例如，你可以用这个点，对吧？所以，这两个向量的最小生成集将能够生成整个晶格点集，对吧？
+
+Or you can say actually this too, or that too. Well, there are different ways you can choose, right? So this is not unique, right?
+或者你也可以这么说，也可以那么说。嗯，你可以用不同的方式来选择，对吧？所以这并不是唯一的，对吧？
+
+Uh, but then this is the way you draw the lattice vectors.
+呃，但这就是绘制晶格矢量的方式。
+
+And with that, all right, here comes the important concept, right? Uh, unit cells, right? So unit cells define in a piece of a crystal lattice.
+那么，好，这里就讲到一个重要概念了，对吧？呃，晶胞，对吧？所以，晶胞定义了晶体晶格的一部分。
+
+Again, from now on, we'll all talk about lattice and not structure. All right? So is that by drawing, right, uh, two lattice vectors, you can use the third one, right, if you carry it up, and you define the volume of here is a, a area, all right? So that is the unit cell. It's being defined. Now, similarly, because your lattice vectors can be defined in different manners.
+从现在开始，我们再说晶格，不再说结构。明白吗？所以，通过作图，对吧，呃，画出两个晶格矢量，你就可以用第三个，对吧，把它向上平移，然后你定义这里的体积是一个，一个面积，好吗？所以这就是晶胞。它正在被定义。同样，因为晶格矢量可以用不同的方式来定义。
+
+So unit cells can be defined differently as well. Right? Which is true.
+所以，晶胞也可以用不同的方式来定义。对吧？这是正确的。
+
+So there are many different ways. This is unit cell. This is, this is another unit cell. But there are all different ways you can define it, right? So that doesn't matter. But then the differentiation is that we do differentiate, differentiate the primitive unit cells and the non-primitive unit cells, right? So the difference, by saying the primitive unit cells, right, this cell contains one only one lattice point.
+所以有很多种不同的方式。这是晶胞。这是，这是另一个晶胞。但定义它的方式有很多种，对吧？所以这并不重要。但区别在于，我们会区分原胞和非原胞，对吧？所以区别在于，所谓原胞，对吧，这个晶胞中只有一个晶格点。
+
+And with the smallest volume. All right? So in this case, this is a primitive unit cell.
+并且体积最小。明白吗？所以在这种情况下，这是一个原胞。
+
+This is also a primitive unit cell. This is also a primitive unit cell. Why?
+这也是一个原胞。这也是一个原胞。为什么？
+
+Because this one covers only one lattice point, right? You can consider it's about one fourth, one fourth, one fourth, one fourth, right? So this is one.
+因为这个只包含一个晶格点，对吧？你可以把它看作四分之一、四分之一、四分之一、四分之一，对吧？所以这是1。
+
+All right? And the smallest area in this case. Right?
+明白吗？以及这种情况下的最小面积。对吧？
+
+So this area is the same as this one is the same as this one. Okay? Smallest area, right? However, this is a non-primitive unit cell.
+所以这个面积和这个一样，和这个一样。明白吗？最小的面积，对吧？然而，这是一个非原胞。
+
+Why? Because it has one, two lattice points. And the area is not the smallest.
+为什么？因为它有一个，两个晶格点。而且这个面积不是最小的。
+
+Right? So the still a unit cell is not a primitive unit cell. All right? So this is the definition. Lattice, vectors, unit cell, primitive unit cell, non-primitive unit cell.
+对吧？所以，这个晶胞仍然不是原胞。明白吗？所以这就是定义。晶格、晶格矢量、晶胞、原胞、非原胞。
+
+Right? So these are the concepts, uh, there. Right? So, uh, there are actually quite a bit of confusions in this, in the choice of the unit cells.
+对吧？所以这些就是那里的概念。对吧？所以，呃，关于晶胞的选择，其实存在不少困惑。
+
+In principle, one always tries to choose the primitive unit cells of the simplicity, uh, and analysis. But then when we get into the crystal lattice, this is not always the case, right? And usually it's not the case, right?
+原则上，人们总是尽量选择简单、便于分析的原胞。但当我们谈到晶格时，情况就不一定如此了，对吧？而且通常情况并非如此，对吧？
+
+The reason why is the, the unit cell that is chosen in a specific crystalline system will try to represent the specific symmetry associated with the crystalline system. And to represent that symmetry, in many cases, the primitive unit cell cannot serve the purpose. All right? So in many of the crystalline systems, for example, cubic, right, in many cases, it is a non-primitive unit cell that are chosen, which have on the symmetry elements that is, uh, straightforward to eye.
+原因是，在特定晶体体系中所选择的晶胞，会尽量体现该晶体体系所特有的对称性。为了体现这种对称性，在许多情况下，原胞无法达到这一目的。明白吗？所以在许多晶体体系中，例如立方晶系，对吧，在许多情况下，选择的并不是原胞，而是非原胞。其中包含易于肉眼识别的对称元素。
+
+Right? Now, here is the example. Now, uh, for those of you who come from the material science background, uh, probably can figure it out.
+对吧？现在来看一个例子。那么，呃，对于那些有材料科学背景的同学来说，呃，可能能看懂。
+
+The structure is a cubic structure. But space is centered to it. Right?
+这种结构是立方结构。但晶胞位于其中心。对吧？
+
+So why is space centered to it? Because for a cubic structures, right, you have A, B, C equals to each other, right? And they're perpendicular to each other. So therefore, a photon to each other. Right? The other than that, right, uh, other than you could, uh, lattice point on the edge vertices or corners, right, face centered means on each of the six facets in the middle, you're going to put another lattice point, right?
+那么，为什么是体心立方结构呢？因为对于立方结构来说，对吧，A、B、C 是相等的，对吧？而且它们彼此垂直。所以，光子彼此……对吧？除此之外，对吧，呃，除了可以在边上的顶点或角上的晶格点，对吧，面心晶格意味着在六个面的中心各放置一个晶格点，对吧？
+
+So this is the so-called face centered cubic structure. Right? As you see.
+所以这就是所谓的面心立方结构。对吧？正如你们所看到的。
+
+Right? But then if you look at this FCC unit cell, right, with this cubic symmetries represented, uh, it is not a primitive unit cell, right? Because the edge corners contribute to one lattice point, right? And here on the six facets, they contribute three.
+对吧？但是，如果你看一下这个面心立方晶胞，对吧，它具有这种立方对称性，呃，它并不是一个原胞，对吧？因为棱角处各贡献一个晶格点，对吧？而这里的六个面则贡献三个。
+
+Right? So one plus three equals four. So in this unit cell, you actually have four lattice points.
+对吧？所以一加三等于四。所以在这个晶胞中，实际上有四个晶格点。
+
+It's not a primitive unit cell. Right? So how would you be able to draw a primitive unit cell?
+这不是一个原胞。对吧？那么，你该如何画出一个原胞呢？
+
+Well, this is the primitive unit cell. Draw, right? So you basically, you're connecting, uh, two diagonal corners, this corner, and then connecting all of the, uh, center points on six, uh, the six of the facets.
+嗯，这就是原胞。画出来，对吧？所以基本上，你连接，呃，两个对角角，这个角，然后连接所有，呃，中心点，共六个，呃，六个面。
+
+Right? So that gives you, uh, straight shapes, uh, structures. That is actually the primitive unit cell because that one only contains one and only one lattice point.
+对吧？所以，这会给你，呃，直角的形状，呃，结构。那实际上就是原胞，因为它只包含一个且只有一个晶格点。
+
+Right? And you see how difficult that will be if you're going to analyze everything based on this because that doesn't tell you anything about the cubic symmetry. Right?
+对吧？你可以看到，如果要以此为基础进行分析，会有多么困难，因为它无法提供任何关于立方对称性的信息。对吧？
+
+From the first one.
+从第一个开始。
+
+Right? So, uh, conventionally, in cryst, crystalline structure analysis, all right, uh, we will always start with the, uh, non-primitive unit cells or the cubic structures, for example. Right? But then in solid state physics, right, uh, people have, uh, uh, a different ways of definition, which is also very important to know.
+对吧？所以，呃，通常在 cryst，也就是晶体结构分析中，呃，我们总是会从，呃，例如，非原胞或立方结构。对吧？但在固态物理中，人们采用的定义方式有所不同，了解这一点也非常重要。
+
+All right? So here actually. Now, is a so-called, uh, lignum space cell. Right? So this is the brought out, uh, trying to, all right, this is trying to, uh, to keep the concept of the primitive unit cell that you have the smallest volume and also the symmetry but to be there. Right? So the definition of the Wigner-Seitz cell is a little bit different.
+明白吗？所以实际上在这里。现在，这是一个所谓的，呃，木质部空间细胞。对吧？所以这是被带出来的，呃，试图，好吧，这是试图，呃，保留原胞的概念，即它具有最小的体积，同时也具有对称性，但要存在。对吧？所以，Wigner-Seitz 网格胞的定义略有不同。
+
+The casino you have a set of lattice points. Right? That, uh, the definition of, uh, WS cell is that you connect two of the points with one straight line.
+赌场里有一组晶格点。对吧？呃，WS 单元的定义是：用一条直线连接其中两个点。
+
+Right? Then you're going to create a plane, all right, in the middle place perpendicular to this line. Right? So you do the same thing, all right, for all of the neighboring atoms, all right, and this is the spend of cell that is generated.
+对吧？然后你会在中间位置创建一个与这条线垂直的平面，好吗？对吧？所以，对所有相邻的原子也这样做，好吗？这就是由此生成的单元的花费。
+
+You see, uh, the thing about the cell is that that follows the, the hexagonal symmetry. It was kept there. All right? But at the same time, you have four, the smallest volume.
+你看，呃，这个晶胞的特点是它遵循六方对称性。它被保留在那里。明白吗？但与此同时，你有四个，最小的体积。
+
+Right? And that unit cell only contains one lattice point. Right? So that's the feature of the WS cells. Right? But going to the case of a cubic, right, simple cubic is straightforward because simple cubic in itself is already, uh, primitive unit cell.
+对吧？而这个晶胞只包含一个晶格点。对吧？所以，这就是 Wigner-Seitz 单元的特点。对吧？但对于立方晶格，对吧，简单立方晶格很简单，因为简单立方晶格本身就是，呃，原胞。
+
+All right? So you don't worry. But then, uh, this is a body-centered cubic.
+明白吗？所以不用担心。但是，呃，这是一个体心立方结构。
+
+So you have eight corners. Right? And a center, uh, in the body center. All right? So in this case, right, the WS cell is created, right, by, right, considering these two neighboring atoms, right, uh, have a line, and create a plane, right, uh, bisecting this line. All right? Then you will consider, uh, this and that, uh, all of them with eight corners.
+所以你有八个角。对吧？还有一个中心，呃，在体心。明白吗？所以在这种情况下，WS 单元是由考虑这两个相邻原子而形成的，它们之间有一条线，并形成一个平面，呃，将这条线平分。明白吗？然后你会考虑，呃，这个和那个，呃，它们都有八个角。
+
+All right? But that's not the end of it because you will think about, for this one, right, there's still another neighboring, uh, atoms or, sorry, neighboring lattice points on top of it at the bottom in front of it at the back on the left and on the right. So there are another six sets of planes, right, that you're going to create. Yeah, that eventually you're going to end up with this, uh, uh, 14 facet shapes, uh, which is the WS cell for the body-centered cubic.
+明白吗？但这并不是终点，因为你会考虑，对于这个，对吧，还有另一个相邻的，呃，原子，或者，抱歉，它上方、下方、前面、后面、左侧和右侧都有相邻的晶格点。所以，你还要再生成六组晶面，对吧？对，最终你会得到这，呃，呃，14种晶面形状，呃，这是体心立方晶胞的 W-S 细胞。
+
+Right? So that's also a definition as commonly used in the solid state physics.
+对吧？所以，这也是固体物理中常用的一个定义。
+
+All right? Uh, now we have talked all about we need to know in terms of definition of the unit cells, right? And now we can, uh, use the vectors and angles to describe it so that the symmetry of the, uh, all different crystalline systems can be summarized, uh, in the next. Right? So basically, what we define the unit cell, all right, we use a few different parameters to describe it.
+明白吗？呃，现在我们已经讲完了关于晶胞定义我们需要了解的所有内容，对吧？现在我们可以，呃，用向量和角度来描述它，这样，呃，它的对称性……所有不同的晶体系统都可以归纳到下一个……对吧？所以，基本上，我们定义了晶胞，好，我们用几个不同的参数来描述它。
+
+Uh, one is A to C, um, so that is the, uh, lattice vectors along the three directions. And the other is alpha beta gamma, the describing angle in between the lattice vectors. Right?
+呃，一个是 A 到 C，嗯，也就是沿三个方向的晶格矢量。另一个是 α、β、γ，即描述晶格向量之间夹角的参数。对吧？
+
+So for a unit cell, right, any of the lattice locations or lattice points can be represented by, uh, the, uh, linear summations of, you know, uh, this is A and B and C, right, with an even number of n. Right? Then any other point within this volume, any other point within this volume can be represented, uh, by this equation, right, with X, uh, as, uh, fractional number.
+所以对于一个晶胞，对吧，任意一个晶格位置或晶格点都可以表示为，呃，呃，线性求和，你知道，呃，这是 A、B 和 C，对吧，n 是偶数。对吧？那么，这个体积内的任何其他点，这个体积内的任何其他点都可以用这个方程来表示，对吧，其中 X 作为，分数。
+
+Right? So this is one, this is one, this is one, and anywhere in between. X, uh, smaller than one.
+对吧？所以这是1，这是1，这是1，以及介于两者之间的任何位置。X，呃，小于一。
+
+Right? On here, this table summarized the set of crystalline systems and the reporting drug status as some of you may be very familiar with, right? Uh, we always know that the unit systems are of the highest symmetry and the unit systems are the lowest symmetry.
+对吧？这里，这张表总结了晶系，并报告了药物状态，你们有些人可能非常熟悉，对吧？呃，我们总是知道，晶系的对称性最高，而晶胞的对称性最低。
+
+Right? And with the heuristics, we define, uh, here. All right? Now, the set of crystalline systems, uh, actually, uh, have, uh, each of them represents a number of appropriate lattice.
+对吧？根据经验法则，我们在这里定义，呃。明白吗？现在，晶体系统集合，呃，实际上，呃，其中每一个都代表一个合适的晶格。
+
+Right? Um, in principle, right, uh, the way of forming lattice is that there are four different types of lattice can be formed. Right?
+对吧？嗯，原则上，对吧，呃，晶格的形成方式是，可以形成四种不同的晶格。对吧？
+
+Uh, the basic one is the primitive, so you only have lattice points at eight corners of the unit cells. Right? But then you can always introduce a side or a base center, right, of one of the sides of the standard size.
+呃，最基本的是原点格子，也就是晶胞的八个角上只有晶格点。对吧？但你总是可以在标准尺寸的某一边引入侧心或底心，对吧？
+
+Right? So side or base center. And there will be body centers.
+对吧？所以是侧边或底边中点。还会有体心。
+
+In this case, or face center of the systems. Right? So for each of the crystalline systems, right, uh, you could try to have these four different types as well, uh, lattice, right, unit cells.
+在这种情况下，或者晶系的面心。对吧？所以对于每一种晶体系统，呃，你也可以尝试有这四种不同的类型，呃，晶格，对吧，晶胞。
+
+So we have seven, right? So each of them can give you four different lattices. So four times seven equals 28.
+所以我们有七种，对吧？所以每一种都可以产生四种不同的晶格。所以，4乘以7等于28。
+
+Right? So in principle, we can have 28 member of, uh, lattices, right, lattices. But the reality is that we have 14.
+对吧？所以原则上，我们可以有28个，呃，晶格，对吧，晶格。但实际上我们只有14种。
+
+So that means something went wrong in between, and it doesn't have to exist. Right? So this leads to the, uh, the, the rules of, uh, uh, what we define a new lattice.
+所以这意味着中间出了问题，而且它未必真的存在。对吧？所以这就引出了，呃，呃，我们定义新格的规则。
+
+Right? So in the definition of a lattice point, right, at any of the centers, body, base, or base centers must create a new lattice but not breaking the original symmetry. Right? How do we understand this? Right? We're going to look at a few of the examples, right?
+对吧？所以在晶格点的定义中，对吧，在任意的中心、体心、基面，或者基元中心必须形成一个新的晶格，但不破坏原有的对称性。对吧？我们如何理解这一点？对吧？我们来看几个例子，对吧？
+
+The first example is, uh, tetragonal lattice. Right? So the feature of a tetragonal lattice is that, uh, you have a spare base, A through B, right, but then a C is not equivalent to A or B, however, these three axes are orthogonal to each other, so they are perpendicular to each other. Right? So that's the feature of the tetragonal lattice.
+第一个例子是，呃，四方晶格。对吧？所以，四方晶格的特点是，呃，你有一个备用基底，从 A 到 B，对吧，但 C 轴与 A 轴或 B 轴并不等价，不过这三条轴彼此垂直。所以它们彼此垂直。对吧？所以，这就是四方晶格的特征。
+
+Right? Now I look at the projection of a tetragonal lattice. Right? Now, what I notice that, right, in the tetragonal lattice, tetragonal lattice, all right, I only have two different types of, uh, uh, lattices.
+对吧？现在我来看一下正方晶格的投影。对吧？现在，我注意到，在正方晶格中，正方晶格，好吧，我只有两种不同的，呃，呃，晶格。
+
+Uh, one is the primitive, the other is body-centered. Right? I don't have, uh, uh, case-centered or base-centered.
+呃，一种是原点格子，另一种是体心格子。对吧？我没有，呃，呃，面心或体心的。
+
+Okay? So, uh, in this example, I want to figure out why base-centered is not working. So, uh, here, uh, arbitrarily introduce a base center, uh, into the original lattice.
+明白吗？所以，呃，在这个例子中，我想弄清楚为什么以底面为中心的方法行不通。所以，呃，在这里，呃，任意地在原始晶格中引入一个基底中心。
+
+Right? You can see it seems to work. I'm going to introduce a base center.
+对吧？你可以看到，这似乎可行。我要引入一个基中心。
+
+Right? So what's the problem? The problem is here, right?
+对吧？那么问题是什么？问题就在这里，对吧？
+
+So in this lattice, you can always draw a new unit cell. With smaller volume. Or area. Is that right? So in that square as well, in that square as well, no?
+所以在这种晶格中，你总能画出一个新的晶胞。体积更小。或者面积。对吗？所以在那个正方形里也一样，在那个正方形里也一样，对吧？
+
+In that square as well, you have a square.
+在那个正方形里，你也有一个正方形。
+
+Here you add a new point. Right?
+这里你添加一个新点。对吧？
+
+This is the square. Here. You add another new point. You connect it this is this a square?
+这是正方形。这里。你再添加一个新点。你把它连起来。这是……这是正方形吗？
+
+The print.
+打印件。
+
+Yes. That's right.
+是的。没错。
+
+Pressure got things wrong.
+压力把事情搞砸了。
+
+When you raise 45 degrees, this becomes.
+当你升高45度时，这就变成了。
+
+Pressure means here.
+压力在这里意味着。
+
+The value to that pressure is the square.
+该压力的值是平方。
+
+Oh, sure.
+哦，当然。
+
+Is by rejoining the unit cell. Right? So this is not a primitive unit cell.
+是通过重新加入晶胞。对吧？所以这不是一个原胞。
+
+By rejoining, uh, the unit cell, but forming a primitive unit cell. I form another tetragonal lattice with exactly the same symmetry. So that does not create a new lattice.
+通过重新组合，呃，这个晶胞，但形成一个原胞。我形成了另一个具有完全相同对称性的四方晶格。所以这并不会形成一个新的晶格。
+
+Right? It's just a change. The volume of the unit cells.
+对吧？这只是一种变化。单元胞的体积。
+
+So that's why the base center cannot be defined as a new system of the lattice. Right?
+所以，这就是为什么不能把基底中心定义为晶格的新体系。对吧？
+
+So this is the situation.
+所以，情况就是这样。
+
+Right?
+对吧？
+
+Right? The other example is that, uh, uh, in the case of a cubic, right, let's see, uh, what do we have? Cubic system here. Cubics on the top. We have, uh, primitive, we have, uh, body centers, we have face centers, but we don't have base center either.
+对吧？另一个例子是，呃，呃，对于三次方的情况，对吧，我们来看看，呃，我们有什么？这里是立方晶系。顶部是三方晶系。我们有，呃，原点中心，我们有，呃，体心，我们有面心，但我们也没有底面中心。
+
+Okay? So what happens if we add centers to the base? So this is a cubic structure. Right? Now, I add, uh, I add a pair of, of dots.
+明白吗？那么，如果我们在底面添加中心，会发生什么？所以这是一个立方结构。对吧？现在，我加上，呃，我加上一对点。
+
+Into the base.
+加入基底。
+
+Why it cannot be defined as a new lattice?
+为什么它不能被定义为一个新的晶格？
+
+Do we have a floor? Right? So here I put this one here.
+我们有底吗？对吧？所以我把这个放在这里。
+
+Right? Okay.
+对吧？好的。
+
+不一样吗？
+Are they different?
+
+Is that I step this? I have another one here. Right?
+我是这样踏步的吗？我这里还有一个。对吧？
+
+Two.
+二。
+
+Sorry. This is really not working. Never mind. Just, uh, put the oh, sorry.
+抱歉。这真的不管用。算了。就，呃，把……哦，抱歉。
+
+Never mind. It disappeared. Uh, can we can we see that?
+没关系。它消失了。呃，我们能看到吗？
+
+All right. Because my pen is never having ink in there. Right?
+好的。因为我的笔里从来没有墨水。对吧？
+
+So you can have a center there. Have a center there. Right?
+所以你可以在那里放一个中心。那里放一个中心。对吧？
+
+Very good. It's no longer a square. Right?
+非常好。它不再是正方形了。对吧？
+
+So sorry, we need I'm sorry.
+所以，很抱歉，我们需要……对不起。
+
+This is a square?
+这是一个正方形吗？
+
+It's still a square.
+它仍然是一个正方形。
+
+It's still a square, right? The center is here, so it's the same as the previous tetragonal case. It's still a square.
+它仍然是一个正方形，对吧？中心在这里，所以和前面的四角形情况一样。它仍然是一个正方形。
+
+Um, it's on the pen. It's really difficult. So this is still a square.
+嗯，它在笔上。这真的很难。所以这仍然是一个正方形。
+
+Is that right? Okay? However, what's the size of this line?
+对吗？明白吗？不过，这条线的尺寸是多少？
+
+It's, uh, square root of two, of eight, if this is the size that is eight. Right?
+它是，呃，8 的平方根，如果这个尺寸是 8。对吧？
+
+Mm-hmm.
+嗯哼。
+
+Now, you think about around C axis. Previously, it's A and L. So A equals to B equals to C.
+现在，想想绕 C 轴的情况。之前是 A 和 L。所以 A 等于 B 等于 C。
+
+Is that right? Now, your base is pretty fine. You still have the square symmetry, but then what happens?
+对吗？现在，你的基础已经相当扎实了。你仍然具有四重对称性，但接下来会发生什么？
+
+Reverse.
+反转。
+
+On this direction, the lattice is different. This becomes a new lattice becomes tetragonal. Is that right? So the rule is that you have to introduce that create introduce the lattice point that creates a new lattice.
+在这个方向上，晶格是不同的。这变成了一个新的晶格，变成了四方晶系。对吗？所以规则是，你必须引入那个……引入晶格点，从而形成一个新的晶格。
+
+That's different from the previous one. And also, not changing the symmetry. Now, what happens?
+这和前面那个不一样。而且，也不改变对称性。那么，会发生什么？
+
+By change by introducing base center, you change the symmetry. Is that right? So that's not working either. Right? So that's an example of why, right, uh, cubic tetragonal can only have that much of, uh, lattice in there.
+通过引入基底中心来改变，你就改变了对称性。对吗？所以那也不行。对吧？所以这就是为什么，对吧，呃，立方晶系和四方晶系只能容纳那么多，呃，晶格的一个例子。
+
+Right? So, uh, let me finish this slide before we try to leave. Right?
+对吧？那么，呃，在我们离开之前，让我把这张幻灯片讲完。对吧？
+
+Uh, this is pretty straightforward. This is conventional definitions in the lattice. Right? In the three-dimensional lattice, you get to define the lattice vectors. So the lattice vectors is basically, uh, described using three numbers.
+呃，这个很简单明了。这些是格子中的常规定义。对吧？在三维晶格中，你可以定义晶格矢量。所以，晶格矢量基本上，呃，由三个数来描述。
+
+You do W, right? Uh, so UVW basically is the coordinate. Right? Of any of the lattice points.
+你做 W，对吧？呃，所以 UVW 基本上就是坐标。对吧？任意一个晶格点的。
+
+So if you're going to define, uh, lattice vector, you need the coordinate. You know the coordinate of two, at least the two lattice points. Right? So that the direction will be UVW equals to the coordinate minus each other of the hybrid ratio.
+所以，如果你想定义，呃，晶格向量，你需要坐标。你知道两个，至少两个晶格点的坐标。对吧？所以，方向向量 UVW 等于坐标之间的差，也就是混合比。
+
+Right? So this is the UVW definition. And UVW, right, uh, you have two different vectors.
+对吧？所以这就是 UVW 的定义。而 UVW，对吧，呃，你有两个不同的向量。
+
+One is the square bracket. The other is the angle bracket. So in this one, that tells you of one specific direction.
+一个是方括号。另一个是尖括号。所以在这种情况下，它表示一个特定的方向。
+
+So we're talking about one on one. There's only one on one. All right? But then if you use the angle bracket, that tells you, uh, series of equivalent directions.
+所以我们说的是一对一。一对一只有一个。明白吗？但如果你使用尖括号，它就表示一系列等价的方向。
+
+Now, for example, in a cubic system, right, we're talking about one on one. Right? So this one on one is equal to minus one minus one minus one, if you're the same.
+例如，在立方晶系中，对吧，我们说的是一对一。对吧？所以这个一一对应等于负一、负一、负一，如果你是一样的。
+
+All right? And this one on one is equal to the other diagonal directions. Right?
+明白吗？而这个一一对应也等于另一个对角方向。对吧？
+
+One one one one. Right? So there are four equivalent equivalents, right, diagonal directions.
+一，一，一，一。对吧？所以有四个等价的，对吧，对角方向。
+
+Right? And considering both this way and that way. So there are eight of them. Right? So you can, uh, put the angle bracket one on one and let it do the series of directions in there.
+对吧？并且考虑正反两个方向。所以一共有八个。对吧？所以你可以，呃，把尖括号里的一个放进去，让它执行里面的一系列指令。
+
+Right? So that's the directions. Right?
+对吧？所以，这些就是方向。对吧？
+
+Uh, the other thing is you take indices. So we have direction indices. Now, we talk about the plane indices.
+呃，另一点是你要取指数。所以我们有方向指数。现在，我们来谈谈晶面指数。
+
+Right? The definition of plane indices is the moment that I'm tied into. Right? So we're using, uh, number HKL, the previous we used UVW.
+对吧？平面指数的定义就是我刚才所涉及的。对吧？所以我们用的是，呃，HKL 这组数字，之前我们用的是 UVW。
+
+Right? Now, here we use, uh, letter HKL to describe it. Right? But then, uh, how is HKL defined? Here, I imagine to have a plane intersect with my three axial directions, axial location of R.
+对吧？现在，我们用字母 H、K、L 来描述它。对吧？但是，呃，HKL 是如何定义的呢？这里，我设想有一平面与我的三个轴向方向相交，轴向位置为 R。
+
+P, Q, and R. Okay? So my HKL is defined by the ratio in between one on one P, one on one Q, and one on one R, right, instead of, uh, P, Q, R. Right? So what I mean by in a, uh, I'm intuitive is that usually I think this is intersect with P, whether you use P here.
+P、Q 和 R。明白吗？所以，我的HKL由P、Q和R之间的比例来定义，对吧？而不是，呃，P、Q、R。对吧？所以，我所说的“直观地”，通常是指我认为这会与 P 相交，无论你在这里用的是 P。
+
+Right? But it's not P. Okay?
+对吧？但这不是 P。明白吗？
+
+It's very important. It's one on one P. There's a reason, as you will see later on.
+这非常重要。是一对一的 P。这是有原因的，你们稍后会看到。
+
+Right? Why it's defined that way. Right?
+对吧？为什么它是这样定义的。对吧？
+
+Similarly, right, you have the symbols in there. Right? You have in a cubic system, eight sets of one on one one planes.
+同样，对吧，里面有一些符号。对吧？在立方晶系中，有八组 (111) 面。
+
+Right? A single plane is, uh, uh, described using a small bracket. Right?
+对吧？一个晶面，呃，呃，用小括号表示。对吧？
+
+A set of planes is using a curly bracket. Right? Right?
+一组平面用花括号表示。对吧？对吧？
+
+I think, uh, let me see. Is it good? Okay.
+我想，呃，让我看看。这样可以吗？好的。
+
+So, uh, let's kind of break here. Uh, five minutes. Right? Now, we'll come back first with the, uh, first video and the class walk before we continue with the definition of the.
+那么，呃，我们先在这里稍微休息一下。呃，五分钟。对吧？现在，我们先来看第一个视频和课堂巡视，然后再继续讲解……的定义。
+
+Okay, so, uh, note that this water vapor is not infinite; it does not be used only for exaggeration.
+好的，呃，请注意，这里的水蒸气并不是无限的；它并不是仅用于夸张。
+
+好像有点。
+It seems a little.
+
+Air and it carries out, okay? We still have to be carry out, so back to position, because we do allow a slightly worse vacuum, right, so water vapor can slip in there, so this is a correction. Some of you may have noticed a bigger confusion on that. Right, so for reset, let me, uh, move to the— Video, that will be shown.
+空气，并且它会进行，好吗？我们仍然必须进行，所以回到位置，因为我们确实允许真空稍差一些，对吧，所以水蒸气可能会渗进去，所以这是一个修正。你们有些人可能已经注意到，这一点存在更大的困惑。好，那么关于重置，让我，呃，转到——视频，那个会显示出来。
+
+Uh, hi everyone. Before starting our experiments today, let's first introduce our samples. One sample is called the deposit—
+呃，大家好。在开始今天的实验之前，我们先来介绍一下样品。一个样品叫作沉积物——
+
+Right, so this is a video, um, about SEM using the features, right? So we're based on this video, and now we're going to have the platform.
+对，所以这是一个关于利用这些特征进行扫描电子显微镜成像的视频，对吧？所以我们以这个视频为基础，现在我们将使用这个平台。
+
+I'm calling some tools, and another one is brass, which is an arbor composed of copper and zinc. And this is our sample stage; we will first put this stage in pillowed chamber with batteries, and then, uh, wait till the vacuum gets low enough, and then we can use this rope to move the stage into the test chamber.
+我调用了某些工具，另一个是黄铜，一种由铜和锌组成的合金。这是我们的样品台；我们首先会把这个台放在装有电池的垫舱里，然后，呃，等真空降到足够低，然后我们可以用这根绳子把样品台移入测试室。
+
+Now we have, uh, reached the ideal vacuum, and we can push this road to move the sample stage into the testing chamber.
+现在，我们已经达到了理想的真空度，可以拉动这根绳子，将样品台移入测试室。
+
+Then we introduce the software that controls this SEM, the right corner here is the cross section view of the machine. We are able to know whether this gun shutter is open, and now it's closed. And we can also control to insert the back schedule electrons detector.
+接下来我们介绍控制这台扫描电子显微镜的软件。这里右下角是机器的剖面图。我们可以知道这个枪门是否打开，现在它是关闭的。我们还可以控制插入背面的能谱电子探测器。
+
+Then here is the buttons to control the shutter; we can select, uh, on or off. And we can also change the beam voltage and current. And next, we can, uh, choose different scanning speed to acquire normal or good resolution of the images. And the tip pictures of our samples. For example, we can use low scanning speed to acquire higher resolution of images.
+然后这里是控制快门的按钮；我们可以选择，呃，开启或关闭。我们还可以调节束流电压和电流。接下来，我们可以，呃，选择不同的扫描速度，以获得正常或高分辨率的图像。以及样品的尖端图像。例如，我们可以采用较低的扫描速度来获得分辨率更高的图像。
+
+This window is to locate the position of our sample. And at last, we can also choose different observation mode here. For example, when searching for the our samples, we can choose asset mode with large views, and when looking for the details of our samples, we can switch to this LDF mode.
+这个窗口用于定位样品的位置。最后，我们还可以在这里选择不同的观察模式。例如，在搜索样品时，我们可以选择视野较宽的资产模式；而在查看样品详情时，我们可以切换到这种 LDF 模式。
+
+After we turn on the beam source, we can see the live images of our sample, and we need to locate our samples from the camera.
+开启束源后，我们可以看到样品的实时图像，我们需要通过摄像头找到我们的样品。
+
+Okay, so here is our first sample. As we zoom in, we can already see a very clean morphology of our sample surface. From the live images, we can observe white and black part, and the first sample is a gold deposite on carbon.
+好的，这是我们的第一个样品。放大后，我们已经可以看到样品表面非常清晰的形态。从实时图像中，我们可以观察到白色和黑色部分。第一个样品是碳上的金沉积物。
+
+You may already guess out which part is gold and which part is carbon. And although the images is very convenient, we are still able to tune focus contrast and so on to make the images clearer and then we can choose a suitable place such as here at the boundary between the gold and carbon to take the picture.
+你们可能已经猜出哪一部分是金，哪一部分是碳。尽管图像已经非常方便了，我们仍然可以调整焦距、对比度等，使图像更清晰，然后选择一个合适的位置，比如这里，也就是金和碳之间的边界，来拍摄。
+
+And then we can switch the mode to back scatter electron detectors. This light images, uh, change the display, and you may think about the readers, and again we took a picture so we change to the BSE detector, and you can see that I did not, uh, tune the focus again after changing detectors. And in the following steps, I will change the beam voltage to lower and higher respectively. And you may also observe that the change in the live images and tune out white, and this time I need to, uh, re-tune the focus.
+然后我们可以切换到背散射电子探测器模式。这些明暗图像，呃，会改变显示效果，你可能会想到读数器，然后我们再次拍照，所以切换到背散射电子探测器，你可以看到我没有，呃，更换探测器后，没有再次调整焦距。接下来，我将分别把束流电压调低和调高。你也可以观察到实时图像的变化，并调出白色。这次我需要，呃，重新调焦。
+
+这个要翻译吗？要翻译，翻译，翻译，让他们猜一下。嗯
+Do we need to translate this? Yes, translate it, translate it, translate it, and then let them guess. Mm.
+
+，
+,
+
+And then we begin to use edex to obtain the elements mapping, and to see which part is gold or carbon. And the use of edex is very simple, and after we choose the regions that we want to do the element mapping, we simply read it from the software and continue to receive electrons from the samples, and then analyze its energy to determine which element it comes from. And we will have very fast results, and we can export the speeder, we can check it with your answers.
+然后我们开始使用 EDX 获取元素映射，看看哪些部分是金，哪些部分是碳。EDX 的使用非常简单，选择好我们想要进行元素制图的区域后，我们只需从软件中读取结果，并继续让电子轰击样品，然后分析其能量，以确定它来自哪种元素。我们会很快得到结果，然后可以导出 speeder，再对照你们的答案进行检查。
+
+Then we move to our second sample, the alloy of zinc and copper.
+接下来我们来看第二个样品，锌铜合金。
+
+You can observe again the process of tuning focus. You can see the surface of the old alloy is smoother than the last sample, but you can still see the grain boundaries and the different morphology of the crystal facets. Especially when the focus has been well-tuned. In the following parts, I will repeat the steps in the sample one, taking pictures in secondary electron and back scatter electron modes, and also under different voltage. At last, I will also do the index element mapping to see where are the zinc and copper respectively.
+你可以再次观察调焦的过程。你可以看到，这种旧合金的表面比上一个样品更光滑，但你仍然可以看到晶界以及晶面的不同形貌。尤其是在焦点已经调制好的情况下。在接下来的部分中，我将重复样品一中的步骤，分别在二次电子模式和背散射电子模式下拍照，以及在不同的电压下。最后，我还会进行元素映射，看看锌和铜分别位于何处。
+
+嗯
+Mm.
+
+。
+.
+
+哎呀，它这盒、这盒那个视频里有啥？有。
+Oh, what’s in this box, this box? In that video? There is.
+
+我就把我腰看一看。
+I’ll just take a look at my waist.
+
+If you haven't learned it before, concept could be a little bit difficult, right? Because concept means the abstract, right, but the reality is actually very simple work. It's the only mathematical definition, that's all.
+如果你之前没学过，这个概念可能会有点难理解，对吧？因为这个概念意味着抽象，对吧，但实际操作其实非常简单。这是唯一的数学定义，仅此而已。
+
+Okay, so let's first look at the definition of what is equal space, right? There is various shapes, mathematic definitions, for that, right? So if you have a real space defined by three vectors A, B, and C, okay, three vectors, A, B, and C, now the definition of the corresponding reciprocal space, right, is the reciprocal space that is vector A star, right, equals to B plus C divided by B. And B there is C plus A by B, and the C equals to A plus C by B, all right?
+好的，那么我们先来看一下什么是等距空间，对吧？对于“等距”，有各种形状和数学定义，对吧？所以，如果有一个由三个向量 A、B 和 C 定义的实空间，好，三个向量 A、B 和 C，那么，相应对偶空间的定义，对吧，就是对偶空间，也就是向量 A*，对吧，等于 B 加 C 除以 B。而 B 那里是 C 加 A 除以 B，而 C 等于 A 加 C 除以 B，明白吗？
+
+So B and C and A are vectors in the real space that is, okay? Now, what is B? And again, B is mathematically defined as A plus B dot C, or B plus C dot A, or C plus A dot B, right?
+所以，B、C和A是实空间中的向量，明白吗？那么，B 是什么？同样，B 在数学上定义为 A 加 B 点乘 C，或者 B 加 C 点乘 A，或者 C 加 A 点乘 B，对吧？
+
+So for this, you notice again, so what is the first meaning of B? Any idea? Right, and here I have drawn the real space that is, right?
+所以对于这个，大家再注意一下，那么 B 的第一个含义是什么？有想法吗？对，这里我画出了真实空间，也就是，对吧？
+
+So you have three that is vectors A, B, and C, okay? So I assume that every one of you have the background to, I don't know, have skill or early years university math background of vector calculations and also matrix, a bit on the matrix calculations you need to know, right? Otherwise you won't be very good.
+所以这里有三个，也就是向量 A、B 和 C，好吗？所以我假设你们每个人都具备……我也不知道……的背景，具备向量计算以及矩阵方面的技能，或者有大学前数学背景。另外，你们还需要了解一些矩阵计算，对吧？否则你们不会太擅长。
+
+Right? So if you come to see me, ask me, what does that mean? With an arrow pointing on A, that's where you'll be in trouble, okay?
+对吧？所以，如果你来见我，问我：“那是什么意思？”箭头指向 A，那就是你会出问题的地方，明白吗？
+
+Right, assuming that you all know that.
+对，假设你们都知道这一点。
+
+Okay, so A plus B is what? Physically is what?
+好的，那么 A 加 B 等于什么？物理上是什么？
+
+Wait, A plus B, first of all, you have to know it defines a vector. Okay? It defines a new vector. The vector has a direction, might define by the right hand, all right?
+等等，A加B，首先，你必须知道它定义了一个向量。明白吗？它定义了一个新的向量。这个向量有方向，可以用右手来确定，对吧？
+
+A towards B, and that's vector to A and B, okay? Right, but geometrically, what does that mean? A plus B.
+从 A 指向 B，这就是从 A 到 B 的向量，好吗？好，但从几何角度来说，这是什么意思？A 加 B。
+
+So the cross multiplication of two vectors is AB sin θ, okay? So that gives you the area of the parallelogram defined by vector A and B, okay? So you have to know A plus B gives you the shaded area, okay?
+所以，两个向量的叉乘等于 AB sinθ，对吧？所以，这给出了由向量 A 和 B 确定的平行四边形的面积，好吗？所以你要知道，A 加 B 得到的是阴影区域，好吗？
+
+And then now, A cross B is a vector, so this vector is here, right? That's the direction. And the magnitude is the area, okay?
+然后，A×B 是一个向量，所以这个向量在这里，对吧？那就是方向。它的大小就是面积，好吗？
+
+Now, A cross B dot C is what?
+那么，A×B·C 等于什么？
+
+Again, dot multiplication is, right, now you're going to have you have this vector, you recreate it as A cross B, all right? So the dot multiplication of this new vector was C, means you are doing the projection of C out to this direction, okay? So it's the magnitude of this one times the magnitude of this one, cross θ, sorry, cosine θ, all right? So this is the geometrical meaning of vector multiplications, right? Either it's a cross multiplication or a dot multiply, you have to know.
+再强调一下，点乘是，对吧？现在你会得到这个向量，把它重新表示为 A×B，好吗？所以，这个新向量与 C 的点积，意味着你要把 C 投影到这个方向上，明白吗？所以，就是这个的模乘以这个的模，再乘以 cosθ，对吧？所以这就是向量乘法的几何意义，对吧？无论是叉乘还是点乘，你都必须知道。
+
+This is all assume you have the background. Okay? Now we said this is the area, this is the C projected to this direction, so that's what?
+这些都是假设你具备相关背景知识的。明白吗？现在我们说，这是这个区域，这是 C 投影到这个方向上的图像，所以那是什么？
+
+That's the height, okay? So area times height, that gives you the volume. So this B stands for the volume of this shape, okay?
+那是高度，好吗？所以，面积乘以高度，就得到体积。所以这个 B 代表这个形状的体积，好吗？
+
+Okay, now you have, I said this is a very strict mathematic definition, you have A star equals to B cross C, that is what? A star is obviously a vector, right? The direction of the vector is defined by B cross C, right?
+好，现在你们有了，我说过这是一个非常严格的数学定义，A星等于B叉乘C，那是什么？A 星显然是一个向量，对吧？这个向量的方向由 B × C 决定，对吧？
+
+V is a what? V is no longer a vector, V is a scalar, right? So it doesn't have a direction, it's a number, all right? So divided by this number, so you have the directions and then you have somehow correlated with definition of θ, right?
+V 是什么？V 不再是向量，V 是标量，对吧？所以它没有方向，只是一个数，对吧？所以除以这个数，这样你就有方向，然后以某种方式与 θ 的定义相关联，对吧？
+
+Now, you think about it, right? So you just keep definition, do we have B cross C somewhere? We have B cross C somewhere here, okay?
+现在，你想想看，对吧？所以你只要保留这个定义，我们某处有 B × C 吗？这里某处有 B × C，对吧？
+
+So that could be back in there, what do you see?
+所以那可以放回去，你们看到了什么？
+
+实验不成。
+The experiment didn't work.
+
+B cross C, B cross C, dot A, right? So A star equals to what?
+B叉乘C，B叉乘C，点A，对吧？所以 A 星等于什么？
+
+这里是 A，这里是。
+This is A, and here is...
+
+Right? So now you understand why it is called a reciprocal that is? So what is reciprocal?
+对吧？所以现在你明白为什么它叫作逆矩阵了，对吧？那么，什么是倒数？
+
+Right, all of you have learned reciprocal in your previous school, right? So the reciprocal of three is 1 over three, so that's reciprocal, right? So here is a little bit different, right? Here we're talking about vectors, right?
+对吧，你们之前在学校都学过互为倒数，对吧？所以，3 的倒数是 1/3，这就是倒数，对吧？所以这里有一点不一样，对吧？这里我们讨论的是向量，对吧？
+
+So vector is described by both the magnitude and its direction, right? So the magnitude is kind of straightforward, though because of the direction issue, this is not directly inversion of it, right? Directly reciprocal of it, right?
+所以，向量既由大小又由方向来描述，对吧？所以，模的定义比较直观，但由于方向的问题，它并不是直接取反，对吧？它的直接倒数，对吧？
+
+You have to consider the angle between, right? But then. Right? The direction of A is not determined by A, as you will see, the direction of A star is determined by B and C, okay?
+你必须考虑它们之间的角度，对吧？但是然后。对吧？A的方向并不由A决定，正如你们将看到的，A*的方向由B和C决定，好吗？
+
+So in the specific that is, taking that as a sample, B and C give a direction here, perpendicular to both B and C vectors, okay? So in this sense, the direction of A star does not coincide with that of A, nonetheless, in special situations you do have the two of them merge into the same direction, that's special situation is that when you have cubic lattice, or you have octagonal lattice, right? Or say you have B and C are perpendicular to A, then you will have A star and A going along the same direction, right?
+所以，具体来说，以这个为例，B 和 C 给出了一个方向，也就是垂直于 B 和 C 两个向量的方向。明白吗？所以从这个意义上说，A*的方向并不与A的方向重合，尽管如此，在某些特殊情况下，它们确实会合流成同一个方向。这种特殊情况就是当晶格为立方晶格时。或者你有一个八面体晶格，对吧？或者，比如说，B 和 C 垂直于 A，那么 A* 和 A 就会沿同一个方向，对吧？
+
+But then the magnitude is a different thing, magnitude is that you have a fall of a special reciprocal relationship when you put the exact mathematical definition in there, right? So in the next slides, right, basically what have you done is that how would you be able to understand the reciprocal relationship, right? When you have a defined real space lattice ABC, when you have that, you already have the defined reciprocal space A star, B star, C star, so when you have ABC, the A star, B star, C star is already fixed, right?
+但大小就不一样了。大小方面，当你把精确的数学定义代入时，会得到一种特殊的倒数关系，对吧？所以在接下来的幻灯片中，基本上，你们要做的就是如何理解这种互反关系，对吧？当你定义了一个实空间晶格 ABC 时，一旦定义了它，你就已经定义了倒易空间 A*、B*，C星，所以当你有ABC时，A星、B星、C星就已经固定了，对吧？
+
+Because the mathematical relationship of the two of them is a fixed one, okay? So that's the very simple relationships that what you need to figure out will be able to do is that you have to understand not only the reciprocal relationship, but also how would we figure out the magnitude of A star, right? So A vector have a list, have a direction, the same thing, you have to be able to figure out for A star, what is the size, what is the direction, that's all you need to know, right?
+因为它们之间的数学关系是固定的，好吗？所以，这些是非常简单的关系。你需要弄清楚的是，不仅要理解它们之间的对偶关系，还要弄清楚如何求出 A 星的大小，对吧？所以，A 向量有一个方向，同样的，你必须能够确定 A* 的方向，大小是多少，方向是什么，这些就是你需要知道的，对吧？
+
+But all these can be obtained, right? Based on the math that I showed earlier, okay? So that's very straightforward, now this is a bit extension of everything in the real space and the reciprocal space, have this so-called reciprocal relationship, right? So you define in the real space a volume V and you can define similarly in the reciprocal space a B star, and what's the relationship between V and B star?
+但这些都可以求出来，对吧？基于我之前展示的数学推导，好吗？所以这非常简单明了。现在，这是对实空间和倒易空间中所有内容的稍微扩展，具有这种所谓的互易关系，对吧？所以，你在实空间中定义一个体积 V，在倒易空间中也可以类似地定义一个 B*，那么，V 和 B* 之间有什么关系？
+
+And you see the two of them are all reciprocal relationship as well, so everything is of this kind of a reciprocal relationship, all right? Now comes to its interesting part, all right? So in the real space we have defined and then that is vector as UVW, remember, right?
+你会发现，两者之间也都是互为共轭的关系，所以一切都是这种互为共轭的关系，明白吗？现在进入有趣的部分，好吗？所以在实际空间中，我们已经定义了它，然后它就是UVW向量，还记得吧？
+
+So UVW is a direction vector, right? It's a direction vector, right? Now here I say, okay, since I define the reciprocal space, all right, now in this reciprocal space I should have lattice vectors, which is, right, also a direction vector, all right?
+所以，UVW 是一个方向向量，对吧？它是一个方向向量，对吧？现在我在这里说，好，既然我定义了倒易空间，那么在这个倒易空间中，我应该有晶格矢量，也就是，对，也是一个方向向量，好吗？
+
+Okay, now the reciprocal space lattice vector is defined as R star, HkL, right, equals to H A star, K B star, L C star, right? So if you look at this, you show something is simple in there, right? Because obviously I'm not using the symbols randomly, I just define the directions in the real space lattice as UVW, okay? And in define the real space lattice I also say I use the HkL, did I do that?
+好的，现在倒易空间的晶格矢量定义为 R*HkL，对吧，等于 H A*、K B*、L C*，对吧？所以，如果你看一下这个，就能看出其中有些东西很简单，对吧？因为显然我并不是随意使用这些符号的，我只是把实空间晶格中的方向定义为 U、V、W，好吗？在定义实空间晶格时，我也说我会使用 HkL，我有这么写吗？
+
+I do that, right? So UVW gives you the direction of a lattice vector, what does HkL give you?
+我确实这么做了，对吧？所以，UVW 给出晶格矢量的方向，那么 Hkl 给出什么？
+
+Also direction.
+方向。
+
+Did I mention HkL before? I mentioned UVW before, right? So did I mention HkL before?
+我之前提到过 HkL 吗？我之前提到过 UVW，对吧？那我之前提到过 HkL 吗？
+
+Here, did I mention HkL before? I did, right? Right? So where does it happen? Is that that stands for the plane indexing, in the real space that is, right?
+这里，我之前提到过 HkL 吗？我提过了，对吧？对吧？那么，它发生在哪里？那是用来表示晶面指数的，也就是在实空间中，对吧？
+
+So let me emphasize, direction indexing, in the real space lattice, UVW, plane indexing, in the real space lattice, HkL, okay? Now, same as what you say, UVW, the real space lattice, here, is something strange, that's that in the reciprocal space I also have directions, so this is the lattice vector, right? So instead of using X, Y, Z, or A, B, C, or whatsoever, right?
+所以我要强调一下：在实际空间晶格中，方向指数用UVW表示，平面指数用HKL表示，好吗？现在，正如你所说，UVW，实空间晶格，这里有点奇怪，也就是说，在倒易空间中我也有方向，所以这是晶格矢量，对吧？所以不用 X、Y、Z，也不用 A、B、C，或者其他什么，对吧？
+
+I'm using HkL, right? This is obviously not random thing, right? I put a HkL there, this is for a reason, right? The reason is showing that you're probably going to have a guess, so this is a direction in the reciprocal space, that's direction, have a correlation with certain plane in the real space, is that the correlation kind of a guess you have been told? Because I'm using the same symbols, right?
+我用的是 HkL，对吧？这显然不是随机的东西，对吧？我在那里放了一个 HkL，这是有原因的，对吧？原因是表明你可能会有一个猜测，所以这是倒易空间中的一个方向，这就是方向，与实空间中的某个晶面相关，这种相关性算是你被告知的猜测吗？因为我用了相同的符号，对吧？
+
+HkL symbols tell you where is the plane, is that right? Now here, HkL in the reciprocal space tell you where is the vector, so that vector and that plane, now set up relationships, this is simple guess, all right? The same thing is that you can figure out what is the relationship between the two, what's the relationship?
+HKL 符号告诉你这个晶面位于哪里，对吗？现在，在倒易空间中，Hkl 告诉你这个矢量在哪里，所以这个矢量和这个晶面之间建立了关系。这是简单的猜测，对吧？同样的道理，你可以弄清楚两者之间有什么关系，它们是什么关系？
+
+Again, so all the things are actually straightforward, if you try to think about from the geometry point of view, you try to draw where is it, sometimes it gets very difficult, depends on how your space imagination is, all right? But then if all of you or all of that you can follow the imaginations, it turns to be quite straightforward, right? So let's see how we're going to process this, so we say the reciprocal lattice vector by definition, the HkL or R star, HkL equals to H A star, K B star, L C star, this is solid definition, okay? And now we're going to see in the real space, right, what is the situation, right?
+所以，如果你从几何角度来思考，其实所有这些内容都很直观。你试着画出来，看看它在哪里，有时候会非常困难，这取决于你的空间想象力，好吗？但如果你能跟上这些想象，它就会变得相当简单，对吧？那么我们来看看该如何处理这个问题。根据定义，倒格矢量，也就是 HkL 或 R 星，HkL 等于 H A*、K B*、L C*，这是严格的定义，好吗？现在我们来看一下在实空间中，情况如何，对吧？
+
+Now again, in the real space, this is my own definition, in the real space I draw a plane, that plane intersects with the three axis, right, A, B, C, at whenever H, whenever K, and whenever L, right? It's followed by plane indexing definitions, okay? All right?
+现在，再回到实空间。这是我自己定义的：在实空间中，我画一个平面，这个平面与三条轴，也就是 A、B、C，分别相交于 H、K 和 L，对吧？接下来是晶面指数的定义，好吗？明白吗？
+
+If that's the case, let's look at strength A and B, or a vector defined, right? This point and that point, can we do that? So this is the coordinate of A, this is the coordinate of B, so A is A over H, zero, zero, is that right? So this is a zero, B over K, zero, right?
+如果是这样的话，我们来看强度 A 和 B，或者一个定义好的向量，对吧？这一点和那一点，我们可以这样做吗？所以这是 A 的坐标，这是 B 的坐标，所以 A 是 A、0、0，对吗？所以这是 A，B/K，0，对吧？
+
+And this coordinate is zero, zero, C over L, right? So I know the three coordinates, now in principle what I know the coordinates, I can write the lattice vectors describing A, B, can I do that? Yeah, so I do that, so A, B equals to A over H minus B over K, okay?
+这个坐标是零、零、C/L，对吧？所以我知道这三个坐标，原则上，知道了这些坐标，我就可以写出描述 A、B、我可以这样做吗？对，所以我这样写，A、B 等于 A/H 减 B/K，好吗？
+
+So that's the vector defined, right? Now I'm going to check, right, the dot multiplication of A, B, which is this direction, and my G HkL, which is also my R star HkL, okay? So this is vector, okay? It's just like this vector is defined in the reciprocal space, right?
+所以这就是所定义的向量，对吧？现在我要检查，对吧，A、B 的点乘，也就是这个方向，和我的 G、H、K、L，也就是我的 R 星 HkL，好吗？所以这是一个向量，好吗？这就像这个向量是在倒易空间中定义的一样，对吧？
+
+In the reciprocal space is coordinate is HkL, all right? But this is a vector, I don't know where is it in the real space, now I'm trying to find the plane out, where is it, all right? Now here the trick I'm doing is that I create a dot multiplication of my G HkL or R star HkL with A, B, all right?
+在倒易空间中，坐标是 HkL，对吧？但这是一个向量，我不知道它在实空间中的位置，现在我正在试着找出这个晶面，它在哪里，明白吗？现在这里我采用的技巧是，用我的 G、HkL，也就是 R*HkL，与 A、B，进行点乘。明白吗？
+
+So I don't know where is my G HkL, doesn't matter, but I have the definition, so I do the calculation, how to do the calculation, you put this one, in here, is that right? So this is A, B, dot multiplication with this vector, okay? Now what do we get?
+所以我不知道我的 G、H、k、l 在哪里，没关系，但我有它的定义，所以我就进行计算，怎么计算呢？把这个放在这里，对吧？所以这是 A、B 与这个向量的点乘，好吗？现在我们得到什么？
+
+What do we get?
+我们得到什么？
+
+因为他用的那个电子书就有电子书。
+Because the e-book he used already has an e-book.
+
+What's this, right?
+这是什么，对吧？
+
+暴露在真空里。
+Exposed in a vacuum.
+
+So A, A.
+所以，A，A。
+
+这是决定性因素，但是你可以从实验中去得到情况是否需要一个。
+This is a decisive factor, but you can determine from the experiment whether a one is needed.
+
+Right?
+对吧？
+
+连结强成一个反对他是真空。
+The connection is strong enough to oppose it—the vacuum.
+
+And zero, because there's an.
+还有零，因为有一个……
+
+一个是硬推过一个是硬推过，应该是硬推过去的。
+One was forced through, one was forced through. It should have been forced through.
+
+All right? The second term is what?
+明白吗？第二项是什么？
+
+但是多学员觉得应该也可以吧，他刚给的很现在就到。
+But many students think it should work too. He just gave it—now it’s here.
+
+So I have two vectors, the dot multiplication of them with zero, that means these two vectors, a perpendicular to each other, that tends to move fast, right? So if you have the dot multiplication of two vectors equals to zero, that means these two vectors are perpendicular to each other, okay? So we have that, now similarly.
+所以我有两个向量，它们与零的点积，这意味着这两个向量互相垂直，这往往会很快，对吧？所以，如果两个向量的点积等于零，就意味着这两个向量相互垂直，明白吗？所以我们有这个，现在同样地。
+
+那你就可以看出是有一个效果。
+Then you can see that there is an effect.
+
+A, B.
+A，B。
+
+修正。
+Revision.
+
+The G HkL.
+G HkL。
+
+它可能是一个修正，就是那个是有一些空气成分的东西，就是会进行外面形成。
+It may be a correction. There are some air components involved, and it will form on the outside.
+
+What did you work?
+你做了什么？
+
+这个问题修正。
+Correct this issue.
+
+This direction G HkL or R star HkL is perpendicular to A, B, A, C, and B, C, so if a direction is perpendicular to any three, or any two, lines in a plane, that means this direction is the plane normal, so what's the relationship about? We have the plane HkL, and the G HkL is the plane normal, so that's the correlation, in between, the real space and the reciprocal space, that's the first touch, all right? So that is vector defined in the reciprocal space, so that's the direction in the reciprocal space, all right?
+这个方向 G HkL 或 R 星 HkL 垂直于 A、B、A、C 和 B、C，所以，如果一个方向垂直于平面内的任意三条直线，或者任意两条直线，那么这个方向就是该平面的法线。那么，这里讲的是什么关系？我们有 HkL 平面，而 G HkL 是该平面的法线，所以这就是它们之间的关系，实空间与倒易空间之间的关系，这是第一次接触，好吗？所以，这是在倒易空间中定义的向量，也就是倒易空间中的方向，明白吗？
+
+Is the plane normal of the plane HkL in the real space, all right? So this is a bit of unconventional feeling, all right? If you've never heard about the reciprocal space before, but this is the correlation in between, right, the real space and the reciprocal space, right? So the most important conclusion let me repeat it, right, is you have a direction defined in the reciprocal space as HkL, and that direction in the real space, right, is actually the normal of the plane HkL, okay? So that's it, are we okay with it?
+是实空间中 HkL 平面的法线，对吧？所以这感觉有点不寻常，对吧？如果你以前从未听说过倒易空间，但这就是两者之间的对应关系，对吧？实空间和倒易空间，对吧？所以，最重要的结论——我再重复一遍——是在倒易空间中定义了一个方向，记作 HkL，而这个方向在实空间中，实际上是 Hkl 平面的法线，好吗？就是这样，大家明白了吗？
+
+嗯。
+Mm-hmm.
+
+Yeah? Okay, so now let's move on, that's the direction, right? That's where is this?
+对吧？好的，那我们现在继续，方向就是这样，对吧？这是在哪里？
+
+I guess a couple conclusions, some of you may have, I just pointed that.
+我想你们可能得出了几个结论，我刚才已经指出了一些。
+
+No.
+不。
+
+You have covered neck, so you have a direction in the real space, how come this? This direction, how come the real space in the reciprocal space, how come this neck comes to the real space?
+你已经处理了颈部，所以你已经有了一个在真实空间中的方向，怎么会这样？这个方向，实空间怎么会在倒易空间里？这个颈怎么又回到实空间了？
+
+他玩梗吧。
+He’s playing around with the meme, right?
+
+You can have a direction anywhere, how would you define the space? It's just your definition of the coordinate system, right? So the definition of a so-called real space or reciprocal space, the only way is that you are defined A, B, C directly, okay?
+方向可以存在于任何地方，你该如何定义这个空间？这只是你对坐标系的定义，对吧？所以，所谓实空间或倒易空间的定义，唯一的方式就是直接定义 A、B、C，好吗？
+
+So in the math, it's basically a simple matrix manipulations, then you get to frame, right, the numbers of the UVW to whatsoever numbers, right? So it's a change of number only, but the direction does not change, right? B defined in the A, B, C, or B defined in A star, B star, C star, it's the same thing, right?
+所以在数学上，基本上就是简单的矩阵运算，然后你就能把 UVW 的数值转换成任意数值，对吧？所以这只是数字的变化，方向并没有改变，对吧？B 在 A、B、C 中的定义，或者 B 在 A*、B*、C* 中的定义，是一样的，对吧？
+
+So this got to be clear, right? Now with that, right, that's the direction of the plane, right? The other thing we care about is that so what is the magnitude of this G HkL?
+所以这一点必须清楚，对吧？那么，对吧，这就是平面的方向，对吧？我们还关心的是，那么这个 G H k L 的模长是多少？
+
+So we say this direction, we figured out, so how large is it? Right, how large is it? Now this going to rely on, again, high school geometries, all right?
+所以我们已经确定了这个方向，那么它的大小有多大呢？对，它有多大？现在这又会需要用到高中几何知识，对吧？
+
+Very simple, so you have it here, right?
+很简单，所以你们这里已经有了，对吧？
+
+We're going to look at this triangle, okay? So we see this blue arrow is perpendicular to this plane, okay? So it's perpendicular to this line, right? So this is its side, so I put it here, I mean we see, okay, my amplitude of G HkL, the size, right?
+我们要来看这个三角形，好吗？所以我们看到这个蓝箭头垂直于这个平面，好吗？所以它垂直于这条线，对吧？所以这是它的侧面，所以我把它放在这里。我的意思是，我们看到，好吧，G H k L 的振幅，也就是它的大小，对吧？
+
+Is here, right? So my abrupt line where the right angle.
+在这里，对吧？所以我的断开线，也就是直角所在的位置。
+
+突然就出来一个空间。
+All of a sudden, a space appeared.
+
+Okay?
+明白吗？
+
+研究透明度。
+Study transparency.
+
+So side line is this size, is A over H, okay? So it's here, okay? So that's a rectangle, triangle, okay?
+所以这条边的长度是这个大小，也就是 A/H，好吗？所以是在这里，好吗？所以这是一个矩形，一个三角形，好吗？
+
+And now things become straightforward, I'm going to use some geometries, all right, to figure out how large is it, right? How large is it? Basically G HkL is the projection of A over H, up to this direction, right? So what I need to do is do a dot multiplication, right? Of this neck with a unit length G HkL, right?
+现在事情就简单了，我会用一些几何方法来确定它有多大，对吧？它有多大？基本上，G HkL 是 A 在 H 上沿这个方向的投影，对吧？所以我需要做的是点乘，对吧？用这个颈乘以单位长度的 G HkL，对吧？
+
+So how do I get the unit length of direction? Is that I use my G HkL vector divided by its size, all right? So I do the dot multiplication of this terms, that gives me this one, right? And the wording is a little bit, that gives me 1 over G, right?
+那么，我怎么求方向的单位向量呢？就是用我的 G HkL 向量除以它的大小，对吧？所以我对这些项进行点乘，就得到这个，对吧？措辞上有点……这给我的是 1/G，对吧？
+
+So the size of this guy is 1 over G, and what you can imagine is that this is 1 of the planes, it is this size system, then at origin you have another plane parallel to it, and it's still another one, and so on, so forth, right? So that distance is actually the plane spacing, the plane spacing, among.
+所以这个的大小是 1/G，你可以把它理解为其中一个平面，这是一个这种尺寸的系统，然后在原点处还有另一个与它平行的平面，再下一个也是，依此类推。对吧？所以这个距离实际上就是晶面间距，晶面间距，其中……
+
+这样没开处。
+There’s no open place like this.
+
+Parallel planes, named as HkL, right? So that's the size, right? Now here is a bit of tangent, right? Here I give you a method of correlationship of RUVW dot G HkL equals to a number of integer, the n is integer.
+平行的晶面，记作 (hkl)，对吧？所以这就是它的大小，对吧？现在这里有一点切线，对吧？这里我给大家介绍一种相关关系：RUVW 点 G、HkL 等于一个整数，n 是整数。
+
+等等。
+Wait.
+
+Right? And what does that mean?
+对吧？那是什么意思？
+
+What does that mean? Right? Let's start with a simple case, right, by R dot G equals to 0, that's straightforward, right?
+这是什么意思？对吧？我们先从一个简单的情况开始，对吧？R 点 G 等于 0，这很简单明了，对吧？
+
+So here is my G, here is my G, right? So for any vector R, dot multiplication with G equals to 0, that means R is perpendicular, right? So these R's, for 4, all together are plane that is perpendicular, satisfying R dot G equals to 0, okay?
+所以这里是我的 G，这里是我的 G，对吧？所以对于任意向量 R，与 G 点乘等于 0，这意味着 R 是垂直的，对吧？所以这些 R，对于 4，共同构成一个平面，该平面垂直，满足 R 点乘 G 等于 0，好吗？
+
+Now how about R dot G equals to 1?
+那么，R 点 G 等于 1 呢？
+
+它应该就是这个老师是男的有关的。
+It should be related to the fact that this teacher is male.
+
+R dot G equals to 1 means now this is the origin, right? You have a set of R, right? So this is the origin, now you have a set of R, right?
+R 点 G 等于 1 意味着现在这是原点，对吧？你有一组 R，对吧？所以这是原点，现在你有一组 R，对吧？
+
+This is your G, right? What's the projection of R onto the G direction down to unit length of 1? So you have another plane, and equals to 2, another set of planes, 3, and so on, so forth. So this equation, R dot G equals to n, will define a series of parallel planes, what's equal in spacing, and that in spacing is actually what's defined by the origin, right?
+这是你的 G，对吧？R 在 G 方向上的投影，向下取单位长度 1，是多少？所以还有另一个平面，等于2，另一组平面，3，依此类推，等等。所以，这个方程 R·G = n 将定义一系列间距相等的平行平面，而这个间距实际上是由原点决定的，对吧？
+
+So 1 over G, and again you can fill this with simple relationship from time to time, right? So in the real space, in space, in the reciprocal space, it's just 1 lower the vector that is vector. So that's how the reciprocal relationship helps all the time from the real space, and the reciprocal space, right?
+所以是 1/G，而且你也可以时不时用简单的关系来填充这个，对吧？所以在实空间、空间以及倒易空间中，它只是将向量降低一级，也就是向量。所以，这就是倒易关系如何始终帮助我们从实空间和倒易空间中得出结果，对吧？
+
+Now one of the tasks you will be able to handle, all right, after this whole settings, before you analyze the projection pattern and so on, is that you have to be able to draw the reciprocal space from the real space, right? So that you say, and I give you a question, I show you, okay, this is the real space looks like, the real space lattice looks like, then I can please draw the reciprocal space.
+现在，经过这一整套设置之后，你们将能够处理其中一项任务，好吧。在分析投影图案等等之前，你必须能够根据实空间绘制出倒易空间，对吧？所以，假设我给你一个问题，我给你看，好吧，这是实空间的样子，实空间晶格是这样的，那么请画出倒易空间。
+
+还有成像面。
+And the imaging surface.
+
+Right, and later on we have to draw into it, right? Please draw the diffraction pattern, because right, as you move slowly later, the diffraction pattern will basically, right, the principle of reproduction of the reciprocal space, and that's why we have to learn it, right?
+对，之后我们还得把它画进去，对吧？请画出衍射图样，因为，对，之后随着慢慢移动，衍射图样基本上，对，倒易空间的再现原理，所以我们必须学习它，对吧？
+
+对。
+Right.
+
+So this is the first skill you need to master, right? How to draw a reciprocal space lattice from the real space lattice by knowing the very well-defined mathematical relationship between the two, right? How do we do that? There is four, now you will learn in class two, right, on the three-dimensional, right, that being a little bit effort to imagine, all right?
+所以，这是你需要掌握的第一项技能，对吧？如何根据实空间晶格，并利用两者之间非常明确的数学关系，绘制出倒易空间晶格，对吧？我们怎么做呢？有四个。现在你们会在第二节课上学到，对吧？关于三维的，对吧？这有点难想象。明白吗？
+
+So the test will always be on the two-dimensional, right? Now here is one example, here I give you the real space lattice, right? This is square lattice, everyone, this is square lattice, right? So I give you the two directions, the lattice directions, 100 and 010, right?
+所以考试始终都是二维的，对吧？现在来看一个例子，这里我给你们一个真实的空间晶格，对吧？各位，这是正方格子，对吧？所以我给你们两个方向，也就是晶格方向：100 和 010，对吧？
+
+It's a direction, the b direction, okay? Right, and this is the corresponding real space lattice, right? Now how about the in the reciprocal space, we consider one of the directions first, right?
+这是一个方向，b方向，好吗？对，这是相应的实空间晶格，对吧？那么，在倒易空间中，我们先考虑其中一个方向，对吧？
+
+So we consider these planes, so these planes are what?
+所以我们考虑这些晶面，那么这些晶面是什么？
+
+100 planes, is that right? 100 planes, right? So and the spacing between these planes are these spacing of the 100 planes, right?
+(100)面，对吗？100个晶面，对吧？所以，这些晶面之间的间距就是这些(100)晶面的间距，对吧？
+
+In the reciprocal space, what is the corresponding direction?
+在倒易空间中，相应的方向是什么？
+
+So if this is A, where is A star?
+所以，如果这是 A，那么 A* 在哪里？
+
+对。
+Right.
+
+发现方向。
+discover the direction.
+
+Simple relationship is the R must be particular to B, right? By definition, where is B? This is B, so my A star must be particular to this one, so this is the directions, so my A star will be along this direction, okay?
+简单的关系是，R 必须与 B 相对应，对吧？根据定义，B 在哪里？这是 B，所以我的 A 星必须与这个特定，所以这就是方向，所以我的 A 星将沿着这个方向，好吗？
+
+Now how about the size of my A star?
+那么，我的 A 星的大小呢？
+
+对。
+Right.
+
+太小了。
+It’s too small.
+
+1 lower the 100, is that right?
+1，低于100，对吗？
+
+小。
+Small.
+
+So that means if this is large, in the reciprocal space, it's large, and if this is small, in the reciprocal space, it's large. Again, it's all reciprocal relationship, okay? Well, same thing, right?
+所以这意味着，如果这个在实空间中很大，那么在倒易空间中也很大；如果这个很小，那么在倒易空间中也很大。再说一遍，这些都是互为倒数的关系，好吗？嗯，是一样的，对吧？
+
+We have done with one direction.
+我们已经处理了一个方向。
+
+这时候前面反正垂直。
+At this point, the front is perpendicular anyway.
+
+Right, so one direction is done, now we look at this direction, again, these are the plane spacings, these are the planes, and I know by B star will be particular to A, is that right? So it will be lots of directions, you see, because this is a square lattice, so my A star going in the A direction and my B star going in the B direction, but if you don't have the square space, the square lattice, sorry, things will be different, okay? So this is A star direction, B star direction, and again, the size will be the reciprocal of the B space, okay?
+对，所以一个方向已经完成了。现在我们再看这个方向。这些是晶面间距，这些是晶面，我知道，B*会与A相关，对吗？所以会有很多个方向，你们看，因为这是一个正方晶格，所以我的 A* 沿着 A 方向，而我的 B* 沿着 B 方向，但如果你没有正方形晶格，抱歉，情况就会不一样，好吗？所以这是 A* 方向，B* 方向，同样，大小将是 B 空间倒数，好吗？
+
+So you have large square lattice in the real space, you have small square lattice in the reciprocal space, correct? Right, so this is something I didn't able to be able to do, right? So these are some summaries, you can read by yourself, right?
+所以在实空间中，你有一个大的正方晶格；在倒易空间中，你有一个小的正方晶格，对吧？对，所以这是我没能做到的，对吧？所以这些是一些总结，你们可以自己读一下，对吧？
+
+Now important examples, right, and here again, three-dimensional, but these will never be tested, right, in the exams related, but here it's good for you to see, right, in the real space lattices, right, in the real perspective systems, how the things will be coordinated, right? So now let's start with a simple equation, right, you have ABC, A star, B star, C star, okay? Now full definition, you know, where is A star?
+现在来看一些重要的例子，对吧？这里同样是三维的，但这些在相关的考试中永远不会考到，对吧？但在这里，你们最好了解一下，对吧，在真实空间格子中，对吧，在真实透视系统中，这些事物将如何协调，对吧？那么现在我们从一个简单的方程开始，对吧？你有 ABC、A*、B*、C*，好吗？现在完整地定义一下，你知道，A* 在哪里？
+
+A is here, B is here, C is here in terms of the three directions, now in the reciprocal space I know my A star, must be perpendicular to both B and C, so my A star will be along this direction, and again, from the square lattice we just learned, so A star will have sets of 1 lower A, okay? So I can draw the real space lattice corresponding way, I can draw the reciprocal space lattice, you see, a simple cubic, and that was a simple cubic in the reciprocal space, right? But let's not always the case, right?
+A 在这里，B 在这里，C 在这里，就三个方向而言；现在在倒易空间中，我知道我的 A*，必须同时垂直于 B 和 C，所以我的 A* 将沿着这个方向，然后同样，从我们刚刚学过的正方晶格来看，所以 A* 会有一组 1 下的 A，好吗？所以我可以相应地画出实空间晶格，也可以画出倒易空间晶格，你们看，一个简单立方晶格，那是倒易空间中的简单立方晶格，对吧？但情况并不总是这样，对吧？
+
+If now we're going to move to the face-centered cubic, lattice lattice, right, then here I draw both the conventional unit cell, which is a face-centered unit, right, and the primitive unit cell, right, so that is the smallest volume, right, containing only one lattice point for this one, right? So I can define according to the system in different unit cells, so I can use XYZ, right, or I can use A1, A2, A3, that's okay, right? But then we know by defining the lattice vectors into two different unit systems, there are correlations between the two, right? So for example, what is A1? A1 equals to this one, plus this one, divided by 2, is that right?
+如果现在我们要转到面心立方晶格，对吧，那么这里我画出了常规晶胞，这是面心晶胞，对吧，还有原胞，对吧，所以这是最小的体积，对吧，只包含一个晶格点，对吧？所以我可以根据晶系用不同的晶胞来定义，可以使用 XYZ，对吧，也可以使用 A1、A2、A3，都可以，对吧？但是我们知道，通过用两种不同的晶格单位来定义晶格矢量，它们之间存在相关性，对吧？比如，A1 是什么？A1 等于这个加上这个再除以 2，对吗？
+
+So this vector plus this vector divided by 2, because this is in the middle, right? So I can write it A1 equals to 1 over 2 A plus A plus A plus B, all right? Now similarly for A2 and A3, you can define similarly, right? So that this is really give you too much of the understanding, right? Don't worry, all right, now we're going to do the reciprocal lattice vectors, based on the math, right?
+所以，这个向量加上这个向量再除以 2，因为这是中间的点，对吧？所以我可以写成 A1 等于 1/2(A 加 A 加 A 加 B)，对吧？现在，对于 A2 和 A3，也可以用同样的方式定义，对吧？所以，这确实能让你获得太多理解，对吧？别担心，好，现在我们要根据数学推导来求倒格矢，对吧？
+
+Now I skip the math, right, just give you the answer. So the calculated A star, B star, C star will be something like this, right? But still, you don't see much, right?
+现在我就不讲数学了，直接给出答案。所以，计算出的 A*、B*、C* 大约会是这样，对吧？但还是看不太清楚，对吧？
+
+Until I can show you another lattice, right? So this is a body-centered cubic, right? So you have eight corners, eight corners, all right, and the body center in here, all right?
+直到我可以给你们看另一个晶格，对吧？所以这是一个体心立方晶格，对吧？所以你有八个角，八个角，对吧，还有这里的体心，对吧？
+
+But again, this is not the primitive unit cell, all right? So I can draw the primitive unit cell like this, right? And again, similarly, the primitive cell I can redefine the three lattice vectors A1, A2, and A3, and write it down in here, right?
+但同样，这不是原胞，明白吗？所以我可以像这样画出原胞，对吧？同样，对于原胞，我可以重新定义三个晶格矢量 A1、A2 和 A3，并写在这里，对吧？
+
+Now, look at this, A1 Z plus Y minus X, X plus Z minus Y, X plus Y minus Z, all right? So there's some symmetries in there, right? Let's go back to see what is the reciprocal lattice defined in here, X plus Y minus Z, what has Z minus X?
+现在看这里，A1 Z 加 Y 减 X，X 加 Z 减 Y，X 加 Y 减 Z，明白吗？所以这里面有一些对称性，对吧？我们回过头来看一下，这里的倒易晶格是什么？X加Y减Z，Z减X是什么？
+
+Z plus X minus Y, it's the same, indirectly the same, and here is 1 over A, but the other is A over 2, right? So there's a half the relationship, or two times relationship, 2, but that tells you what, this is the reciprocal.
+Z加X减Y，是一样的，间接上是一样的，这里是1/A，但另一个是A/2，对吧？所以是二分之一的关系，或者两倍的关系，2，但这告诉你什么？这就是倒易的。
+
+间距不一样。
+The spacing is different.
+
+Of face-centered cubic, and that is what? That is a body-centered lattice, this is a body-centered lattice, is that right? This one is the same as this one, and so that is to say the reciprocal of a face-centered lattice will become a body-centered lattice, and vice versa, a body-centered lattice will become a reciprocal will become a face-centered lattice, right? So they have this so-called reciprocal inverse relationships, right?
+面心立方的，那是什么？那是体心晶格，这是体心晶格，对吗？这个和这个是一样的，也就是说，面心晶格的倒格子会变成体心晶格，反之亦然，体心晶格的倒格子会变成面心晶格，对吧？所以它们之间存在这种所谓的互逆关系，对吧？
+
+So here is a bit of illustrations, right? So you have the face-centered, right, the reciprocal space is still face-centered, you have simple lattice or primitive lattice in the reciprocal will also be primitive, but then if you have a body-centered or face-centered, right, then the reciprocal will be inverse relationship.
+这里有一些示意图，对吧？所以，你有面心格子，对吧？倒易空间仍然是面心格子，在倒易空间中，简单晶格或原点晶格也仍然是原点晶格，但如果你有体心晶格或面心晶格，对，那么它的倒格子会呈反比关系。
+
+镜头就是往那个镜头。
+The lens goes to that lens.
+
+Right, and the rest, I will go through very, very fast, right? The reason why is it's not much work through information, someone who will have to calculate later on, this is a very easy method, right? So the calculation between the real space, really want to transform from the real space to the reciprocal space is connected by a defined matrix of C, all right?
+好的，其余的我会非常非常快地讲过，好吗？之所以这样，是因为通过这些信息不需要做太多工作，之后有人还得计算，而这是一种非常简单的方法，对吧？所以，从实空间到倒易空间的转换由一个定义好的 C 矩阵来表示。明白吗？
+
+So this is the lattice vectors in the real space, this is the lattice vectors.
+所以，这些是实空间中的晶格向量，这些是晶格向量。
+
+我要转换进去。
+I want to switch to it.
+
+And they are connected using this matrix C, and G is defined, right? There in, as here, right? Then here, information, the matrix C, for the semiconductor, your reference, right, and the common asked question is that in the real space lattice, if I have a direction UVW, which is perpendicular to a plane, right? Now I want to find, what's the indexing of the plane, right? If you don't know this method before, you have to do it geometrically, which can be done, but sometimes you will have trouble, but now this can be done very easy, right?
+它们通过这个矩阵 C 相互关联，而 G 是定义好的，对吧？那里和这里一样，对吧？那么在这里，信息，半导体的矩阵 C，你的参考，对吧，而常见的问题是，在实空间晶格中，如果我有一个方向 UVW，它垂直于一个平面，对吧？现在我想求这个晶面的晶面指数，对吧？如果你以前不知道这个方法，就必须用几何方法来做，虽然可以做到，但有时会遇到困难。但现在这个可以很容易地做出来，对吧？
+
+You want to find the HpL, right? Right, HpL is a direction in the reciprocal lattice, so basically you want to find, right, the specific HpL, right, versus relationship with the UVW, right?
+你想求 HpL，对吧？对，HpL 是倒易晶格中的一个方向，所以基本上你要找的是，对吧，特定的 HpL，对吧，以及它与 UVW 之间的关系。对吧？
+
+我有。
+I have it.
+
+But then the trick is that there are actually the same thing, so UVW is the plane normal in the real space, because UVW, now the plane normal GHpL is what the same thing for in the reciprocal space, right? So you're looking for HpL, you know UVW, right? So your basically trying to find the same person with two different names, and they are connected with this matrix G, right?
+但关键在于，它们实际上是同一个东西，所以 UVW 就是实空间中的晶面法线，因为 UVW，那么，GHpL 平面的法线在倒易空间中就是同一个东西，对吧？所以你要找的是 HpL，你知道 UVW，对吧？所以，你基本上是在用两个不同的名字来表示同一个人，而它们通过这个矩阵 G 相互关联，对吧？
+
+So this is matrix G becomes very powerful, right? You can calculate anything, right, like here I have a few examples, I'm not going to go through, but this is how you're going to have all these calculations going on, right? Also calculate the angle in between the two planes becomes always straightforward, directions, and so on and so forth. So the last concept, right, every Friday we mention is that in a microscopy or diffractions, in many cases we're going to define the zone, right?
+所以，矩阵 G 就变得非常强大了，对吧？你可以计算任何东西，对吧？比如这里我举了几个例子，我就不一一讲解了。但所有这些计算都是这样进行的，对吧？此外，计算两个平面之间的角度也总是很简单，方向等等也是如此。所以最后一个概念，对吧，我们每周五都会提到：在显微镜或衍射中，很多时候我们会定义区域，对吧？
+
+The zone is a concept I'll tell you if you have a group of planes, they intersect with each other with a common line, and that line is defined as the zone axis of this group of planes, right? For example, you have these three planes intersect with each other, there's a common direction, right? There is a common direction in the direction of the zone axis, right?
+“区”是一个概念，我来告诉你：如果你有一组晶面，它们相互相交，形成一条公有线，这条线就被定义为这一组晶面的带轴，对吧？例如，这三组晶面相互相交，有一条共同的方向，对吧？有一个共同的方向，也就是带轴方向，对吧？
+
+If that's the norm, so of course more also is straightforward, once you know the zone axis, and you will know each of the GHpL, which is the plane normal, is perpendicular to the zone axis, right? So your zone axis UVW, no, contribution with GHpL in the superior, in the center, right? So again, this detail geometrical relationship that you can use to figure out, for example, whether what is the zone axis of the two intersecting planes, and whether a certain plane coming, the field in the same zone axis, that's all these geometrics that we just did, right? For your reference. Now with that, all right, I'm going to stop you here for today, and we'll have classes next.
+如果这是标准的，那么当然，一旦你知道了带索引的晶带轴，就更容易确定每个 GHpL。也就是平面法线，垂直于区域轴，对吧？所以你的区域轴UVW，不，与上方的GHpL有贡献，在中心，对吧？所以，再强调一下，你可以利用这种详细的几何关系来弄清楚，比如说，两个相交平面的带区轴是什么，以及某个即将出现的平面是否位于同一个带区轴上，这些就是我们刚才讲的所有几何关系，对吧？供你参考。好了，今天就到这里，我们下次再上课。
+
+— 由 LecSync 生成
